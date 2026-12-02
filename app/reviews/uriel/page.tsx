@@ -121,6 +121,10 @@ const localBusinessStructuredData = {
   "description": "ウリエルは株式会社クオーレが運営する着物買取ブランドです。出張買取・催事買取に対応し、関東・中部・近畿・岡山エリアをカバー。",
 };
 
+// A8（着物の出張買取ウリエル）の提供コード。href・img・パラメータは改変しない。
+const A8_URIEL_LINK =
+  `<a href="https://px.a8.net/svt/ejp?a8mat=4B82L4+5URZG2+5O4W+HVFKY" rel="nofollow">【着物の出張買取ウリエル】</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4B82L4+5URZG2+5O4W+HVFKY" alt="">`;
+
 export default function UrielReviewPage() {
   return (
     <>
@@ -723,6 +727,22 @@ export default function UrielReviewPage() {
               査定料・キャンセル料は無料なので、他社と比較するための一つの選択肢として
               利用する価値は十分にあります。
             </p>
+          </div>
+        </section>
+
+        {/* 公式サイトへの申し込み導線（A8・2026-12-02設置。提供されたコードを改変せずそのまま出力） */}
+        <section className="mb-12">
+          <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
+            <p className="text-xs text-gray-500 font-bold mb-2">PR</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">
+              ウリエルの出張買取は公式サイトから申し込めます。査定料・出張料・キャンセル料はすべて無料で、
+              査定額に納得できなければ無料で断れます（公式サイトで確認した内容です）。
+              対応エリアや実施中のキャンペーンは変わりますので、申し込みの前に公式サイトで最新の内容をご確認ください。
+            </p>
+            <div
+              className="text-sm font-bold [&_a]:text-[#6b4c8a] [&_a]:underline"
+              dangerouslySetInnerHTML={{ __html: A8_URIEL_LINK }}
+            />
           </div>
         </section>
 
