@@ -108,7 +108,7 @@ export default function ArticlesIndex() {
       <section className="mb-10">
         <h2 className="text-lg md:text-xl font-bold text-[#6b4c8a] mb-4 flex items-center gap-2">
           <span className="w-1 h-6 bg-[#c9a76c] rounded-full inline-block" />
-          高く売るコツ・業者選び<span className="text-sm font-normal text-gray-400">（9）</span>
+          高く売るコツ・業者選び<span className="text-sm font-normal text-gray-400">（11）</span>
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <Link href="/articles/avoid-loss/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物買取で損しないための10の知識</Link>
@@ -120,12 +120,14 @@ export default function ArticlesIndex() {
         <Link href="/articles/rental-vs-sell/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物レンタル vs 売却｜どちらがお得か比較</Link>
         <Link href="/articles/sell-high-tips/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物を高く売るための7つのコツ｜査定額アップの秘訣</Link>
         <Link href="/articles/trouble-prevention/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物買取トラブル事例5選と回避法｜押し買い・安値買い叩きに注意</Link>
+        <Link href="/articles/kaitori-gakkari/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物買取でがっかりするのはなぜ？44種類の落札データで見る値段の実態</Link>
+        <Link href="/articles/recycle-shop/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物はリサイクルショップで買取できる？4社の公式条件を比較</Link>
         </div>
       </section>
       <section className="mb-10">
         <h2 className="text-lg md:text-xl font-bold text-[#6b4c8a] mb-4 flex items-center gap-2">
           <span className="w-1 h-6 bg-[#c9a76c] rounded-full inline-block" />
-          保管・お手入れ・準備<span className="text-sm font-normal text-gray-400">（9）</span>
+          保管・お手入れ・準備<span className="text-sm font-normal text-gray-400">（10）</span>
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <Link href="/articles/airing-guide/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物の虫干しの方法と時期｜正しいお手入れで価値を保つ</Link>
@@ -137,6 +139,7 @@ export default function ArticlesIndex() {
         <Link href="/articles/remake/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物リメイク業者おすすめ｜バッグ・ドレスに生まれ変わる</Link>
         <Link href="/articles/stain-removal-cost/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物の染み抜き費用と方法｜売る前にやるべき？</Link>
         <Link href="/articles/storage-guide/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物のたたみ方・保管方法ガイド｜正しい保管で価値を守る</Link>
+        <Link href="/articles/kimono-shobun/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物の処分方法｜自治体の回収に出せるかを公式の分別ルールで確認</Link>
         </div>
       </section>
       <section className="mb-10">
