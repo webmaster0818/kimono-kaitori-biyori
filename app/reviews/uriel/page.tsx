@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "ウリエルの着物買取サービスを検証。運営は株式会社クオーレ。出張買取・催事買取に対応。口コミ・評判を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-04-15",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-04",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -305,8 +305,8 @@ export default function UrielReviewPage() {
           </p>
           <p className="mt-4 text-gray-600 leading-relaxed">
             ウリエルは、愛知県大府市に本社を置く株式会社クオーレ（CUORE GROUP INC.）が運営する買取ブランドです。
-            出張買取・催事買取を中心に、店頭買取店を構えないビジネスモデルで運営コストを抑え、
-            その分を買取価格に還元しているのが特徴です。着物の査定では、産地・技法・作家・状態を
+            出張買取・催事買取が中心で、店頭・持込買取は川崎の1店舗のみです（公式は「※川崎店以外の店舗は現在準備中です。」と記載・
+            <a href="https://www.uriel-cuore.co.jp/shop/" target="_blank" rel="noopener noreferrer" className="underline">公式の店頭買取ページ</a>・2026年12月4日確認）。着物の査定では、産地・技法・作家・状態を
             総合的に判断し、適正な価格を提示してくれます。女性査定員の指名も可能で、
             一人暮らしの方でも安心して利用できる配慮がなされています。
           </p>
@@ -320,6 +320,23 @@ export default function UrielReviewPage() {
           </h2>
 
           <GoogleReviewNote slug="uriel" />
+
+          <div className="mt-6 rounded-lg border border-gray-200 bg-white p-5 text-sm leading-relaxed text-gray-700">
+            <p className="font-bold text-gray-900 mb-2">Googleクチコミ以外の掲載状況（2026年12月4日確認）</p>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>
+                口コミの評価：ヒカカク！「ウリエル」<strong>2.67点・3件</strong>（
+                <a href="https://hikakaku.com/company/23566/" target="_blank" rel="noopener noreferrer" className="underline">ヒカカク！のウリエルのページ</a>
+                ）。同ページの古物商許可番号「愛知県公安委員会 第542791100800号」が、運営会社クオーレの許可番号と一致することを確認しています。3件のため傾向としては読めません。
+              </li>
+              <li>
+                公式サイトの「お客様の声」：<strong>279件</strong>（10件×27ページ＋9件・
+                <a href="https://www.uriel-cuore.co.jp/voice/" target="_blank" rel="noopener noreferrer" className="underline">公式のお客様の声</a>
+                ）。着物以外の品目やキャンペーン当選者のコメントを含み、公式が選んで掲載している内容です。
+              </li>
+            </ul>
+            <p className="mt-2 text-gray-500">口コミ本文は著作権が投稿者にあるため転載していません。</p>
+          </div>
         </section>
 
 
