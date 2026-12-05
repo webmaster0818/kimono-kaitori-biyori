@@ -24,7 +24,7 @@ export default function ArticlesIndex() {
       <section className="mb-10">
         <h2 className="text-lg md:text-xl font-bold text-[#6b4c8a] mb-4 flex items-center gap-2">
           <span className="w-1 h-6 bg-[#c9a76c] rounded-full inline-block" />
-          着物の種類・買取相場<span className="text-sm font-normal text-gray-400">（25）</span>
+          着物の種類・買取相場<span className="text-sm font-normal text-gray-400">（28）</span>
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <Link href="/articles/accessories-price/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">和装小物（帯締め・帯揚げ・草履）の買取相場まとめ</Link>
@@ -48,6 +48,9 @@ export default function ArticlesIndex() {
         <Link href="/articles/shibori/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">絞り染め着物の買取相場｜有松絞り・京鹿の子絞りの価値</Link>
         <Link href="/articles/size-and-price/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">着物のサイズ（身丈・裄丈）と買取価格の関係を解説</Link>
         <Link href="/articles/summer-kimono/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">夏着物（絽・紗・麻）の買取相場｜シーズンと売り時</Link>
+        <Link href="/articles/mofuku/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">喪服（着物）は買取できる？業者ごとの対応と落札データ</Link>
+        <Link href="/articles/yukata/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">浴衣は買取できる？業者の公式の案内と落札データ</Link>
+        <Link href="/articles/nagajuban/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">長襦袢は買取できる？単品とセットの違いと落札データ</Link>
         <Link href="/articles/tanmono/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">反物の買取相場｜着物より高く売れるケースも？種類別に解説</Link>
         <Link href="/articles/tsumugi-types/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">紬の種類と買取相場まとめ｜大島紬・結城紬・塩沢紬・牛首紬</Link>
         <Link href="/articles/yuki-tsumugi/" className="block px-4 py-3 rounded-lg border border-[#e8ddd0] bg-white hover:border-[#6b4c8a] hover:bg-[#faf7f3] transition-colors text-sm text-gray-700 hover:text-[#6b4c8a]">結城紬の買取相場と高く売るコツ【重要無形文化財の価値】</Link>
