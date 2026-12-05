@@ -4,6 +4,9 @@ import Breadcrumb from "../../components/Breadcrumb";
 
 import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
+  // 2026-12-05 地域ページのうち、地名を消したあとの本文が互いに 0.82〜0.88 まで似ていた3件を検索から外す
+  // （千葉市・神戸・新潟市。他7件は 0.2〜0.6 で固有の記述があるため残す）
+  robots: { index: false, follow: true },
   title: "【2026年最新】神戸市の着物買取おすすめ5選｜無料出張・持込・宅配対応",
   description:
     "神戸市で着物買取を依頼するならどこがおすすめ？出張・持込・宅配に対応した神戸市内のおすすめ業者5選を比較。市内の対応エリアや買取相場、高く売るコツを解説します。",

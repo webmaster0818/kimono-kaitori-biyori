@@ -4,16 +4,16 @@ import Breadcrumb from "../../components/Breadcrumb";
 import SoubaNote from "../../components/SoubaNote";
 
 export const metadata: Metadata = {
-  title: "着物買取 広島のおすすめ業者5選｜中国地方の出張・宅配対応",
+  title: "着物買取 広島のおすすめ業者4選｜中国地方の出張・宅配対応",
   description:
-    "広島で着物を売るならどこがおすすめ？中国地方の着物買取業者5選を比較。出張買取・宅配買取に対応した業者の口コミ・評判・買取実績をまとめました。",
+    "広島で着物を売るならどこがおすすめ？中国地方の着物買取業者4選を比較。出張買取・宅配買取に対応した業者の口コミ・評判・買取実績をまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/hiroshima/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "着物買取 広島のおすすめ業者5選｜中国地方の出張・宅配対応",
+    title: "着物買取 広島のおすすめ業者4選｜中国地方の出張・宅配対応",
     description:
-      "広島で着物を売るならどこがおすすめ？中国地方の着物買取業者5選を比較。出張買取・宅配買取に対応した業者の口コミ・評判・買取実績をまとめました。",
+      "広島で着物を売るならどこがおすすめ？中国地方の着物買取業者4選を比較。出張買取・宅配買取に対応した業者の口コミ・評判・買取実績をまとめました。",
     url: "https://kimonokaitori-biyori.com/articles/hiroshima/",
     siteName: "着物の買取びより",
     type: "article",
@@ -25,22 +25,22 @@ const faqs = [
   {
     question: "広島市内で着物の出張買取は可能ですか？",
     answer:
-      "はい、広島市内であれば複数の業者が出張買取に対応しています。買取大吉は広島市内に店舗を構えており出張買取も無料で対応。ウリエルも広島県全域で出張買取が可能です。中区・南区・西区・東区・安佐南区・安佐北区・佐伯区・安芸区すべて対応しています。査定料・出張費・キャンセル料はいずれも無料です。",
+      "出張買取に対応している業者を選べば、広島市内から依頼できます。ただし出張の対応エリアは業者ごとに異なります。たとえばウリエルは出張買取専門ですが、公式サイトで案内されている対応エリアは関東・中部・近畿と岡山県で、広島県は含まれていません（2026年11月30日確認）。申し込む前に、各社の公式サイトで広島県が対応エリアに入っているかをご確認ください。",
   },
   {
     question: "広島で備後絣（びんごがすり）は高く売れますか？",
     answer:
-      "備後絣は広島県福山市を中心に生産される伝統的工芸品で、国の伝統的工芸品にも指定されています。状態が良く証紙付きであれば、一般的な着物よりも高額査定が期待できます。ただし、備後絣の価値を正しく理解できる査定員でなければ適正価格がつかない場合があるため、着物専門の査定員がいる買取大吉やウリエルに依頼するのがおすすめです。",
+      "備後絣は広島県福山市を中心に生産される伝統的工芸品で、国の伝統的工芸品にも指定されています。状態が良く証紙付きであれば、一般的な着物よりも高額査定が期待できます。ただし、備後絣の価値を正しく理解できる査定員でなければ適正価格がつかない場合があるため、着物の査定実績を公式サイトで公開している業者に依頼することをおすすめします。",
   },
   {
     question: "広島県の郡部（呉市・尾道市など）でも買取依頼できますか？",
     answer:
-      "はい、広島県内の主要都市であれば出張買取が可能です。買取大吉やウリエルは呉市・尾道市・福山市・三原市・東広島市などにも出張対応しています。島嶼部（江田島市・大崎上島町など）については対応が限られる場合がありますが、RECLOの宅配買取であれば全国どこからでも送料無料で利用できます。",
+      "出張買取の対応エリアは業者ごとに異なり、広島県内でも市町村によって対応が分かれます。呉市・尾道市・福山市・三原市・東広島市などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。島嶼部（江田島市・大崎上島町など）を含め、宅配買取であれば全国どこからでも利用できます（RECLOは送料無料と公式サイトに記載）。",
   },
   {
     question: "広島で着物と一緒に帯や和装小物も買い取ってもらえますか？",
     answer:
-      "はい、主要な買取業者はいずれも帯・帯締め・帯揚げ・草履・バッグなどの和装小物も買取対象としています。着物とセットで出すと、コーディネートとしての価値が認められ、単品で売るよりも高額になることがあります。特にウリエルや買取大吉は和装小物の査定にも対応しています。",
+      "はい、主要な買取業者はいずれも帯・帯締め・帯揚げ・草履・バッグなどの和装小物も買取対象としています。着物とセットで出すと、コーディネートとしての価値が認められ、単品で売るよりも高額になることがあります。和装小物の買取可否は業者ごとに異なるため、各社の公式サイトでご確認ください。",
   },
   {
     question: "広島の着物買取で注意すべきポイントはありますか？",
@@ -52,9 +52,9 @@ const faqs = [
 const articleStructuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
-  headline: "着物買取 広島のおすすめ業者5選｜中国地方の出張・宅配対応",
+  headline: "着物買取 広島のおすすめ業者4選｜中国地方の出張・宅配対応",
   description:
-    "広島・中国地方で着物を高く売るためのおすすめ買取業者5選。出張・宅配の対応状況を比較。",
+    "広島・中国地方で着物を高く売るためのおすすめ買取業者4選。出張・宅配の対応状況を比較。",
   datePublished: "2026-05-17",
   dateModified: "2026-05-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
@@ -151,11 +151,11 @@ export default function HiroshimaPage() {
               <span className="text-gradient">着物買取 広島</span>
               <br className="md:hidden" />
               <span className="block mt-2 text-lg md:text-2xl text-gray-700">
-                おすすめ業者5選｜中国地方の出張・宅配対応
+                おすすめ業者4選｜中国地方の出張・宅配対応
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              広島県で着物を売りたい方に向けて、出張買取・宅配買取に対応したおすすめ業者5選を比較。各社の特徴、対応エリア、買取実績をまとめました。備後絣をはじめとする中国地方の伝統工芸品も適正価格で査定してもらうためのポイントを解説します。
+              広島県で着物を売りたい方に向けて、広島県から依頼できるおすすめ業者4選を比較。各社の特徴、対応エリア、買取実績をまとめました。備後絣をはじめとする中国地方の伝統工芸品も適正価格で査定してもらうためのポイントを解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
               最終更新：2026年5月17日
@@ -181,12 +181,12 @@ export default function HiroshimaPage() {
                 </li>
                 <li>
                   <a href="#recommended" className="text-[#6b4c8a] hover:underline">
-                    2. 広島のおすすめ着物買取業者5選
+                    2. 広島のおすすめ着物買取業者4選
                   </a>
                 </li>
                 <li>
                   <a href="#comparison" className="text-[#6b4c8a] hover:underline">
-                    3. 5社の買取方法・対応エリア比較
+                    3. 4社の買取方法・対応エリア比較
                   </a>
                 </li>
                 <li>
@@ -261,15 +261,15 @@ export default function HiroshimaPage() {
         </div>
       </section>
 
-      {/* おすすめ5選 */}
+      {/* おすすめ4選 */}
       <section id="recommended" className="py-10">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            広島のおすすめ着物買取業者5選
+            広島のおすすめ着物買取業者4選
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            広島県で着物の買取実績が豊富で、口コミ評価の高い5社をご紹介します。いずれも査定料・出張費・キャンセル料が無料です。
+            広島県から依頼できる4社をご紹介します。出張買取の対応エリアは業者ごとに異なるため、各社の公式サイトで確認した内容を記載しています（2026年11月29日〜30日確認）。
           </p>
           <p className="text-xs text-gray-500 mb-6">※ 当サイトはアフィリエイトプログラムに参加しています。詳しくは<Link href="/content-policy/" className="text-[#6b4c8a] hover:underline">コンテンツ制作ポリシー</Link>をご覧ください。</p>
 
@@ -303,39 +303,10 @@ export default function HiroshimaPage() {
               </div>
             </div>
 
-            {/* ウリエル */}
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
-                <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
-              </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者で、広島県を含む中国地方全域で出張買取に対応しています。経験豊富な着物専門の査定員が自宅まで訪問し、一点一点丁寧に査定してくれます。広島市内であれば最短翌日の出張も可能。女性査定員の指名もできるため、高齢の方や一人暮らしの方にも安心です。遺品整理・生前整理での大量買取にも柔軟に対応しています。
-              </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">着物専門査定</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">女性査定員対応</p>
-                </div>
-              </div>
-            </div>
-
             {/* RECLO */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -364,11 +335,11 @@ export default function HiroshimaPage() {
             {/* ティファナ */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                東京を中心に展開するリユース企業で、広島県への出張買取・宅配買取に対応しています。着物だけでなく和装小物・帯・草履なども幅広く買い取ってくれます。出張買取は広島市内を中心に対応しており、事前予約制です。査定料・出張費は無料で、キャンセルも自由。遺品整理や引っ越し前の大量処分にも対応してくれます。
+                東京を中心に展開するリユース企業です。公式サイトに記載されている対応エリアは「東京都内中心、近郊エリア」で、店舗も東京・埼玉にあります（2026年11月29日確認）。そのため広島県からは出張・持込ではなく、宅配買取での利用になります。着物だけでなく和装小物・帯・草履なども買取対象です。査定料は無料です。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -393,7 +364,7 @@ export default function HiroshimaPage() {
             {/* ヒカカク */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第5位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ヒカカク</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -422,12 +393,12 @@ export default function HiroshimaPage() {
         </div>
       </section>
 
-      {/* 5社比較表 */}
+      {/* 4社比較表 */}
       <section id="comparison" className="py-10 section-light">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            5社の買取方法・対応エリア比較
+            4社の買取方法・対応エリア比較
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -448,13 +419,6 @@ export default function HiroshimaPage() {
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-gray-700">広島市内店舗あり・県全域出張</td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">中国地方全域で出張対応</td>
-                </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
@@ -467,7 +431,7 @@ export default function HiroshimaPage() {
                   <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">広島市内出張対応</td>
+                  <td className="px-4 py-3 text-gray-700">広島県は宅配のみ（出張・店舗は東京中心）</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td>
@@ -530,7 +494,7 @@ export default function HiroshimaPage() {
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">広島県で出張買取を利用するメリット：</strong>
-              広島県は東西に長く、市街地から離れた地域も多いため、出張買取の活用が便利です。買取大吉やウリエルは広島県全域で出張費無料。大量の着物がある場合も自宅で一括査定してもらえます。島嶼部にお住まいの方はRECLOの宅配買取（送料無料）がおすすめです。
+              広島県は東西に長く、市街地から離れた地域も多いため、出張買取や宅配買取が選ばれやすい地域です。ただし出張の対応エリアは業者ごとに異なり、広島県を対応エリアに含めていない業者もあります（ウリエルの公式案内は関東・中部・近畿と岡山県まで／2026年11月30日確認）。島嶼部にお住まいの方や出張の対象外の地域の方は、全国から利用できる宅配買取（RECLOは送料無料と公式サイトに記載）をご検討ください。
             </p>
           </div>
         </div>
@@ -645,7 +609,7 @@ export default function HiroshimaPage() {
                 コツ1：複数の業者に無料査定を依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                広島でも最低3社以上に査定を依頼することをおすすめします。買取大吉（持ち込み）、ウリエル（出張）、RECLO（宅配）と異なる方法で見積もりを取ると効率的です。ヒカカクの一括査定も活用して、最高額の業者を見つけてください。
+                広島でも最低3社以上に査定を依頼することをおすすめします。持ち込み・出張・宅配と異なる方法で見積もりを取ると比べやすくなります。広島県の場合、出張はエリアの確認が必要なので、宅配買取（RECLO）やヒカカクの一括査定を組み合わせると選択肢を広げられます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -661,7 +625,7 @@ export default function HiroshimaPage() {
                 コツ3：着物専門の査定員がいる業者を選ぶ
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                総合リサイクルショップよりも着物専門の査定員がいる業者を選ぶことをおすすめします。買取大吉やウリエルには着物専門の査定員がおり、中国地方の伝統工芸品の価値も正しく評価してくれます。<Link href="/articles/appraisal-criteria/" className="text-[#6b4c8a] hover:underline">査定基準の解説</Link>もチェック。
+                総合リサイクルショップよりも、着物の査定実績を公式サイトで公開している業者を選ぶことをおすすめします。中国地方の伝統的工芸品は、証紙や産地の知識がないと価値を見落とされることがあります。<Link href="/articles/appraisal-criteria/" className="text-[#6b4c8a] hover:underline">査定基準の解説</Link>もチェック。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -754,7 +718,7 @@ export default function HiroshimaPage() {
                 着物買取おすすめランキング
               </h3>
               <p className="text-xs text-gray-600">
-                買取大吉・ウリエルなどおすすめ5社を比較。
+                着物買取業者を公式情報で比較。
               </p>
             </Link>
             <Link

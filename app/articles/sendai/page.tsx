@@ -5,16 +5,16 @@ import SoubaNote from "../../components/SoubaNote";
 
 import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
-  title: "着物買取 仙台のおすすめ業者5選｜宮城エリアの出張・宅配対応",
+  title: "着物買取 仙台のおすすめ業者4選｜宮城エリアの出張・宅配対応",
   description:
-    "仙台・宮城で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者5選を比較。口コミ・評判・買取実績をまとめました。",
+    "仙台・宮城で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者4選を比較。口コミ・評判・買取実績をまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/sendai/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "着物買取 仙台のおすすめ業者5選｜宮城エリアの出張・宅配対応",
+    title: "着物買取 仙台のおすすめ業者4選｜宮城エリアの出張・宅配対応",
     description:
-      "仙台・宮城で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者5選を比較。口コミ・評判・買取実績をまとめました。",
+      "仙台・宮城で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者4選を比較。口コミ・評判・買取実績をまとめました。",
     url: "https://kimonokaitori-biyori.com/articles/sendai/",
     siteName: "着物の買取びより",
     type: "article",
@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "仙台市内で着物の出張買取は可能ですか？",
     answer:
-      "はい、仙台市内であれば複数の業者が出張買取に対応しています。買取大吉は仙台駅周辺に店舗を構えており出張買取も可能です。ウリエルも宮城県全域で出張買取に対応しており、出張費・査定料・キャンセル料すべて無料です。仙台市青葉区・宮城野区・太白区・泉区・若林区の全区に対応しています。",
+      "出張買取に対応している業者を選べば、仙台市内から依頼できます。ただし出張の対応エリアは業者ごとに異なり、宮城県を対応エリアに含めていない業者もあります（ウリエルの出張買取の対応エリアは公式サイトで関東・中部・近畿と岡山県と案内されています／2026年11月30日確認）。申し込む前に、各社の公式サイトで宮城県が対応エリアに入っているかをご確認ください。",
   },
   {
     question: "仙台の着物買取相場は東京と比べて低いですか？",
@@ -36,26 +36,26 @@ const faqs = [
   {
     question: "宮城県の郡部からでも着物買取を依頼できますか？",
     answer:
-      "はい、宮城県内の郡部からでも買取を依頼できます。ウリエルや買取大吉は宮城県全域で出張買取に対応しています。石巻市・大崎市・登米市・気仙沼市などの地域でも出張可能です。また、RECLOの宅配買取であれば全国どこからでも利用でき、送料も無料です。",
+      "出張買取の対応エリアは業者ごとに異なります。石巻市・大崎市・登米市・気仙沼市などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。宅配買取であれば全国どこからでも利用できます（RECLOは送料無料と公式サイトに記載）。",
   },
   {
     question: "仙台で着物と一緒に帯や和装小物も買い取ってもらえますか？",
     answer:
-      "はい、主要な買取業者はいずれも帯・帯締め・帯揚げ・草履・バッグなどの和装小物も買取対象としています。特に帯は着物と同等以上の価値がつくこともあります。買取大吉やウリエルでは着物専門の査定員が対応するため、和装小物の価値も適正に評価してもらえます。",
+      "はい、主要な買取業者はいずれも帯・帯締め・帯揚げ・草履・バッグなどの和装小物も買取対象としています。特に帯は着物と同等以上の価値がつくこともあります。和装小物の買取可否と査定体制は業者ごとに異なるため、各社の公式サイトでご確認ください。",
   },
   {
     question: "仙台で大量の着物を処分したい場合はどうすればいいですか？",
     answer:
-      "大量の着物を処分する場合は、出張買取が最も便利です。ウリエルや買取大吉は点数制限なく出張買取に対応しており、数十枚〜百枚単位の着物でも自宅まで査定に来てくれます。遺品整理や生前整理で大量の着物が出た場合は、事前に電話で点数を伝えておくとスムーズに対応してもらえます。",
+      "大量の着物を処分する場合は、出張買取が便利です。点数の上限と出張の対応エリアは業者ごとに異なるため、各社の公式サイトでご確認ください（ウリエルの出張買取の対応エリアは公式サイトで関東・中部・近畿と岡山県と案内されています／2026年11月30日確認）。遺品整理や生前整理で大量の着物が出た場合は、事前に電話で点数を伝えておくとスムーズです。",
   },
 ];
 
 const articleStructuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
-  headline: "着物買取 仙台のおすすめ業者5選｜宮城エリアの出張・宅配対応",
+  headline: "着物買取 仙台のおすすめ業者4選｜宮城エリアの出張・宅配対応",
   description:
-    "仙台・宮城エリアで着物を高く売るためのおすすめ買取業者5選。出張・宅配の対応状況を比較。",
+    "仙台・宮城エリアで着物を高く売るためのおすすめ買取業者4選。出張・宅配の対応状況を比較。",
   datePublished: "2026-05-17",
   dateModified: "2026-05-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
@@ -152,11 +152,11 @@ export default function SendaiPage() {
               <span className="text-gradient">着物買取 仙台</span>
               <br className="md:hidden" />
               <span className="block mt-2 text-lg md:text-2xl text-gray-700">
-                おすすめ業者5選｜宮城エリアの出張・宅配対応
+                おすすめ業者4選｜宮城エリアの出張・宅配対応
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              仙台・宮城県で着物を売りたい方に向けて、出張買取・宅配買取に対応したおすすめ業者5選を比較。各社の特徴、対応エリア、買取実績をまとめました。東北地方は伝統工芸品の産地でもあり、適正な価値をつけてくれる業者選びが重要です。
+              仙台・宮城県で着物を売りたい方に向けて、宮城県から依頼できるおすすめ業者4選を比較。各社の特徴、対応エリア、買取実績をまとめました。東北地方は伝統工芸品の産地でもあり、適正な価値をつけてくれる業者選びが重要です。
             </p>
             <p className="mt-3 text-xs text-gray-400">
               最終更新：2026年5月17日
@@ -182,12 +182,12 @@ export default function SendaiPage() {
                 </li>
                 <li>
                   <a href="#recommended" className="text-[#6b4c8a] hover:underline">
-                    2. 仙台のおすすめ着物買取業者5選
+                    2. 仙台のおすすめ着物買取業者4選
                   </a>
                 </li>
                 <li>
                   <a href="#comparison" className="text-[#6b4c8a] hover:underline">
-                    3. 5社の買取方法・対応エリア比較
+                    3. 4社の買取方法・対応エリア比較
                   </a>
                 </li>
                 <li>
@@ -241,7 +241,7 @@ export default function SendaiPage() {
               宮城県全体で見ると、<strong>仙台七夕まつり</strong>や<strong>松島観光</strong>など和装で楽しめるイベントが多く、中古着物の需要も一定数あります。一方で、東京や大阪と比べると買取業者の選択肢が限られるため、<strong>出張買取や宅配買取を上手に活用する</strong>ことが仙台での着物買取のポイントです。
             </p>
             <p>
-              特に近年は、仙台でも大手買取業者の進出が進んでおり、都市部と変わらないサービスを受けられるようになっています。買取大吉は仙台市内に複数の店舗を展開し、ウリエルは宮城県全域で出張買取に対応しています。
+              特に近年は、仙台でも大手買取業者の進出が進んでいます。ただし出張の対応エリアは業者ごとに異なり、宮城県を対応エリアに含めていない業者もあります（ウリエルの出張買取の対応エリアは公式サイトで関東・中部・近畿と岡山県と案内されています／2026年11月30日確認）。
             </p>
           </div>
 
@@ -262,12 +262,12 @@ export default function SendaiPage() {
         </div>
       </section>
 
-      {/* おすすめ5選 */}
+      {/* おすすめ4選 */}
       <section id="recommended" className="py-10">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            仙台のおすすめ着物買取業者5選
+            仙台のおすすめ着物買取業者4選
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
             仙台・宮城県で着物の買取実績が豊富で、口コミ評価の高い5社をご紹介します。いずれも査定料・出張費・キャンセル料が無料なので、気軽に見積もりを依頼できます。
@@ -304,39 +304,10 @@ export default function SendaiPage() {
               </div>
             </div>
 
-            {/* ウリエル */}
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
-                <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
-              </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者で、宮城県を含む東北地方全域で出張買取に対応しています。経験豊富な着物専門の査定員が自宅まで訪問し、一点一点丁寧に査定してくれます。仙台市内であれば最短翌日の出張にも対応可能です。女性査定員の指名もできるため、高齢の方や一人暮らしの方にも安心です。着物だけでなく帯・和装小物・反物もまとめて査定してくれるので、遺品整理や生前整理にも適しています。
-              </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">着物専門査定</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">女性査定員対応</p>
-                </div>
-              </div>
-            </div>
-
             {/* RECLO */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -365,7 +336,7 @@ export default function SendaiPage() {
             {/* ティファナ */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -394,7 +365,7 @@ export default function SendaiPage() {
             {/* ヒカカク */}
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第5位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ヒカカク</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -428,7 +399,7 @@ export default function SendaiPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            5社の買取方法・対応エリア比較
+            4社の買取方法・対応エリア比較
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -448,13 +419,6 @@ export default function SendaiPage() {
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-gray-700">仙台市内3店舗・宮城全域出張</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">東北全域で出張対応・女性査定員</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
@@ -531,7 +495,7 @@ export default function SendaiPage() {
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">宮城県内で出張買取を利用するメリット：</strong>
-              宮城県は南北に広く、仙台市内に店舗が集中しているため、郡部にお住まいの方は出張買取が圧倒的に便利です。買取大吉やウリエルは宮城県全域で出張費無料なので、交通費の心配もありません。大量の着物がある場合も、自宅で一括査定してもらえます。
+              宮城県は南北に広く、仙台市内に店舗が集中しているため、郡部にお住まいの方は出張買取や宅配買取が選択肢になります。出張の対応エリアと費用は業者ごとに異なるため、各社の公式サイトでご確認ください。
             </p>
           </div>
         </div>
@@ -625,7 +589,7 @@ export default function SendaiPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">東北地方の染織品（米沢織・置賜紬等）</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                東北地方には宮城県だけでなく、山形県の米沢織・置賜紬、秋田県の秋田八丈、岩手県の南部紫根染など、多様な伝統的染織品があります。これらの着物は証紙があれば高額買取が期待できます。仙台にお住まいで東北各地の染織品をお持ちの方は、伝統工芸品に詳しい査定員がいる買取大吉やウリエルに相談してみてください。
+                東北地方には宮城県だけでなく、山形県の米沢織・置賜紬、秋田県の秋田八丈、岩手県の南部紫根染など、多様な伝統的染織品があります。これらの着物は証紙があれば高額買取が期待できます。仙台にお住まいで東北各地の染織品をお持ちの方は、着物の査定実績を公式サイトで公開している業者に相談してみてください。
               </p>
             </div>
           </div>
@@ -646,7 +610,7 @@ export default function SendaiPage() {
                 コツ1：複数の業者に無料査定を依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                仙台は東京ほど業者の選択肢が多くないからこそ、利用できる業者すべてに査定を依頼することが重要です。買取大吉（持ち込み）、ウリエル（出張）、RECLO（宅配）と異なる方法で3社以上に見積もりを取ってください。ヒカカクの一括査定も活用すると効率的です。
+                仙台は東京ほど業者の選択肢が多くないからこそ、利用できる業者すべてに査定を依頼することが重要です。持ち込み・出張・宅配と異なる方法で3社以上に見積もりを取ってください。宮城県は出張のエリア確認が必要なので、宅配買取（RECLO）やヒカカクの一括査定も組み合わせると選択肢を広げられます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -662,7 +626,7 @@ export default function SendaiPage() {
                 コツ3：着物専門の査定員がいる業者を選ぶ
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                総合リサイクルショップよりも、着物の専門知識を持つ査定員がいる業者の方が適正価格で買い取ってくれます。仙台では買取大吉やウリエルに着物専門の査定員が在籍しています。特に東北の伝統工芸品は専門知識がなければ価値を見逃されてしまう可能性があります。
+                総合リサイクルショップよりも、着物の査定実績を公式サイトで公開している業者を選ぶことをおすすめします。特に東北の伝統工芸品は、証紙や産地の知識がないと価値を見落とされることがあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -776,7 +740,7 @@ export default function SendaiPage() {
                 着物買取おすすめランキング
               </h3>
               <p className="text-xs text-gray-600">
-                買取大吉・ウリエルなどおすすめ5社を比較。口コミ・評判・買取実績まで。
+                着物買取業者を公式情報で比較。口コミの掲載状況も記載しています。
               </p>
             </Link>
             <Link
