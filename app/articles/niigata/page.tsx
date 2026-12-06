@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "新潟県内で着物の出張買取は無料で来てもらえますか？",
     answer:
-      "主要な着物買取業者であれば、新潟市・長岡市・上越市・十日町市など県内全域で無料の出張買取に対応しています。買取大吉やウリエルは出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。雪深い地域や山間部でも対応可能なことが多いので、まずは電話やLINEで対応エリアを確認するとスムーズです。",
+      "主要な着物買取業者であれば、新潟市・長岡市・上越市・十日町市など県内全域で無料の出張買取に対応しています。買取大吉は出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。雪深い地域や山間部でも対応可能なことが多いので、まずは電話やLINEで対応エリアを確認するとスムーズです。",
   },
   {
     question: "十日町友禅や十日町明石ちぢみも買取対象ですか？",
@@ -196,10 +196,10 @@ export default function NiigataPage() {
                 </tr>
               </thead>
               <tbody className="text-gray-600">
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">無店舗で経費を抑え高額査定を狙える出張専門。</td><td className="p-3 border-b border-[#e8ddd0]">出張・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込（宅配買取は非対応）</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">出張買取・催事買取の業者。公式の対応エリアは関東・中部・近畿・岡山の17都府県。</td><td className="p-3 border-b border-[#e8ddd0]">新潟は対応エリア外</td></tr>
                 <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">RECLO</td><td className="p-3 border-b border-[#e8ddd0]">ブランド・上質な着物の販路に強み。</td><td className="p-3 border-b border-[#e8ddd0]">宅配・出張</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込は東京都内中心・近郊（宅配買取は一時停止中）</td></tr>
                 <tr><td className="p-3 font-medium">ヒカカク！</td><td className="p-3">一括査定で複数社をまとめて比較できる。</td><td className="p-3">一括査定</td></tr>
               </tbody>
             </table>

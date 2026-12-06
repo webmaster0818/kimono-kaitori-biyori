@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const faqs = [
   { question: "鹿児島の本場大島紬は高く売れますか？", answer: "はい、本場大島紬は最高級の絹織物で、状態と証紙（旗印・地球印）が揃っていれば高価買取が期待できます。特にマルキ数の大きい精緻な絣（9マルキなど）や、龍郷柄・亀甲柄の上質品は評価が高くなります。証紙がないと本場品であっても査定額が大きく下がるため、必ず証紙を一緒に査定へ出してください。" },
   { question: "大島紬の「マルキ」とは何ですか？査定に関係しますか？", answer: "マルキとは絣糸の本数を示す単位で、数が大きいほど絣が細かく手間がかかっており、一般に査定額も高くなります。5マルキ・7マルキ・9マルキなどがあり、証紙にマルキ数が記載されています。査定時の重要な評価ポイントになるため、証紙は必ず添えてください。" },
-  { question: "鹿児島県内で着物の出張買取は無料で来てもらえますか？", answer: "主要な着物買取業者であれば、鹿児島市・霧島市・鹿屋市など県内全域で無料の出張買取に対応しています。買取大吉やウリエルは出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。離島の場合は宅配買取が便利なので、まずは対応方法を電話やLINEで確認するとスムーズです。" },
+  { question: "鹿児島県内で着物の出張買取は無料で来てもらえますか？", answer: "主要な着物買取業者であれば、鹿児島市・霧島市・鹿屋市など県内全域で無料の出張買取に対応しています。買取大吉は出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。離島の場合は宅配買取が便利なので、まずは対応方法を電話やLINEで確認するとスムーズです。" },
   { question: "鹿児島で大量の着物をまとめて売れますか？", answer: "はい、出張買取を利用すれば点数制限なく大量の着物をまとめて売却できます。大島紬は1点でも高額になりやすいですが、他の着物・帯・和装小物もまとめて査定してもらうことで全体の買取額が上がるケースがあります。遺品整理や生前整理でまとまった量がある場合は、事前に点数を伝えておくと当日の査定がスムーズです。" },
   { question: "鹿児島の着物買取で注意すべき点はありますか？", answer: "突然訪問してきて着物や貴金属の買取を持ちかける「押し買い」には注意してください。信頼できる業者が自ら飛び込み営業をすることはありません。大島紬は業者によって評価差が出やすいため、必ず複数社で相見積もりを取ってください。出張買取は契約日を含め8日間のクーリングオフ対象です。" },
 ];
@@ -160,10 +160,10 @@ export default function KagoshimaPage() {
                 </tr>
               </thead>
               <tbody className="text-gray-600">
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">無店舗で経費を抑え高額査定を狙える出張専門。</td><td className="p-3 border-b border-[#e8ddd0]">出張・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込（宅配買取は非対応）</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">出張買取・催事買取の業者。公式の対応エリアは関東・中部・近畿・岡山の17都府県。</td><td className="p-3 border-b border-[#e8ddd0]">鹿児島は対応エリア外</td></tr>
                 <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">RECLO</td><td className="p-3 border-b border-[#e8ddd0]">ブランド・上質な着物の販路に強み。</td><td className="p-3 border-b border-[#e8ddd0]">宅配・出張</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込は東京都内中心・近郊（宅配買取は一時停止中）</td></tr>
                 <tr><td className="p-3 font-medium">ヒカカク！</td><td className="p-3">一括査定で複数社をまとめて比較できる。</td><td className="p-3">一括査定</td></tr>
               </tbody>
             </table>

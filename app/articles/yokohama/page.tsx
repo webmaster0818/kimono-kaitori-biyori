@@ -26,17 +26,17 @@ const faqs = [
   {
     question: "横浜で着物の出張買取に来てもらえますか？",
     answer:
-      "はい、買取大吉やウリエルは神奈川県全域で出張買取に対応しています。横浜市内はもちろん、川崎・鎌倉・藤沢・相模原・横須賀などにも無料で訪問してくれます。出張費・査定料・キャンセル料はすべて無料です。",
+      "買取大吉とウリエルは神奈川県で出張買取を利用できます（ウリエルの公式の対応エリアに神奈川県が含まれています）。市区町村ごとの対応と費用は、申込前に各社の公式サイトでご確認ください。",
   },
   {
     question: "横浜市内で着物を持ち込める店舗はありますか？",
     answer:
-      "はい、買取大吉は横浜駅周辺・関内・上大岡・たまプラーザなど横浜市内に多数の店舗があります。ティファナも市内に店舗を構えています。駅近の店舗が多く、買い物ついでに気軽に持ち込めます。",
+      "はい、持ち込みに対応している業者があります。店舗の場所は業者ごとに異なるため、各社の公式サイトの店舗検索でご確認ください。なおティファナの店舗は東京・埼玉にあります。",
   },
   {
     question: "神奈川県で着物の宅配買取は利用できますか？",
     answer:
-      "はい、RECLOやウリエルの宅配買取なら神奈川県のどこからでも送料無料で利用できます。梱包キットも無料で届けてもらえるので、自宅から一歩も出ずに着物を売却可能です。",
+      "はい、RECLOの宅配買取なら神奈川県のどこからでも利用できます（送料などの条件はRECLOの公式サイトでご確認ください）。ウリエルは出張・催事の買取で、宅配買取の案内は公式にありません。梱包キットも無料で届けてもらえるので、自宅から一歩も出ずに着物を売却可能です。",
   },
   {
     question: "古い着物やシミがある着物でも買い取ってもらえますか？",
@@ -239,16 +239,16 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。横浜市内には横浜駅・関内・上大岡・たまプラーザなど多数の店舗があり、持ち込み買取が非常に便利です。神奈川県全域への無料出張買取にも対応しています。
+                全国2,000店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。横浜市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">店舗・出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">横浜の店舗</p>
-                  <p className="font-semibold">10店舗以上</p>
+                  <p className="font-semibold">公式の店舗検索で確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -256,7 +256,7 @@ export default function YokohamaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">出張対応</p>
-                  <p className="font-semibold">神奈川県全域</p>
+                  <p className="font-semibold">公式で要確認</p>
                 </div>
               </div>
             </div>
@@ -267,12 +267,12 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取専門の出張買取に強い業者。横浜・神奈川エリアでも出張買取の評判が高く、経験豊富な査定員が自宅まで訪問します。大量の着物をまとめて売りたい方に最適です。
+                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。公式の対応エリアに神奈川県が含まれています。市区町村ごとの対応は申込前に公式サイトでご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
+                  <p className="font-semibold">出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
@@ -323,16 +323,16 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                横浜・神奈川エリアに店舗を持つリユース企業。持ち込み買取に対応しており、着物のほか和装小物や帯もまとめて買取可能。予約不要で気軽に立ち寄れるのがポイントです。
+                東京を中心に展開するリユース企業です。店舗は東京・埼玉にあり、公式サイトに記載されている出張の対応エリアは「東京都内中心、近郊エリア」です。神奈川県が対象になるかは公式サイトでご確認ください。宅配買取はシステムリニューアルのため一時停止中です（公式サイト 2026年12月6日確認）。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張</p>
+                  <p className="font-semibold">出張・店頭（東京中心）</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">対応エリア</p>
-                  <p className="font-semibold">横浜市内・近郊</p>
+                  <p className="font-semibold">東京都内中心・近郊</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -340,7 +340,7 @@ export default function YokohamaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">予約不要</p>
+                  <p className="font-semibold">宅配は一時停止中</p>
                 </div>
               </div>
             </div>
@@ -397,17 +397,17 @@ export default function YokohamaPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">買取大吉</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">市内10店舗以上</td>
+                  <td className="px-4 py-3 text-gray-700">店舗の場所・出張エリアは公式で要確認</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">神奈川全域出張対応</td>
+                  <td className="px-4 py-3 text-gray-700">神奈川県は公式の対応エリア内（出張・催事）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
@@ -418,10 +418,10 @@ export default function YokohamaPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-gray-700">横浜市内に店舗</td>
+                  <td className="px-4 py-3 text-gray-700">出張は東京都内中心・近郊（宅配は一時停止中）</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td>

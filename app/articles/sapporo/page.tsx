@@ -5,16 +5,16 @@ import SoubaNote from "../../components/SoubaNote";
 
 import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
-  title: "着物買取 札幌のおすすめ業者5選｜北海道の出張・宅配対応",
+  title: "着物買取 札幌のおすすめ業者4選｜北海道の出張・宅配対応",
   description:
-    "札幌・北海道で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者5選を比較。口コミ・評判・買取実績をまとめました。",
+    "札幌・北海道で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者4選を比較。口コミ・評判・買取実績をまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/sapporo/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "着物買取 札幌のおすすめ業者5選｜北海道の出張・宅配対応",
+    title: "着物買取 札幌のおすすめ業者4選｜北海道の出張・宅配対応",
     description:
-      "札幌・北海道で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者5選を比較。口コミ・評判・買取実績をまとめました。",
+      "札幌・北海道で着物を売るならどこがおすすめ？出張買取・宅配買取に対応した着物買取業者4選を比較。口コミ・評判・買取実績をまとめました。",
     url: "https://kimonokaitori-biyori.com/articles/sapporo/",
     siteName: "着物の買取びより",
     type: "article",
@@ -53,9 +53,9 @@ const faqs = [
 const articleStructuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
-  headline: "着物買取 札幌のおすすめ業者5選｜北海道の出張・宅配対応",
+  headline: "着物買取 札幌のおすすめ業者4選｜北海道の出張・宅配対応",
   description:
-    "札幌・北海道で着物を高く売るためのおすすめ買取業者5選。宅配・出張買取の対応も充実。",
+    "札幌・北海道で着物を高く売るためのおすすめ買取業者4選。宅配・出張買取の対応も充実。",
   datePublished: "2026-04-26",
   dateModified: "2026-04-26",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
@@ -152,11 +152,11 @@ export default function SapporoPage() {
               <span className="text-gradient">着物買取 札幌</span>
               <br className="md:hidden" />
               <span className="block mt-2 text-lg md:text-2xl text-gray-700">
-                おすすめ業者5選｜北海道の出張・宅配対応
+                おすすめ業者4選｜北海道の出張・宅配対応
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              札幌・北海道で着物を売りたい方に向けて、出張買取・宅配買取に対応したおすすめ業者5選を比較。北海道ならではの着物事情や高く売るコツもまとめました。
+              札幌・北海道で着物を売りたい方に向けて、出張買取・宅配買取に対応したおすすめ業者4選を比較。北海道ならではの着物事情や高く売るコツもまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
               最終更新：2026年4月26日
@@ -176,8 +176,8 @@ export default function SapporoPage() {
             <nav>
               <ol className="space-y-2 text-sm">
                 <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 札幌・北海道の着物買取事情</a></li>
-                <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 札幌のおすすめ着物買取業者5選</a></li>
-                <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 5社の買取方法・対応エリア比較</a></li>
+                <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 札幌のおすすめ着物買取業者4選</a></li>
+                <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 4社の買取方法・対応エリア比較</a></li>
                 <li><a href="#market" className="text-[#6b4c8a] hover:underline">4. 北海道の着物買取相場</a></li>
                 <li><a href="#area" className="text-[#6b4c8a] hover:underline">5. 北海道の出張買取対応エリア</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">6. 札幌で着物を高く売るコツ</a></li>
@@ -229,7 +229,7 @@ export default function SapporoPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            札幌のおすすめ着物買取業者5選
+            札幌のおすすめ着物買取業者4選
           </h2>
 
           <div className="space-y-6">
@@ -239,16 +239,16 @@ export default function SapporoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。札幌市内には大通・すすきの・琴似・新さっぽろなどに複数の店舗があり、持ち込み買取に便利。北海道全域への無料出張買取にも対応しています。
+                全国2,000店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。札幌市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">店舗・出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">札幌の店舗</p>
-                  <p className="font-semibold">5店舗以上</p>
+                  <p className="font-semibold">公式の店舗検索で確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -256,7 +256,7 @@ export default function SapporoPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">出張対応</p>
-                  <p className="font-semibold">北海道全域</p>
+                  <p className="font-semibold">公式で要確認</p>
                 </div>
               </div>
             </div>
@@ -264,34 +264,6 @@ export default function SapporoPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
-                <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
-              </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取専門の出張買取に強い業者。札幌エリアでも出張買取の評判が高く、自宅にいながら着物を売却できます。冬場の外出が難しい方に特におすすめ。大量の着物もまとめて査定可能です。
-              </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">着物専門査定</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">大量買取に対応</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -319,20 +291,20 @@ export default function SapporoPage() {
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                札幌市内に店舗を持つリユース企業。持ち込み買取に対応しており、着物のほか和装小物や帯もまとめて買取可能。予約不要で気軽に立ち寄れるのが魅力です。
+                東京を中心に展開するリユース企業です。公式サイトに記載されている出張の対応エリアは「東京都内中心、近郊エリア」で、店舗も東京・埼玉にあります。宅配買取はシステムリニューアルのため一時停止中です（公式サイト 2026年12月6日確認）。そのため現在、北海道からは利用できません。宅配買取が再開したら本ページを更新します。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張</p>
+                  <p className="font-semibold">出張・店頭（東京中心）</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">対応エリア</p>
-                  <p className="font-semibold">札幌市内・近郊</p>
+                  <p className="font-semibold">東京都内中心・近郊</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -340,14 +312,14 @@ export default function SapporoPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">予約不要</p>
+                  <p className="font-semibold">宅配は一時停止中</p>
                 </div>
               </div>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第5位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ヒカカク</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -381,7 +353,7 @@ export default function SapporoPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            5社の買取方法・対応エリア比較
+            4社の買取方法・対応エリア比較
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -397,17 +369,10 @@ export default function SapporoPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">買取大吉</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">札幌5店舗以上</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">北海道全域出張対応</td>
+                  <td className="px-4 py-3 text-gray-700">店舗の場所・出張エリアは公式で要確認</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
@@ -418,10 +383,10 @@ export default function SapporoPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-gray-700">札幌市内に店舗</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">北海道は対象外（店舗・出張は東京中心・宅配は一時停止中）</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td>
@@ -552,7 +517,7 @@ export default function SapporoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：着物専門の業者を選ぶ</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは着物の価値を見落とされることがあります。買取大吉やウリエルなど着物専門の査定員がいる業者を選ぶことをおすすめします。</p>
+              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは着物の価値を見落とされることがあります。買取大吉など着物専門の査定員がいる業者を選ぶことをおすすめします。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：複数社で見積もりを比較</h3>
@@ -623,7 +588,7 @@ export default function SapporoPage() {
           <div className="grid md:grid-cols-3 gap-4">
             <Link href="/ranking/" className="card hover:border-[#6b4c8a] transition-colors group block">
               <h3 className="font-bold text-[#6b4c8a] group-hover:text-[#5a3d75] mb-2 text-sm">着物買取おすすめランキング</h3>
-              <p className="text-xs text-gray-600">買取大吉・ウリエルなどおすすめ5社を比較。</p>
+              <p className="text-xs text-gray-600">買取大吉などおすすめの業者を比較。</p>
             </Link>
             <Link href="/articles/takuhai-kaitori/" className="card hover:border-[#6b4c8a] transition-colors group block">
               <h3 className="font-bold text-[#6b4c8a] group-hover:text-[#5a3d75] mb-2 text-sm">宅配買取の流れ</h3>

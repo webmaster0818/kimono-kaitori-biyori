@@ -25,17 +25,17 @@ const faqs = [
   {
     question: "金沢で加賀友禅を高く売れる業者はどこですか？",
     answer:
-      "加賀友禅を高く売るには、着物専門の査定員がいる業者に依頼するのが最善です。買取大吉やウリエルには加賀友禅に精通した査定員が在籍しており、作家名・証紙の有無・状態を総合的に評価して適正価格をつけてくれます。特に人間国宝や有名作家の作品であれば、数十万円〜百万円以上の買取価格がつくこともあります。",
+      "加賀友禅を高く売るには、着物専門の査定員がいる業者に依頼するのが最善です。着物専門の査定員がいる業者であれば、作家名・証紙の有無・状態を総合的に評価して適正価格をつけてくれます。特に人間国宝や有名作家の作品であれば、数十万円〜百万円以上の買取価格がつくこともあります。",
   },
   {
     question: "金沢市内で着物の持ち込み買取はできますか？",
     answer:
-      "はい、金沢市内で持ち込み買取が可能です。買取大吉は金沢市内に店舗を構えており、予約不要で持ち込み査定ができます。また、ウリエルも事前予約で持ち込みに対応しています。金沢駅周辺や香林坊エリアなどアクセスの良い場所に店舗があるため、お出かけのついでに立ち寄ることも可能です。",
+      "はい、金沢市内で持ち込み買取が可能です。店舗の場所と予約の要否は業者ごとに異なるため、各社の公式サイトの店舗検索でご確認ください。",
   },
   {
     question: "石川県の能登地方からでも着物買取を依頼できますか？",
     answer:
-      "はい、能登地方からでも買取を依頼できます。ウリエルや買取大吉は石川県全域で出張買取に対応しており、七尾市・輪島市・珠洲市・羽咋市などにも出張可能です。また、RECLOの宅配買取であれば全国どこからでも送料無料で利用できます。能登半島地震の復興支援として出張費を無料にしている業者もあります。",
+      "はい、能登地方からでも買取を依頼できます。出張の対応エリアは業者ごとに異なるため、七尾市・輪島市・珠洲市・羽咋市などからの依頼は各社の公式サイトでご確認ください（ウリエルの公式の対応エリアに石川県は含まれていません）。また、RECLOの宅配買取であれば全国どこからでも送料無料で利用できます。",
   },
   {
     question: "加賀友禅の証紙がなくても買い取ってもらえますか？",
@@ -243,12 +243,12 @@ export default function KanazawaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。金沢市内に店舗を構え、持ち込み買取が可能です。着物専門の査定員が在籍しており、加賀友禅・牛首紬・加賀繍の価値を正しく評価できます。落款データベースを活用した作家特定も行っており、証紙がない場合でも適正価格での査定が期待できます。出張買取は石川県全域に無料対応しています。
+                全国2,000店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。金沢市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">店舗・出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
@@ -260,7 +260,7 @@ export default function KanazawaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">出張対応</p>
-                  <p className="font-semibold">石川県全域</p>
+                  <p className="font-semibold">公式で要確認</p>
                 </div>
               </div>
             </div>
@@ -268,34 +268,6 @@ export default function KanazawaPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
-                <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
-              </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者で、石川県全域で出張買取に対応しています。加賀友禅の査定実績が豊富で、作家物の高額買取に定評があります。女性査定員の指名も可能。大量の着物をまとめて売りたい場合も、自宅で一括査定してもらえるため便利です。金沢の着物文化に理解のある査定員が丁寧に対応してくれます。
-              </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">作家物高額買取</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">女性査定員対応</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
-              <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -323,20 +295,20 @@ export default function KanazawaPage() {
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                東京を中心に展開するリユース企業で、石川県への出張買取・宅配買取にも対応。着物だけでなく和装小物・帯・草履なども幅広く買い取ってくれます。大量処分や遺品整理にも柔軟に対応。査定料・出張費は無料で、キャンセルも自由です。
+                東京を中心に展開するリユース企業です。公式サイトに記載されている出張の対応エリアは「東京都内中心、近郊エリア」で、店舗も東京・埼玉にあります。宅配買取はシステムリニューアルのため一時停止中です（公式サイト 2026年12月6日確認）。そのため現在、石川県からは利用できません。宅配買取が再開したら本ページを更新します。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配</p>
+                  <p className="font-semibold">出張・店頭（東京中心）</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">対応エリア</p>
-                  <p className="font-semibold">石川県内</p>
+                  <p className="font-semibold">東京都内中心・近郊</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -344,14 +316,14 @@ export default function KanazawaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">和装小物も対応</p>
+                  <p className="font-semibold">宅配は一時停止中</p>
                 </div>
               </div>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <div className="flex items-center gap-3 mb-4">
-                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第5位</span>
+                <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ヒカカク</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
@@ -401,17 +373,10 @@ export default function KanazawaPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">買取大吉</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">金沢市内店舗・加賀友禅に精通</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">石川全域出張・作家物に強い</td>
+                  <td className="px-4 py-3 text-gray-700">店舗の場所・出張エリアは公式で要確認</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
@@ -423,9 +388,9 @@ export default function KanazawaPage() {
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">石川県内出張対応</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">石川県は対象外（店舗・出張は東京中心・宅配は一時停止中）</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td>

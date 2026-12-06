@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const faqs = [
   { question: "群馬の桐生織や伊勢崎絣は高く売れますか？", answer: "はい、桐生織・伊勢崎絣はいずれも国の伝統的工芸品で、状態と証紙が揃っていれば高価買取が期待できます。特に桐生のお召や帯地、証紙付きの上質品は評価が高くなります。証紙がないと正絹であっても査定額が下がるため、購入時の証紙は必ず一緒に査定へ出してください。" },
   { question: "アンティークの伊勢崎銘仙も買取対象ですか？", answer: "はい、大正〜昭和に流行した伊勢崎銘仙は、レトロな柄に人気があり買取対象です。状態の良いもの、柄が魅力的なものはアンティーク着物としてコレクター需要があり、思わぬ値がつくこともあります。シミや傷みがあっても査定可能なので、まとめて査定に出すのがおすすめです。" },
-  { question: "群馬県内で着物の出張買取は無料で来てもらえますか？", answer: "主要な着物買取業者であれば、前橋市・高崎市・桐生市・伊勢崎市など県内全域で無料の出張買取に対応しています。買取大吉やウリエルは出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。まずは電話やLINEで対応エリアを確認するとスムーズです。" },
+  { question: "群馬県内で着物の出張買取は無料で来てもらえますか？", answer: "主要な着物買取業者であれば、前橋市・高崎市・桐生市・伊勢崎市など県内全域で無料の出張買取に対応しています。買取大吉は出張費・査定料・キャンセル料すべて無料で、自宅にいながら査定を受けられます。まずは電話やLINEで対応エリアを確認するとスムーズです。" },
   { question: "群馬で大量の着物をまとめて売れますか？", answer: "はい、出張買取を利用すれば点数制限なく大量の着物をまとめて売却できます。蔵や箪笥に眠っている着物・帯・和装小物をまとめて査定してもらうことで、1点ずつでは値がつきにくい品もまとめ買取で評価されるケースがあります。遺品整理や生前整理でまとまった量がある場合は、事前に点数を伝えておくと当日の査定がスムーズです。" },
   { question: "群馬の着物買取で注意すべき点はありますか？", answer: "突然訪問してきて着物や貴金属の買取を持ちかける「押し買い」には注意してください。信頼できる業者が自ら飛び込み営業をすることはありません。古物商許可を持ち、口コミや実績が確認できる業者を選び、必ず複数社で相見積もりを取ってください。出張買取は契約日を含め8日間のクーリングオフ対象です。" },
 ];
@@ -160,10 +160,10 @@ export default function GunmaPage() {
                 </tr>
               </thead>
               <tbody className="text-gray-600">
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">無店舗で経費を抑え高額査定を狙える出張専門。</td><td className="p-3 border-b border-[#e8ddd0]">出張・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">買取大吉</td><td className="p-3 border-b border-[#e8ddd0]">全国展開で実績豊富。持込・出張の両対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込（宅配買取は非対応）</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ウリエル</td><td className="p-3 border-b border-[#e8ddd0]">出張買取・催事買取の業者。公式の対応エリアは関東・中部・近畿・岡山の17都府県。</td><td className="p-3 border-b border-[#e8ddd0]">群馬は対応エリア外</td></tr>
                 <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">RECLO</td><td className="p-3 border-b border-[#e8ddd0]">ブランド・上質な着物の販路に強み。</td><td className="p-3 border-b border-[#e8ddd0]">宅配・出張</td></tr>
-                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込・宅配</td></tr>
+                <tr><td className="p-3 border-b border-[#e8ddd0] font-medium">ティファナ</td><td className="p-3 border-b border-[#e8ddd0]">幅広い品目を扱い、まとめ売りに対応。</td><td className="p-3 border-b border-[#e8ddd0]">出張・持込は東京都内中心・近郊（宅配買取は一時停止中）</td></tr>
                 <tr><td className="p-3 font-medium">ヒカカク！</td><td className="p-3">一括査定で複数社をまとめて比較できる。</td><td className="p-3">一括査定</td></tr>
               </tbody>
             </table>
