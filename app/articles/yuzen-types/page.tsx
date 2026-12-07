@@ -341,7 +341,7 @@ export default function YuzenTypesPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国700店舗以上展開。友禅の種類・作家・落款を正確に評価できる着物専門査定員が在籍。出張・持ち込み・宅配のすべてに対応。査定料・出張費・キャンセル料すべて無料。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上展開。友禅の種類・作家・落款を正確に評価できる着物専門査定員が在籍。出張・持ち込み・宅配のすべてに対応。査定料・出張費・キャンセル料すべて無料。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

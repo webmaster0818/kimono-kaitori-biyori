@@ -190,7 +190,7 @@ export default function SameDayCashPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手。持ち込み買取は予約不要で、最短30分で査定・現金支払いが完了します。出張買取も当日予約に対応しているエリアがあり、電話一本でスピーディーに手配可能。即日現金化を最も確実に実現できる業者です。
+                全国2,500店舗以上を展開する大手。持ち込み買取は予約不要で、最短30分で査定・現金支払いが完了します。出張買取も当日予約に対応しているエリアがあり、電話一本でスピーディーに手配可能。即日現金化を最も確実に実現できる業者です。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

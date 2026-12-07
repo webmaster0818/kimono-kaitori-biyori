@@ -279,7 +279,7 @@ export default function TsumugiTypesPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国700店舗以上。紬の種類・マルキ数・証紙を正確に評価できる着物専門査定員が在籍。持ち込み・出張・宅配すべてに対応。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上。紬の種類・マルキ数・証紙を正確に評価できる着物専門査定員が在籍。持ち込み・出張・宅配すべてに対応。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

@@ -285,7 +285,7 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開。出張査定・持ち込み査定・宅配査定のすべてに対応し、すべて完全無料。査定だけでもOKで、キャンセル料もかかりません。着物専門の査定員が正確な価値を鑑定します。
+                全国2,500店舗以上を展開。出張査定・持ち込み査定に対応し、査定は無料です（宅配買取は非対応）。査定だけでもOKで、キャンセル料もかかりません。着物専門の査定員が正確な価値を鑑定します。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -302,7 +302,7 @@ export default function FreeAppraisalPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">全国店舗数</p>
-                  <p className="font-semibold">700店舗以上</p>
+                  <p className="font-semibold">2,500店舗以上</p>
                 </div>
               </div>
             </div>

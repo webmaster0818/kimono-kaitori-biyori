@@ -243,7 +243,7 @@ export default function KanazawaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,000店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。金沢市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
+                全国2,500店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。金沢市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

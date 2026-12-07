@@ -1055,7 +1055,7 @@ export default function YukiTsumugiPage() {
                 </h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-2">
-                全国に700店舗以上を展開する大手買取チェーン。着物専門の査定員が在籍しており、結城紬の亀甲数や証紙の評価に精通しています。出張買取・宅配買取に対応しており、査定料・キャンセル料が無料です。
+                全国に2,500店舗以上を展開する大手買取チェーン。着物専門の査定員が在籍しており、結城紬の亀甲数や証紙の評価に精通しています。出張買取・宅配買取に対応しており、査定料・キャンセル料が無料です。
               </p>
               <ul className="text-sm text-gray-600 space-y-1">
                 <li className="flex items-start gap-2">

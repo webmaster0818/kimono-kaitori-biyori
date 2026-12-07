@@ -270,16 +270,16 @@ export default function OsakaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。大阪府内には梅田・難波・天王寺・心斎橋・堺など主要エリアに多数の店舗を構えています。着物専門の査定員が在籍しており、京友禅・西陣織・大島紬など関西で人気の着物の適正査定に定評があります。出張買取は大阪府全域に無料対応。
+                全国2,500店舗以上（公式の表記・2026年12月7日確認）の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。大阪府内の店舗の場所と出張買取の対応範囲は、公式サイトの店舗一覧でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">店舗・出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">府内店舗数</p>
-                  <p className="font-semibold">20店舗以上</p>
+                  <p className="text-gray-500 mb-1">店舗の場所</p>
+                  <p className="font-semibold">公式の店舗一覧で確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -287,7 +287,7 @@ export default function OsakaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">出張対応</p>
-                  <p className="font-semibold">大阪府全域</p>
+                  <p className="font-semibold">範囲は公式で確認</p>
                 </div>
               </div>
             </div>
@@ -430,8 +430,8 @@ export default function OsakaPage() {
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">買取大吉</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">府内20店舗以上・即日出張</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">店舗の場所は公式の店舗一覧で確認</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td>

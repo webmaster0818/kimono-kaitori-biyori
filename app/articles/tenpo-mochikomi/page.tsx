@@ -144,10 +144,10 @@ export default function TenpoMochikomiPage() {
                 <span className="bg-[#c9a76c] text-white text-xs font-bold px-3 py-1 rounded-full">第1位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国700店舗以上を展開し、持ち込み買取に最も強い業者です。予約不要で持ち込みでき、混雑状況にもよりますが最短30分で査定・現金受け取りまで完了します。新宿・池袋・銀座・大阪梅田・名古屋栄・博多など主要エリアの駅近くに店舗があり、アクセスも良好。着物専門の査定員が在籍しており、伝統工芸品や作家物も適正価格で査定してくれます。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国2,500店舗以上を展開し、持ち込み買取に最も強い業者です。予約不要で持ち込みでき、混雑状況にもよりますが最短30分で査定・現金受け取りまで完了します。新宿・池袋・銀座・大阪梅田・名古屋栄・博多など主要エリアの駅近くに店舗があり、アクセスも良好。着物専門の査定員が在籍しており、伝統工芸品や作家物も適正価格で査定してくれます。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">予約</p><p className="font-semibold text-green-600">不要</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">全国店舗数</p><p className="font-semibold">700店舗以上</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">全国店舗数</p><p className="font-semibold">2,500店舗以上</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">査定時間</p><p className="font-semibold">最短30分</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">査定料</p><p className="font-semibold text-green-600">無料</p></div>
               </div>
@@ -347,7 +347,7 @@ export default function TenpoMochikomiPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">関東エリア（東京・神奈川・埼玉・千葉）</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                買取大吉は東京都内だけでも30店舗以上を展開。新宿・池袋・銀座・渋谷・上野など主要ターミナル駅の近くに店舗があり、仕事帰りや買い物ついでに立ち寄れます。ティファナも東京・神奈川に複数店舗があります。<Link href="/articles/tokyo/" className="text-[#6b4c8a] hover:underline">東京の着物買取ガイド</Link>・<Link href="/articles/yokohama/" className="text-[#6b4c8a] hover:underline">横浜の着物買取ガイド</Link>も参考にしてください。
+                買取大吉は全国2,500店舗以上（公式の表記・2026年12月7日確認）で、関東にも店舗があります。店舗の場所は公式サイトの店舗一覧でご確認ください。ティファナの店舗は東京都と埼玉県にあります（当サイトのレビューで公式確認）。<Link href="/articles/tokyo/" className="text-[#6b4c8a] hover:underline">東京の着物買取ガイド</Link>・<Link href="/articles/yokohama/" className="text-[#6b4c8a] hover:underline">横浜の着物買取ガイド</Link>も参考にしてください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

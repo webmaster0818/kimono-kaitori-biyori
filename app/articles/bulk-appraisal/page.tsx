@@ -350,7 +350,7 @@ export default function BulkAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。一括査定サイト経由でも直接でも無料査定に対応。着物専門の査定員がいるため、作家物やブランド品の適正査定に強い。持ち込み・出張・宅配の3つの方法から選べます。
+                全国2,500店舗以上を展開する大手買取専門店。一括査定サイト経由でも直接でも無料査定に対応。着物専門の査定員がいるため、作家物やブランド品の適正査定に強い。持ち込み・出張・宅配の3つの方法から選べます。
               </p>
             </div>
 

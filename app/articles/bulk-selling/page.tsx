@@ -196,7 +196,7 @@ export default function BulkSellingPage() {
                 <span className="bg-[#c9a76c] text-white text-xs font-bold px-3 py-1 rounded-full">第1位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国700店舗以上。出張・持ち込みともに大量買取OK。枚数制限なし・出張費無料。遺品整理にも多数の実績があり安心です。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国2,500店舗以上。出張・持ち込みともに大量買取OK。枚数制限なし・出張費無料。遺品整理にも多数の実績があり安心です。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">大量対応</p><p className="font-semibold text-green-600">制限なし</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">出張費</p><p className="font-semibold text-green-600">無料</p></div>

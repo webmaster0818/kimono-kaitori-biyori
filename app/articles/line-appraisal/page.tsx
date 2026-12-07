@@ -210,7 +210,7 @@ export default function LineAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                公式LINEアカウントで着物のLINE査定に対応。着物専門の査定員が写真をもとに概算額を算出してくれます。返信は通常1営業日以内と迅速。LINE査定後、出張買取・持ち込み買取・宅配買取のいずれかで正式査定に進めます。全国700店舗以上のネットワークが安心感の根拠です。
+                公式LINEアカウントで着物のLINE査定に対応。着物専門の査定員が写真をもとに概算額を算出してくれます。返信は通常1営業日以内と迅速。LINE査定後、出張買取・持ち込み買取・宅配買取のいずれかで正式査定に進めます。全国2,500店舗以上のネットワークが安心感の根拠です。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">返信速度</p><p className="font-semibold">最短数時間</p></div>

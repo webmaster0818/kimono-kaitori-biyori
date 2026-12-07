@@ -268,7 +268,7 @@ export default function ShiboriPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国700店舗以上。絞り染めの種類・技法を正確に評価できる着物専門査定員が在籍。総絞りの振袖や辻が花の高額買取実績も豊富。出張・持ち込み・宅配すべてに対応。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上。絞り染めの種類・技法を正確に評価できる着物専門査定員が在籍。総絞りの振袖や辻が花の高額買取実績も豊富。出張・持ち込み・宅配すべてに対応。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

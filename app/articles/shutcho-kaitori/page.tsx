@@ -492,7 +492,7 @@ export default function ShutchoKaitoriPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">買取大吉</td>
-                  <td className="px-4 py-3 text-gray-600">全国（1,800店以上）</td>
+                  <td className="px-4 py-3 text-gray-600">全国（2,500店舗以上）</td>
                   <td className="px-4 py-3 text-gray-600">無料</td>
                   <td className="px-4 py-3 text-gray-600">即日現金</td>
                   <td className="px-4 py-3 text-gray-600">要相談</td>
@@ -580,7 +580,7 @@ export default function ShutchoKaitoriPage() {
               <h3 className="text-lg font-bold text-gray-900">買取大吉</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
-              買取大吉は全国に1,800店舗以上を展開する大手買取業者です。
+              買取大吉は全国に2,500店舗以上を展開する大手買取業者です。
               店舗数が業界最多のため、出張買取だけでなく店頭買取にも対応でき、
               地方にお住まいの方でもアクセスしやすいのが強みです。
               着物に限らず、ブランド品・貴金属・時計など幅広いジャンルを取り扱っており、
@@ -592,7 +592,7 @@ export default function ShutchoKaitoriPage() {
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    全国1,800店舗以上の圧倒的な店舗網
+                    全国2,500店舗以上の圧倒的な店舗網
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>

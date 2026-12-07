@@ -164,7 +164,7 @@ export default function RankingPage() {
             itemListOrder: "https://schema.org/ItemListOrderDescending",
             numberOfItems: 5,
             itemListElement: [
-              { "@type": "ListItem", position: 1, item: { "@type": "Service", name: "買取大吉", url: "https://kimonokaitori-biyori.com/reviews/daikichi/", serviceType: "着物買取（出張・宅配・店頭）" } },
+              { "@type": "ListItem", position: 1, item: { "@type": "Service", name: "買取大吉", url: "https://kimonokaitori-biyori.com/reviews/daikichi/", serviceType: "着物買取（店舗・出張・催事）" } },
               { "@type": "ListItem", position: 2, item: { "@type": "Service", name: "ウリエル", url: "https://kimonokaitori-biyori.com/reviews/uriel/", serviceType: "着物買取（出張特化）" } },
               { "@type": "ListItem", position: 3, item: { "@type": "Service", name: "RECLO（リクロ）", url: "https://kimonokaitori-biyori.com/reviews/reclo/", serviceType: "着物買取（宅配特化）" } },
               { "@type": "ListItem", position: 4, item: { "@type": "Service", name: "ティファナ", url: "https://kimonokaitori-biyori.com/reviews/tifana/", serviceType: "着物買取" } },
@@ -411,8 +411,8 @@ export default function RankingPage() {
                 <tr className="bg-[#fdf8ed] hover:bg-[#faf5ee]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-[#c9a76c] text-center">1位</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・宅配・店頭</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（1,800店超）</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・店頭・催事（宅配なし）</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,500店舗以上）</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店舗数No.1、着物専門査定員</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">すべて無料</td>
                 </tr>
@@ -458,12 +458,12 @@ export default function RankingPage() {
               <span className="inline-flex items-center justify-center w-10 h-10 bg-[#c9a76c] rounded-full text-sm font-bold">1位</span>
               <div>
                 <h3 className="text-lg font-bold">買取大吉</h3>
-                <p className="text-xs text-white/80">全国1,800店超の圧倒的ネットワーク</p>
+                <p className="text-xs text-white/80">全国2,500店舗以上の圧倒的ネットワーク</p>
               </div>
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                買取大吉は、全国に1,800店舗以上を展開する業界最大級の買取専門店です。店頭持ち込み・出張買取・宅配買取の3つの方法に対応しており、お住まいのエリアや状況に応じて最適な方法を選べます。着物・帯・和装小物すべてに対応し、着物専門の査定員が在籍しているため、適正な価格での査定が期待できます。
+                買取大吉は、全国に2,500店舗以上を展開する業界最大級の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。着物・帯・和装小物すべてに対応し、着物専門の査定員が在籍しているため、適正な価格での査定が期待できます。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -472,11 +472,11 @@ export default function RankingPage() {
                   <ul className="space-y-1.5 text-sm text-gray-700">
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
-                      全国1,800店舗以上で業界最大級の店舗数
+                      全国2,500店舗以上で業界最大級の店舗数
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
-                      出張・宅配・店頭の3つの買取方法に対応
+                      店舗・出張・催事で買取（宅配買取は非対応）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
@@ -887,9 +887,9 @@ export default function RankingPage() {
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-red-400">&times;</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（1,800店超）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,500店舗以上）</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
@@ -921,7 +921,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              3つの買取方法すべてに対応しているのは<strong>買取大吉</strong>と<strong>ティファナ</strong>の2社です。出張買取を重視するなら<strong>ウリエル</strong>、宅配買取のみで良いなら<strong>RECLO</strong>も選択肢に入ります。<strong>ヒカカク！</strong>は比較サイトなので、登録業者の対応方法によって異なります。
+              <strong>買取大吉</strong>は宅配買取に対応していません（店舗・出張・催事）。出張買取を重視するなら<strong>ウリエル</strong>、宅配買取のみで良いなら<strong>RECLO</strong>も選択肢に入ります。<strong>ヒカカク！</strong>は比較サイトなので、登録業者の対応方法によって異なります。
             </p>
           </div>
 
@@ -1007,7 +1007,7 @@ export default function RankingPage() {
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-gray-400">宅配なし</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
@@ -1038,7 +1038,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              手数料面で最も安心なのは<strong>買取大吉</strong>と<strong>ウリエル</strong>です。査定料・出張料・キャンセル料・返送料のすべてが無料なので、気軽に査定を依頼できます。ティファナも同様にすべて無料です。RECLOは宅配買取の返送料について条件が設けられていますので、利用前に確認が必要です。ヒカカク！はプラットフォームとしての利用料は無料ですが、実際の買取業者の手数料は各社に確認が必要です。
+              手数料面で最も安心なのは<strong>買取大吉</strong>と<strong>ウリエル</strong>です。査定料・出張料・キャンセル料が無料です（買取大吉は宅配買取がないため返送料はかかりません）。ティファナも同様にすべて無料です。RECLOは宅配買取の返送料について条件が設けられていますので、利用前に確認が必要です。ヒカカク！はプラットフォームとしての利用料は無料ですが、実際の買取業者の手数料は各社に確認が必要です。
             </p>
           </div>
 
@@ -1208,7 +1208,7 @@ export default function RankingPage() {
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭:即日 / 出張:2〜3日で訪問</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭・出張:即日 / 宅配:3〜5日</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭・出張:即日（宅配買取なし）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
@@ -1268,7 +1268,7 @@ export default function RankingPage() {
               <ul className="space-y-1.5 text-sm text-gray-700 mb-3">
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] shrink-0">&#10003;</span>
-                  全国1,800店舗以上で自宅から近い店舗が見つかりやすい
+                  全国2,500店舗以上で自宅から近い店舗が見つかりやすい
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] shrink-0">&#10003;</span>
@@ -1518,7 +1518,7 @@ export default function RankingPage() {
                 <span className="inline-flex items-center justify-center w-8 h-8 bg-[#e8a0b6] text-white rounded-full text-sm font-bold shrink-0">1</span>
                 <div>
                   <p className="text-sm font-bold text-gray-900 mb-1">店舗に着物を持参</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の店舗に着物を持ち込みます。予約不要で受け付けている店舗も多いですが、混雑を避けるために事前に電話で確認しておくとスムーズです。買取大吉は全国1,800店超なので、最寄りの店舗が見つかりやすい傾向があります。</p>
+                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の店舗に着物を持ち込みます。予約不要で受け付けている店舗も多いですが、混雑を避けるために事前に電話で確認しておくとスムーズです。買取大吉は全国2,500店舗以上なので、最寄りの店舗が見つかりやすい傾向があります。</p>
                 </div>
               </div>
               <div className="flex gap-4 items-start">

@@ -206,7 +206,7 @@ export default function MovingSalePage() {
                 <span className="bg-[#c9a76c] text-white text-xs font-bold px-3 py-1 rounded-full">第1位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国700店舗以上展開。持ち込み買取は予約不要で即日対応、出張買取も当日予約可能。引っ越し前の急ぎのケースに最も頼りになる業者です。着物だけでなく和装小物・帯もまとめて買い取ってくれるので、一度で片付きます。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国2,500店舗以上展開。持ち込み買取は予約不要で即日対応、出張買取も当日予約可能。引っ越し前の急ぎのケースに最も頼りになる業者です。着物だけでなく和装小物・帯もまとめて買い取ってくれるので、一度で片付きます。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">即日対応</p><p className="font-semibold text-green-600">持込・出張OK</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">大量買取</p><p className="font-semibold text-green-600">点数制限なし</p></div>

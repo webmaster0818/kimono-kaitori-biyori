@@ -183,7 +183,7 @@ export default function AppGuidePage() {
 
           <div className="space-y-4">
             {[
-              { rank: "第1位", name: "買取大吉", color: "#c9a76c", desc: "LINE査定対応。全国700店舗以上で持ち込み・出張・宅配すべて対応。スマホで相場を確認してから来店もOK。", app: "LINE査定・Web申込" },
+              { rank: "第1位", name: "買取大吉", color: "#c9a76c", desc: "LINE査定対応。全国2,500店舗以上で持ち込み・出張に対応（宅配買取は非対応）。スマホで相場を確認してから来店もOK。", app: "LINE査定・Web申込" },
               { rank: "第2位", name: "ウリエル", color: "#6b4c8a", desc: "LINE査定対応。着物専門の査定員がLINEで丁寧に査定。出張買取も全国対応で、スマホ査定→出張買取の流れがスムーズ。", app: "LINE査定・Web申込" },
               { rank: "第3位", name: "RECLO（リクロ）", color: "#6b4c8a", desc: "スマホ写真査定に最も力を入れている業者。24時間受付のオンライン査定で、通勤中でもサクッと概算額がわかる。海外販路で高額査定。", app: "写真査定・Web申込（24時間）" },
               { rank: "第4位", name: "ティファナ", color: "#6b4c8a", desc: "Web申込対応。スマホからの出張買取・宅配買取申し込みが可能。着物以外もまとめて対応。", app: "Web申込" },

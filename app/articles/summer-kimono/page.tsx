@@ -304,7 +304,7 @@ export default function SummerKimonoPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国700店舗以上。宮古上布・越後上布などの高級上布の査定実績が豊富。夏着物の種類・素材を正確に判別できる着物専門査定員が在籍。出張・持ち込み・宅配すべてに対応。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上。宮古上布・越後上布などの高級上布の査定実績が豊富。夏着物の種類・素材を正確に判別できる着物専門査定員が在籍。出張・持ち込み・宅配すべてに対応。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

@@ -324,7 +324,7 @@ export default function ElderlyGuidePage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国700店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。査定員の対応が丁寧で、高齢者にも分かりやすく説明してくれると口コミで評判です。クーリングオフの説明も書面で行ってくれます。
+                全国2,500店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。査定員の対応が丁寧で、高齢者にも分かりやすく説明してくれると口コミで評判です。クーリングオフの説明も書面で行ってくれます。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

@@ -8,14 +8,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "買取大吉の着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "買取大吉の着物買取サービスを検証。全国2,000店超の実績、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・小物の買取を検討中の方必見。",
+    "買取大吉の着物買取サービスを検証。全国2,500店舗以上の実績、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・小物の買取を検討中の方必見。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/daikichi/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "買取大吉の着物買取｜口コミ・評判・買取実績を検証",
     description:
-      "買取大吉の着物買取サービスを検証。全国2,000店超の実績、査定員の質、買取価格の相場を公開情報と実売データにもとづいてレビュー。",
+      "買取大吉の着物買取サービスを検証。全国2,500店舗以上の実績、査定員の質、買取価格の相場を公開情報と実売データにもとづいてレビュー。",
     url: "https://kimonokaitori-biyori.com/reviews/daikichi/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,7 +27,7 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "買取大吉の着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "買取大吉の着物買取サービスを検証。全国2,000店超の実績、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。",
+    "買取大吉の着物買取サービスを検証。全国2,500店舗以上の実績、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。",
   datePublished: "2026-04-15",
   dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
@@ -67,7 +67,7 @@ const faqStructuredData = {
       name: "買取大吉の出張買取はどの地域に対応していますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "買取大吉は全国2,000店舗以上を展開しており、ほぼ全国で出張買取に対応しています。お近くの店舗に問い合わせることで対応エリアを確認できます。",
+        text: "買取大吉は全国2,500店舗以上を展開しており、ほぼ全国で出張買取に対応しています。お近くの店舗に問い合わせることで対応エリアを確認できます。",
       },
     },
     {
@@ -118,7 +118,7 @@ const localBusinessStructuredData = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "買取大吉",
-  "description": "買取大吉は全国2,000店舗超を展開する着物買取サービスです。店舗・出張・催事の3つの買取方法に対応。",
+  "description": "買取大吉は全国2,500店舗以上を展開する着物買取サービスです。店舗・出張・催事の3つの買取方法に対応。",
 };
 
 export default function DaikichiReviewPage() {
@@ -174,7 +174,7 @@ export default function DaikichiReviewPage() {
             を検証
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            全国2,000店舗以上を展開する買取大吉。着物買取においても専門査定員が在籍し、振袖・訪問着・帯・和装小物まで幅広く対応しています。
+            全国2,500店舗以上（公式サイトの表記・2026年12月7日確認）を展開する買取大吉。着物買取においても専門査定員が在籍し、振袖・訪問着・帯・和装小物まで幅広く対応しています。
             本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、買取大吉の着物買取サービスを検証します。
           </p>
         </header>
@@ -234,7 +234,7 @@ export default function DaikichiReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     店舗数
                   </th>
-                  <td className="px-4 py-3">全国2,000店舗以上</td>
+                  <td className="px-4 py-3">全国2,500店舗以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -285,7 +285,7 @@ export default function DaikichiReviewPage() {
             ※本ページに記載のサービス情報（買取方法・対応エリア・手数料・クーリングオフ等）は、公式サイト（kaitori-daikichi.jp）で2026年7月に確認しています。店舗数など一部の項目は最新状況が変動する場合がありますので、ご利用前に必ず公式サイトで最新の内容をご確認ください。
           </p>
           <p className="mt-4 text-gray-600 leading-relaxed">
-            買取大吉は、株式会社エンパワーが運営する大手買取チェーンです。フランチャイズ展開により全国2,000店舗以上を有し、
+            買取大吉は、株式会社エンパワーが運営する大手買取チェーンです。フランチャイズ展開により全国2,500店舗以上を有し、
             着物をはじめ、ブランド品・貴金属・切手・骨董品など幅広いジャンルの買取を行っています。
             着物買取では専門の査定員が在籍しており、証紙や落款の確認、生地の状態チェックなど
             専門的な視点で適正な査定を行ってくれる点が特徴です。
@@ -322,7 +322,7 @@ export default function DaikichiReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    全国2,000店舗以上の圧倒的なネットワークで、どこに住んでいても利用しやすい
+                    全国2,500店舗以上の圧倒的なネットワークで、どこに住んでいても利用しやすい
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -506,7 +506,7 @@ export default function DaikichiReviewPage() {
                     近くの店舗で気軽に査定してほしい方
                   </span>
                   <p className="mt-1 text-gray-600">
-                    全国2,000店舗以上あるため、自宅や職場の近くに店舗がある可能性があります。
+                    全国2,500店舗以上あるため、自宅や職場の近くに店舗がある可能性があります。
                     予約なしでも対応可能な店舗が多く、買い物のついでに立ち寄れます。
                   </p>
                 </div>
@@ -600,7 +600,7 @@ export default function DaikichiReviewPage() {
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-4">
               <p className="text-sm font-bold text-gray-900 mb-1">3. 店舗によって対応に差がある</p>
               <p className="text-sm text-gray-700">
-                全国2,000店以上のフランチャイズ展開のため、スタッフの経験値や対応品質に差が出ることがあります。口コミで最寄り店舗の評判を事前にチェックするのがおすすめです。
+                全国2,500店舗以上のフランチャイズ展開のため、スタッフの経験値や対応品質に差が出ることがあります。口コミで最寄り店舗の評判を事前にチェックするのがおすすめです。
               </p>
             </div>
           </div>
@@ -662,7 +662,7 @@ export default function DaikichiReviewPage() {
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
                 A.
-                買取大吉は全国2,000店舗以上を展開しており、ほぼ全国で出張買取に対応しています。
+                買取大吉は全国2,500店舗以上を展開しており、ほぼ全国で出張買取に対応しています。
                 ただし、一部離島や山間部では対応できない場合があります。
                 お近くの店舗に電話で問い合わせるか、公式サイトから対応エリアを確認できます。
               </div>
@@ -712,7 +712,7 @@ export default function DaikichiReviewPage() {
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              買取大吉は、全国2,000店舗以上の圧倒的なネットワークと、店舗・出張・催事の3つの買取方法に対応する
+              買取大吉は、全国2,500店舗以上の圧倒的なネットワークと、店舗・出張・催事の3つの買取方法に対応する
               総合力の高い買取業者です。着物専門の査定員が在籍しており、振袖・訪問着・帯・和装小物まで幅広く対応。
               手数料がすべて無料なので、初めて着物を売る方でも安心して利用できます。
             </p>

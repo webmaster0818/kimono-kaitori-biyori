@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const faqs = [
   { question: "買取大吉とウリエル、どちらが着物を高く買い取ってくれますか？", answer: "一概には言えません。買取大吉はフランチャイズ展開のため店舗によって査定額にばらつきがあります。ウリエルは直営で統一された基準の査定を行います。着物の種類や状態によって有利な方が異なるため、両社に査定を依頼して比較することをおすすめします。" },
   { question: "買取大吉とウリエルは同時に査定を依頼しても大丈夫ですか？", answer: "はい、問題ありません。むしろ複数社に査定を依頼して比較することは、高く売るための基本テクニックです。どちらも査定料・キャンセル料は無料なので、気軽に相見積もりが取れます。" },
-  { question: "地方在住ですが、どちらが出張買取に来てもらいやすいですか？", answer: "買取大吉は全国1,800店超の店舗網があるため、地方でも近くに店舗がある可能性があります。ウリエルは直営の出張買取で全国対応しており、地方でも出張費無料で対応しています。どちらも利用できますが、店舗持ち込みを希望する場合は買取大吉、出張買取を希望する場合はウリエルが便利です。" },
+  { question: "地方在住ですが、どちらが出張買取に来てもらいやすいですか？", answer: "買取大吉は全国2,500店舗以上の店舗網があるため、地方でも近くに店舗がある可能性があります。ウリエルは直営の出張買取で全国対応しており、地方でも出張費無料で対応しています。どちらも利用できますが、店舗持ち込みを希望する場合は買取大吉、出張買取を希望する場合はウリエルが便利です。" },
   { question: "作家物の着物を売る場合、どちらがおすすめですか？", answer: "作家物や人間国宝の着物など高額品の場合は、ウリエルの方がおすすめです。ウリエルは着物の専門知識を持つ査定員が在籍しており、作家物の価値を正確に評価できる傾向があります。買取大吉はフランチャイズ店のため、着物の専門知識が店舗によって異なります。" },
   { question: "買取大吉とウリエル、初めて着物を売る場合はどちらが安心ですか？", answer: "初めて着物を売る場合、どちらも手数料無料で安心して利用できます。買取大吉は全国に店舗があるため店頭で直接相談しやすく、ウリエルは出張買取での丁寧な説明が好評です。不安がある場合は、まず近くの買取大吉の店舗に持ち込んで相場を確認し、その後ウリエルの出張買取で比較するのがおすすめです。" },
 ];
@@ -72,7 +72,7 @@ export default function DaikichiVsUrielPage() {
             <span className="text-[#6b4c8a]">比較</span>｜どちらに売るべき？
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            着物を売ろうと考えた時、「買取大吉とウリエル、どちらが良いのか？」と迷う方は多いでしょう。買取大吉は全国1,800店超のフランチャイズチェーン、ウリエルは直営で着物買取に注力するサービスと、両社の特徴は大きく異なります。本記事では、運営形態・買取方法・査定の質・買取価格・口コミなど6つの視点で比較し、あなたの着物はどちらに売るべきかを解説します。
+            着物を売ろうと考えた時、「買取大吉とウリエル、どちらが良いのか？」と迷う方は多いでしょう。買取大吉は全国2,500店舗以上のフランチャイズチェーン、ウリエルは直営で着物買取に注力するサービスと、両社の特徴は大きく異なります。本記事では、運営形態・買取方法・査定の質・買取価格・口コミなど6つの視点で比較し、あなたの着物はどちらに売るべきかを解説します。
           </p>
         </header>
 
@@ -97,7 +97,7 @@ export default function DaikichiVsUrielPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">運営会社</td><td className="px-4 py-3 text-center">株式会社エンパワー</td><td className="px-4 py-3 text-center">株式会社プレミアバリュー</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">運営形態</td><td className="px-4 py-3 text-center">フランチャイズ</td><td className="px-4 py-3 text-center">直営</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">店舗数</td><td className="px-4 py-3 text-center">全国1,800店超</td><td className="px-4 py-3 text-center">限定的</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">店舗数</td><td className="px-4 py-3 text-center">全国2,500店舗以上</td><td className="px-4 py-3 text-center">限定的</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">買取方法</td><td className="px-4 py-3 text-center">出張・店頭・宅配</td><td className="px-4 py-3 text-center">出張・店頭・宅配</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">対応エリア</td><td className="px-4 py-3 text-center">全国</td><td className="px-4 py-3 text-center">全国</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">手数料</td><td className="px-4 py-3 text-center">完全無料</td><td className="px-4 py-3 text-center">完全無料</td></tr>
@@ -114,7 +114,7 @@ export default function DaikichiVsUrielPage() {
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-[#6b4c8a] mb-3">買取大吉</h3>
               <ul className="text-sm text-gray-700 space-y-2">
-                <li>全国1,800店超の店舗で持ち込み可能</li>
+                <li>全国2,500店舗以上の店舗で持ち込み可能</li>
                 <li>出張買取は店舗所在地周辺が中心</li>
                 <li>宅配買取にも対応</li>
                 <li>店舗が多いため、近くで気軽に持ち込める</li>
@@ -251,7 +251,7 @@ export default function DaikichiVsUrielPage() {
         <section className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：迷ったら両社に査定を依頼するのが正解</h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">買取大吉とウリエルは、それぞれ異なる強みを持つ買取サービスです。買取大吉は全国1,800店超の圧倒的な店舗ネットワークと気軽に持ち込める利便性が魅力。ウリエルは直営による統一された査定基準と着物の専門性の高さが強みです。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">買取大吉とウリエルは、それぞれ異なる強みを持つ買取サービスです。買取大吉は全国2,500店舗以上の圧倒的な店舗ネットワークと気軽に持ち込める利便性が魅力。ウリエルは直営による統一された査定基準と着物の専門性の高さが強みです。</p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">着物を最も高く売るためには、一社だけに依頼するのではなく、両社に査定を依頼して比較するのが正解です。どちらも査定料・キャンセル料は完全無料なので、リスクなく相見積もりが取れます。</p>
             <p className="text-gray-700 text-sm leading-relaxed">まずは気軽に査定を依頼し、納得のいく価格で大切な着物を手放してください。</p>
           </div>

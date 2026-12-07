@@ -385,7 +385,7 @@ export default function FleaVsDealerPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm text-gray-700">全国700店舗以上。持ち込み・出張・宅配に対応。着物専門の査定員が適正価格を提示。</p>
+              <p className="text-sm text-gray-700">全国2,500店舗以上。持ち込み・出張・宅配に対応。着物専門の査定員が適正価格を提示。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>
