@@ -4,9 +4,9 @@ import Breadcrumb from "../components/Breadcrumb";
 import { GOOGLE_REVIEWS } from "../lib/googleReviews";
 
 export const metadata: Metadata = {
-  title: "着物買取業者11社のレビュー一覧｜Googleクチコミの実査と公式情報の比較",
+  title: "着物買取業者12社のレビュー一覧｜Googleクチコミの実査と公式情報の比較",
   description:
-    "着物買取の主要11社を、各社の公式サイトで確認した情報と、Googleクチコミで実際に確認した評価・件数（確認日つき）で比較した一覧です。クチコミの本文は投稿者に著作権があるため転載せず、評価・件数と出典リンクを掲載しています。",
+    "着物買取の主要12社を、各社の公式サイトで確認した情報と、Googleクチコミで実際に確認した評価・件数（確認日つき）で比較した一覧です。クチコミの本文は投稿者に著作権があるため転載せず、評価・件数と出典リンクを掲載しています。",
   alternates: { canonical: "https://kimonokaitori-biyori.com/reviews/" },
 };
 
@@ -19,6 +19,7 @@ const companies: { slug: string; name: string; label: string }[] = [
   { slug: "mangakuya", name: "まんがく屋", label: "まんがく屋の着物買取｜口コミ・評判を検証" },
   { slug: "otakaraya", name: "おたからや", label: "おたからやの着物買取｜フランチャイズ店の実力を検証" },
   { slug: "reclo", name: "RECLO", label: "RECLO（リクロ）の着物買取｜宅配買取の評判・口コミを検証" },
+  { slug: "tansuya", name: "たんす屋", label: "たんす屋の着物買取｜宅配・持ち込みの条件と口コミの掲載状況" },
   { slug: "the-gold", name: "ザ・ゴールド", label: "ザ・ゴールドの着物買取｜口コミ・評判を検証" },
   { slug: "tifana", name: "ティファナ", label: "ティファナの着物買取｜総合リサイクル店の実力を検証" },
   { slug: "uriel", name: "ウリエル", label: "ウリエルの着物買取｜出張買取の評判・口コミを検証" },
@@ -31,7 +32,7 @@ export default function ReviewsIndex() {
       <section className="py-10 md:py-14 section-primary-light">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <span className="inline-block px-4 py-1.5 text-xs font-semibold rounded-full bg-[#6b4c8a] text-white mb-4 tracking-wide">業者レビュー</span>
-          <h1 className="text-2xl md:text-3xl font-bold mb-3"><span className="text-gradient">着物買取業者11社のレビュー</span></h1>
+          <h1 className="text-2xl md:text-3xl font-bold mb-3"><span className="text-gradient">着物買取業者12社のレビュー</span></h1>
           <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
             主要な着物買取業者を、各社の公式サイトで確認した情報と、Googleクチコミで実際に確認した評価・件数で比較しました。
           </p>

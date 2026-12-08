@@ -189,7 +189,7 @@ export default function Page() {
           <h3 className="font-bold text-[#6b4c8a] mb-2 mt-6 text-base">トレファク出張買取</h3>
           <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-4">古い着物、証紙のない着物、紋入り、男性用の着物も査定の対象としています。喪服は対象外ですが、黒留袖などの一部の紋付は査定を受け付けています。支払いは現金または後日の振込です。</p>
           <h3 className="font-bold text-[#6b4c8a] mb-2 mt-6 text-base">たんす屋</h3>
-          <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-4">着物・帯・和装品だけを扱うリユース着物専門の会社です。宅配買取では、往路の送料と振込手数料をたんす屋が負担します（佐川急便の着払いを利用した場合）。査定結果に納得できない場合は返却に対応し、返却時の送料は利用者の負担です。</p>
+          <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-4">着物・帯・和装品だけを扱うリユース着物専門の会社です。宅配買取では、往路の送料と振込手数料をたんす屋が負担します（佐川急便の着払いを利用した場合）。査定結果に納得できない場合は返却に対応し、返却時の送料は利用者の負担です。申し込み方法や査定期間の記載は<Link href="/reviews/tansuya/" className="text-[#6b4c8a] underline">たんす屋の着物買取</Link>にまとめています。</p>
         </div>
       </section>
 
