@@ -702,7 +702,7 @@ export default function RankingPage() {
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                ティファナは、東京・神奈川を中心に展開する総合リサイクルショップです。着物・帯はもちろん、家電・家具・ブランド品・古着など幅広いジャンルの買取に対応しています。ノーブランドの着物からハイブランドの着物まで幅広く受け付けているのが特徴で、出張・宅配・店頭の3つの買取方法に対応しています。他社で断られた着物でも査定してもらえる可能性があります。
+                ティファナは、東京都・埼玉県に17店舗（公式の店舗一覧・2026年11月29日確認）を展開する総合リサイクルショップです。着物・帯はもちろん、家電・家具・ブランド品・古着など幅広いジャンルの買取に対応しています。ノーブランドの着物からハイブランドの着物まで幅広く受け付けているのが特徴で、出張・宅配・店頭の買取方法がありますが、宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年12月8日確認）。他社で断られた着物でも査定してもらえる可能性があります。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -715,7 +715,7 @@ export default function RankingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#5b8a6b] shrink-0">&#9679;</span>
-                      出張・宅配・店頭の3つの買取方法に対応
+                      出張・店頭に対応（宅配は2026年12月8日時点で一時停止中）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#5b8a6b] shrink-0">&#9679;</span>

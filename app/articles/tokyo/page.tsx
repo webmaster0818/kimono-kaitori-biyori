@@ -305,12 +305,12 @@ export default function TokyoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者で、出張買取の対応力が東京エリアでトップクラスです。経験豊富な着物専門の査定員が自宅まで訪問し、一点一点丁寧に査定してくれます。特に大量の着物をまとめて売りたい場合に便利です。女性査定員の指名も可能で、一人暮らしの方でも安心です。
+                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。公式の対応エリアに東京都が含まれています。市区町村ごとの対応は申込前に公式サイトでご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
+                  <p className="font-semibold">出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
@@ -363,7 +363,7 @@ export default function TokyoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                東京都内を中心に展開するリユース企業で、着物の持ち込み買取・出張買取に対応しています。東京・神奈川に複数の店舗があり、予約なしでの持ち込みも可能です。着物だけでなく和装小物や帯もまとめて買い取ってくれるため、遺品整理や断捨離の際にも便利です。
+                東京都内を中心に展開するリユース企業で、着物の持ち込み買取・出張買取に対応しています。公式の店舗一覧には東京都・埼玉県の17店舗が掲載されており（2026年11月29日確認）、予約なしでの持ち込みも可能です。着物だけでなく和装小物や帯もまとめて買い取ってくれるため、遺品整理や断捨離の際にも便利です。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -372,7 +372,7 @@ export default function TokyoPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">対応エリア</p>
-                  <p className="font-semibold">東京・神奈川</p>
+                  <p className="font-semibold">東京・埼玉の店舗</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>

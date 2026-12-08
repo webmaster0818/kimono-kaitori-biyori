@@ -298,12 +298,12 @@ export default function OsakaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者。大阪エリアでは出張買取の対応力が高く、大阪市内であれば最短即日で査定員が訪問します。大量の着物も一括で査定してくれるため、遺品整理やタンスの整理に最適です。女性の査定員を指名できるのも安心ポイント。
+                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。公式の対応エリアに大阪府が含まれています。訪問日時や市区町村ごとの対応は申込前に公式サイトでご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
+                  <p className="font-semibold">出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>

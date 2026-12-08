@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "ティファナの着物買取｜総合リサイクル店の実力を検証",
   description:
-    "ティファナの着物買取サービスを検証。総合リサイクルショップならではの幅広い対応力、出張・宅配・店頭の3つの買取方法、ノーブランドからハイブランドまで対応する実力を口コミとともにレビュー。",
+    "ティファナの着物買取サービスを検証。総合リサイクルショップならではの幅広い対応力、出張・店頭の買取（宅配は一時停止中）、ノーブランドからハイブランドまで対応する実力を口コミとともにレビュー。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/tifana/",
   },
@@ -28,7 +28,7 @@ const articleStructuredData = {
   description:
     "ティファナの着物買取サービスを検証。総合リサイクルショップの実力を口コミとともにレビュー。",
   datePublished: "2026-04-15",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-08",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -236,7 +236,7 @@ export default function TifanaReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     買取方法
                   </th>
-                  <td className="px-4 py-3">出張買取・宅配買取・店頭買取</td>
+                  <td className="px-4 py-3">出張買取・店頭買取（宅配買取は公式で「システムリニューアルのため一時停止」と案内・2026年12月8日確認）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -333,7 +333,7 @@ export default function TifanaReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    出張・宅配・店頭の3つの買取方法から選べる
+                    出張・店頭から選べる（宅配は2026年12月8日時点で一時停止中）
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -509,6 +509,7 @@ export default function TifanaReviewPage() {
           <h3 className="text-lg font-bold text-gray-900 mb-4">
             宅配買取の場合
           </h3>
+          <p className="text-sm text-[#8a4b2b] bg-[#fdf2f2] rounded-lg p-3 mb-4">※ティファナの宅配買取は、公式サイトで「宅配買取のサービス・ECサイトをシステムリニューアルのため一時停止しております。」と案内されています（2026年12月8日確認）。再開までは下記の流れで申し込めません。</p>
           <div className="space-y-6">
             <div className="flex gap-4">
               <div className="flex flex-col items-center">

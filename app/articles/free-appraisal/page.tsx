@@ -313,12 +313,12 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物専門の出張査定に特に強い業者。経験豊富な査定員が自宅まで訪問し、1枚1枚丁寧に査定。査定だけの利用もOKで、無理な営業は一切ありません。
+                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。出張買取は査定料・出張料・キャンセル料が無料で、査定だけの利用もできます（当サイトのレビューで公式確認）。対応エリアは申込前に公式サイトでご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定方法</p>
-                  <p className="font-semibold">出張・宅配・持込</p>
+                  <p className="font-semibold">出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定のみ</p>

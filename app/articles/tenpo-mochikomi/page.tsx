@@ -186,10 +186,10 @@ export default function TenpoMochikomiPage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第4位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">東京・神奈川を中心に複数の店舗を展開するリユース企業。予約なしで着物の持ち込みが可能です。着物だけでなく和装小物・帯・草履もまとめて持ち込めるため、一度で全て片付きます。店舗での査定はその場で現金化可能です。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">東京都・埼玉県に17店舗（公式の店舗一覧・2026年11月29日確認）を展開するリユース企業。予約なしで着物の持ち込みが可能です。着物だけでなく和装小物・帯・草履もまとめて持ち込めるため、一度で全て片付きます。店舗での査定はその場で現金化可能です。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">予約</p><p className="font-semibold text-green-600">不要</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">エリア</p><p className="font-semibold">東京・神奈川中心</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">エリア</p><p className="font-semibold">東京・埼玉</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">査定料</p><p className="font-semibold text-green-600">無料</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">特徴</p><p className="font-semibold">和装小物も持込OK</p></div>
               </div>
