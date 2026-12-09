@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "宮城県の郡部からでも着物買取を依頼できますか？",
     answer:
-      "出張買取の対応エリアは業者ごとに異なります。石巻市・大崎市・登米市・気仙沼市などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。宅配買取であれば全国どこからでも利用できます（RECLOは送料無料と公式サイトに記載）。",
+      "出張買取の対応エリアは業者ごとに異なります。石巻市・大崎市・登米市・気仙沼市などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。宅配買取の受付地域と送料の条件も業者ごとに異なるため、各社の公式サイトでご確認ください。",
   },
   {
     question: "仙台で着物と一緒に帯や和装小物も買い取ってもらえますか？",
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "仙台・宮城エリアで着物を高く売るためのおすすめ買取業者4選。出張・宅配の対応状況を比較。",
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-09",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function SendaiPage() {
               仙台・宮城県で着物を売りたい方に向けて、宮城県から依頼できるおすすめ業者4選を比較。各社の特徴、対応エリア、買取実績をまとめました。東北地方は伝統工芸品の産地でもあり、適正な価値をつけてくれる業者選びが重要です。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年5月17日
+              最終更新：2026年12月9日
             </p>
           </div>
         </div>
@@ -311,24 +311,24 @@ export default function SendaiPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つブランド品買取業者です。仙台からの宅配買取は送料無料で、梱包キットも無料で届けてもらえるため手間がかかりません。オンラインでの事前査定にも対応しており、スマホで写真を撮るだけで概算査定額がわかります。海外販路を持っているため、日本国内の相場より高い買取価格が期待できるのが強みです。忙しい方や近くに買取店がない宮城県郡部の方には特におすすめです。
+                RECLO（リクロ）の公式買取サービスはブランドバッグ・衣料・時計・ジュエリーなどのブランド品が中心で、当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした（<a href="/reviews/reclo/" className="text-[#6b4c8a] underline">RECLOのレビュー</a>）。2026年12月9日時点では買取サイトがメンテナンス中で、内容を確認できません。着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">宅配・出張</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">海外販路あり</p>
+                  <p className="font-semibold">ブランド品が中心</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">事前査定対応</p>
+                  <p className="font-semibold">着物の受付は未確認</p>
                 </div>
               </div>
             </div>
@@ -423,9 +423,9 @@ export default function SendaiPage() {
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">宅配メイン・全国対応</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">着物の受付は公式で未確認（買取サイトはメンテナンス中）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
@@ -610,7 +610,7 @@ export default function SendaiPage() {
                 コツ1：複数の業者に無料査定を依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                仙台は東京ほど業者の選択肢が多くないからこそ、利用できる業者すべてに査定を依頼することが重要です。持ち込み・出張・宅配と異なる方法で3社以上に見積もりを取ってください。宮城県は出張のエリア確認が必要なので、宅配買取（RECLO）やヒカカクの一括査定も組み合わせると選択肢を広げられます。
+                仙台は東京ほど業者の選択肢が多くないからこそ、利用できる業者すべてに査定を依頼することが重要です。持ち込み・出張・宅配と異なる方法で3社以上に見積もりを取ってください。宮城県は出張のエリア確認が必要なので、宅配買取やヒカカクの一括査定も組み合わせると選択肢を広げられます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

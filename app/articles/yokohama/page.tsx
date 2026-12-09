@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "神奈川県で着物の宅配買取は利用できますか？",
     answer:
-      "はい、RECLOの宅配買取なら神奈川県のどこからでも利用できます（送料などの条件はRECLOの公式サイトでご確認ください）。ウリエルは出張・催事の買取で、宅配買取の案内は公式にありません。梱包キットも無料で届けてもらえるので、自宅から一歩も出ずに着物を売却可能です。",
+      "宅配買取に対応している業者を選べば利用できます。受付地域・送料・梱包キットの有無は業者ごとに異なるため、各社の公式サイトでご確認ください。ウリエルは出張・催事の買取で、宅配買取の案内は公式にありません。",
   },
   {
     question: "古い着物やシミがある着物でも買い取ってもらえますか？",
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "横浜・神奈川で着物を高く売るためのおすすめ買取業者5選。出張買取対応も充実。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-09",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function YokohamaPage() {
               横浜・神奈川で着物を売りたい方に向けて、出張買取・持ち込み・宅配に対応したおすすめ業者5選を比較。横浜エリアならではの着物事情や高く売るコツもまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月9日
             </p>
           </div>
         </div>
@@ -295,24 +295,24 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つRECLOは、横浜からでも送料無料で着物を送れます。梱包キットも無料提供。海外販路を活かした高額査定が期待でき、自宅から手軽に利用できます。
+                RECLO（リクロ）の公式買取サービスはブランドバッグ・衣料・時計・ジュエリーなどのブランド品が中心で、当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした（<a href="/reviews/reclo/" className="text-[#6b4c8a] underline">RECLOのレビュー</a>）。2026年12月9日時点では買取サイトがメンテナンス中で、内容を確認できません。着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">宅配・出張</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">海外販路あり</p>
+                  <p className="font-semibold">ブランド品が中心</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">事前査定対応</p>
+                  <p className="font-semibold">着物の受付は未確認</p>
                 </div>
               </div>
             </div>
@@ -412,9 +412,9 @@ export default function YokohamaPage() {
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">宅配メイン</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">着物の受付は公式で未確認（買取サイトはメンテナンス中）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>

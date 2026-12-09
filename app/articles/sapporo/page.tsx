@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "北海道の地方都市でも着物買取に来てくれますか？",
     answer:
-      "出張買取の対応エリアは業者ごとに異なります。旭川・函館・帯広・釧路・北見などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。宅配買取であれば全道どこからでも利用できます（RECLOは送料無料と公式サイトに記載）。",
+      "出張買取の対応エリアは業者ごとに異なります。旭川・函館・帯広・釧路・北見などにお住まいの場合は、各社の公式サイトで対応エリアをご確認ください。宅配買取の受付地域と送料の条件も業者ごとに異なるため、各社の公式サイトでご確認ください。",
   },
   {
     question: "北海道の気候で保管していた着物でも売れますか？",
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "札幌・北海道で着物を高く売るためのおすすめ買取業者4選。宅配・出張買取の対応も充実。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-09",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function SapporoPage() {
               札幌・北海道で着物を売りたい方に向けて、出張買取・宅配買取に対応したおすすめ業者4選を比較。北海道ならではの着物事情や高く売るコツもまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月9日
             </p>
           </div>
         </div>
@@ -267,24 +267,24 @@ export default function SapporoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つRECLOは、北海道のどこからでも送料無料で着物を送れます。梱包キットも無料。広大な北海道で出張買取が難しいエリアの方に特におすすめです。
+                RECLO（リクロ）の公式買取サービスはブランドバッグ・衣料・時計・ジュエリーなどのブランド品が中心で、当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした（<a href="/reviews/reclo/" className="text-[#6b4c8a] underline">RECLOのレビュー</a>）。2026年12月9日時点では買取サイトがメンテナンス中で、内容を確認できません。着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">宅配・出張</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">海外販路あり</p>
+                  <p className="font-semibold">ブランド品が中心</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">全道対応</p>
+                  <p className="font-semibold">着物の受付は未確認</p>
                 </div>
               </div>
             </div>
@@ -377,9 +377,9 @@ export default function SapporoPage() {
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">宅配で全道対応</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">着物の受付は公式で未確認（買取サイトはメンテナンス中）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
@@ -505,7 +505,7 @@ export default function SapporoPage() {
           <div className="space-y-5">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ1：宅配買取も選択肢に入れる</h3>
-              <p className="text-sm leading-relaxed text-gray-700">北海道は広大なため、地域によっては出張買取が難しい場合があります。RECLOの宅配買取なら全道どこからでも送料無料で利用でき、海外販路による高額査定も期待できます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">北海道は広大なため、地域によっては出張買取が難しい場合があります。宅配買取なら持ち込みや出張が難しい地域からも申し込めます。受付地域と送料の条件は業者ごとに異なるため、各社の公式サイトでご確認ください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：証紙やたとう紙を一緒に出す</h3>
