@@ -334,7 +334,7 @@ export default function TokyoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                ブランド品買取で知られるRECLOは、着物の宅配買取に強みを持っています。東京からの宅配買取は送料無料で、梱包キットも無料で届けてもらえます。オンラインでの事前査定にも対応しており、忙しい東京の方でもスキマ時間に着物の買取を進められます。海外販路を持っているため、高額買取が期待できます。
+                RECLOはブランド品（バッグ・衣料・時計・ジュエリー）の買取を中心とするサービスです。当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。東京で着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

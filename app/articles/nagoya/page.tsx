@@ -296,7 +296,7 @@ export default function NagoyaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つRECLOは、名古屋からでも送料無料で着物を送れます。梱包キットも無料。仕事で忙しい方でもスキマ時間に宅配買取を申し込めるのが魅力です。海外販路による高額査定も期待できます。
+                RECLOはブランド品（バッグ・衣料・時計・ジュエリー）の買取を中心とするサービスです。当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。名古屋で着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

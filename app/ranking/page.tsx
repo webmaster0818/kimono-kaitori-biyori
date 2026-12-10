@@ -1239,7 +1239,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              対応スピードが最も速いのは<strong>ティファナ</strong>と<strong>買取大吉</strong>です。特にティファナは最短即日で出張査定から現金化まで対応可能です。買取大吉も店頭持ち込みなら即日で現金化できます。急ぎでない場合は、RECLOの宅配買取やヒカカク！の一括査定でじっくり比較するのがおすすめです。
+              対応スピードが最も速いのは<strong>ティファナ</strong>と<strong>買取大吉</strong>です。特にティファナは最短即日で出張査定から現金化まで対応可能です。買取大吉も店頭持ち込みなら即日で現金化できます。急ぎでない場合は、ヒカカク！の一括査定でじっくり比較するのがおすすめです。
             </p>
           </div>
         </section>
@@ -1325,28 +1325,28 @@ export default function RankingPage() {
           {/* 高級着物を売りたい → RECLO */}
           <div className="mb-6">
             <h3 className="text-lg font-bold text-gray-900 mb-3 pl-4 border-l-4 border-[#c9a76c]">
-              高級着物を売りたい人 → RECLO（リクロ）
+              高級着物を売りたい人 → まずは着物の受付を公式で確認できる業者へ
             </h3>
             <div className="bg-[#fdf2f6] rounded-xl p-5">
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
-                「大島紬や人間国宝の作品など、価値の高い着物を適正価格で売りたい」という方には、<strong>RECLO</strong>がおすすめです。
+                「大島紬や人間国宝の作品など、価値の高い着物を適正価格で売りたい」という場合、<strong>RECLO</strong>は公式サイトで着物買取の受付を確認できません（当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で内容を確認できません）。価値の高い着物は、着物の取扱を公式サイトで確認できる業者に相談してください。
               </p>
               <ul className="space-y-1.5 text-sm text-gray-700 mb-3">
                 <li className="flex items-start gap-2">
                   <span className="text-[#e8a0b6] shrink-0">&#10003;</span>
-                  高級品の査定に特化した専門スタッフ
+                  ブランド品（バッグ・衣料・時計・ジュエリー）の買取が中心
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#e8a0b6] shrink-0">&#10003;</span>
-                  LINEやメールで事前に簡易査定が可能
+                  着物の査定体制は公式サイトで確認できません
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#e8a0b6] shrink-0">&#10003;</span>
-                  ブランド品やジュエリーも一緒に売れる
+                  ブランド品やジュエリーの買取は公式サイトに記載があります
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#e8a0b6] shrink-0">&#10003;</span>
-                  全国対応の宅配買取でどこからでも利用可能
+                  宅配買取のサービス（着物の取扱は要確認）
                 </li>
               </ul>
               <p className="text-xs text-gray-500">

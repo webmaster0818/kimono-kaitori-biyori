@@ -532,12 +532,10 @@ export default function TakuhaiKaitoriPage() {
               <h3 className="text-lg font-bold text-gray-900">RECLO（リクロ）</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
-              RECLOは高級ブランド品のリユースに特化した買取業者で、
-              着物においても高級品の査定に定評があります。
-              大島紬・結城紬・加賀友禅など、ブランド着物の買取に強く、
-              証紙付きの高級着物であれば他社よりも高値がつく可能性があります。
-              宅配買取専門のため、査定の精度も高く、
-              送料・返送料ともに無料で安心して利用できます。
+              RECLOはブランド品（バッグ・衣料・時計・ジュエリー）のリユースを中心とする買取サービスです。
+              当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。
+              2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。
+              着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-[#faf8f5] rounded-lg p-4">
@@ -545,7 +543,7 @@ export default function TakuhaiKaitoriPage() {
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    高級着物の査定に強い（ブランド着物に精通）
+                    ブランド品の買取が中心（着物の受付は公式サイトで確認できず）
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>

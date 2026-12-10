@@ -312,7 +312,7 @@ export default function SummerKimonoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>
-              <p className="text-sm leading-relaxed text-gray-700">海外販路を持つRECLOは、日本の夏着物の芸術性を海外で評価できるため高額査定が期待できます。宅配買取で全国対応。梱包キットも無料。</p>
+              <p className="text-sm leading-relaxed text-gray-700">RECLOはブランド品の宅配買取を中心とするサービスです。当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。夏着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。</p>
             </div>
           </div>
         </div>
