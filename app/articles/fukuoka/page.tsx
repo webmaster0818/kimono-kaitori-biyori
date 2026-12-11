@@ -295,7 +295,7 @@ export default function FukuokaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つRECLOは、福岡からでも送料無料で着物を送れます。梱包キットも無料提供。海外販路を活かした高額査定が期待でき、忙しい方でもスキマ時間に利用可能です。
+                RECLOはブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

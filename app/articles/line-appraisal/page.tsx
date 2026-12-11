@@ -240,7 +240,7 @@ export default function LineAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                ブランド品買取で実績のあるRECLOもLINE査定に対応。着物だけでなく帯や和装小物もまとめてLINEで査定依頼できます。海外販路を持っているため、希少な着物は思わぬ高額査定になることも。
+                RECLOはブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。LINE査定の受付状況も公式でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">返信速度</p><p className="font-semibold">1〜2営業日</p></div>

@@ -326,7 +326,7 @@ export default function OsakaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つRECLOは、大阪からの送料無料で着物を送れます。梱包キットも無料で届けてもらえるため、自宅から一歩も出ずに着物の売却が完了します。海外にも販路を持っているため、希少な着物は高額査定が期待できます。
+                RECLOはブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

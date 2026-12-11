@@ -349,7 +349,7 @@ export default function YuzenTypesPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>
-              <p className="text-sm leading-relaxed text-gray-700">海外販路を活かした高額査定が期待できる。友禅の着物は海外でも人気が高く、特に手描き友禅は高値で取引される傾向があります。</p>
+              <p className="text-sm leading-relaxed text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。</p>
             </div>
           </div>
         </div>

@@ -338,7 +338,7 @@ export default function RankingPage() {
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-xl p-5 mb-4">
               <p className="text-sm font-bold text-[#6b4c8a] mb-2">ポイント</p>
               <p className="text-sm text-gray-700 leading-relaxed">
-                今回紹介する5社のうち、特に着物の専門性が高いのは<strong>買取大吉</strong>（着物専門査定員在籍）と<strong>RECLO</strong>（高級品専門のスタッフ在籍）です。「この着物は価値がありそう」と感じたら、これらの業者にまず相談してみてください。
+                今回紹介する5社のうち、特に着物の専門性が高いのは<strong>買取大吉</strong>（着物専門査定員在籍）です（RECLOは着物の受付を公式で確認できていません）。「この着物は価値がありそう」と感じたら、まずこちらに相談してみてください。
               </p>
             </div>
           </div>
@@ -978,7 +978,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              着物の専門性が最も高いのは<strong>買取大吉</strong>と<strong>RECLO</strong>です。買取大吉は着物専門の査定員が在籍しており、幅広い種類の着物に対応しています。RECLOは、作家物や産地物を含む着物の査定について公式サイトで確認できる記載がありません。ウリエルも着物の査定に力を入れていますが、総合的な品目を扱うため着物に特化した専門性では一歩譲ります。ティファナは総合リサイクルショップとしての幅広さが強みで、着物の専門性はやや控えめです。
+              着物の専門性が最も高いのは<strong>買取大吉</strong>です。買取大吉は着物専門の査定員が在籍しており、幅広い種類の着物に対応しています。RECLOは、作家物や産地物を含む着物の査定について公式サイトで確認できる記載がありません。ウリエルも着物の査定に力を入れていますが、総合的な品目を扱うため着物に特化した専門性では一歩譲ります。ティファナは総合リサイクルショップとしての幅広さが強みで、着物の専門性はやや控えめです。
             </p>
           </div>
 

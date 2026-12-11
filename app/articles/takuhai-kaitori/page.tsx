@@ -1221,7 +1221,7 @@ export default function TakuhaiKaitoriPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                  おすすめはRECLO・ティファナ・ヒカカクの3社
+                  宅配の受付状況は業者ごとに公式でご確認ください（RECLOは買取サイトがメンテナンス中、ティファナは宅配買取を一時停止中）
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>

@@ -118,7 +118,7 @@ export default function CleaningBeforeSellingPage() {
         <div className="space-y-4">
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3><p className="text-sm text-gray-700">シミ・汚れのある着物でも買取実績多数。自社クリーニング体制あり。全国2,500店舗以上で持ち込み・出張対応。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3><p className="text-sm text-gray-700">状態に関わらず丁寧に査定。出張買取で自宅から楽々売却。着物専門の査定員対応。</p></div>
-          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO</h3><p className="text-sm text-gray-700">宅配買取で全国対応。送料無料。ブランド着物・作家物は特に高額査定。</p></div>
+          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO</h3><p className="text-sm text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ティファナ</h3><p className="text-sm text-gray-700">持ち込み買取で即日査定。まとめ売り対応。和装小物も一緒にOK。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ヒカカク</h3><p className="text-sm text-gray-700">一括比較で複数業者の査定額を比較。シミ着物でも最高額の業者が見つかる。</p></div>
         </div>

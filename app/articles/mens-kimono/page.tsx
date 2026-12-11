@@ -113,7 +113,7 @@ export default function MensKimonoPage() {
         <div className="space-y-4">
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3><p className="text-sm text-gray-700">男性着物も積極買取。紋付袴や紬の査定に精通した専門スタッフが対応。全国2,500店舗以上で持ち込みも便利。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3><p className="text-sm text-gray-700">出張買取で遺品整理の男性着物もまとめて査定。大量の着物も一括対応。着物専門査定員が丁寧に対応。</p></div>
-          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO</h3><p className="text-sm text-gray-700">宅配買取で全国対応。海外販路があるため、男性着物も国内より高い価格で買い取れるケースあり。</p></div>
+          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO</h3><p className="text-sm text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ティファナ</h3><p className="text-sm text-gray-700">持ち込みで即日査定OK。男性着物と一緒に和装小物もまとめて買取可能。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ヒカカク</h3><p className="text-sm text-gray-700">一括比較で複数業者の査定額を比較。男性着物は業者間の価格差が大きいため特に有効。</p></div>
         </div>

@@ -373,7 +373,7 @@ export default function TenpoMochikomiPage() {
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">近くに店舗がない場合：</strong>
-              持ち込み買取ができる店舗が近くにない場合は、出張買取をご利用ください。買取大吉やウリエルは全国各地で出張買取に対応しており、出張費・査定料は無料です。<Link href="/articles/shutcho-kaitori/" className="text-[#6b4c8a] hover:underline">出張買取ガイド</Link>も参考にしてください。また、RECLOの宅配買取なら全国どこからでも送料無料で利用できます。
+              持ち込み買取ができる店舗が近くにない場合は、出張買取をご利用ください。買取大吉やウリエルは全国各地で出張買取に対応しており、出張費・査定料は無料です。<Link href="/articles/shutcho-kaitori/" className="text-[#6b4c8a] hover:underline">出張買取ガイド</Link>も参考にしてください。宅配買取を使う場合は、着物の受付と送料の条件を各社の公式でご確認ください。
             </p>
           </div>
         </div>
@@ -513,7 +513,7 @@ export default function TenpoMochikomiPage() {
                 近くに買取店がない → 宅配買取
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                地方にお住まいで近くに着物買取店がない場合は、RECLOの宅配買取がおすすめ。梱包キット・送料・査定料すべて無料で全国対応。<Link href="/articles/takuhai-kaitori/" className="text-[#6b4c8a] hover:underline">宅配買取ガイド</Link>で詳しく解説しています。
+                地方にお住まいで近くに着物買取店がない場合は、宅配買取を受け付けている業者を公式で確認してご利用ください。<Link href="/articles/takuhai-kaitori/" className="text-[#6b4c8a] hover:underline">宅配買取ガイド</Link>で詳しく解説しています。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

@@ -113,7 +113,7 @@ export default function SizeAndPricePage() {
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ1：着物専門の買取業者を選ぶ</h3><p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップではサイズの小さい着物は一律で低い査定になりがちですが、買取大吉やウリエルなどの着物専門業者は、仕立て直しの可能性も考慮して適正な価格をつけてくれます。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：複数業者で比較する</h3><p className="text-sm leading-relaxed text-gray-700">サイズの評価基準は業者によって異なります。ヒカカクの一括査定で複数社の見積もりを比較することをおすすめします。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：帯や小物とセットで出す</h3><p className="text-sm leading-relaxed text-gray-700">着物単体のサイズが小さくても、帯や和装小物とセットで出すことで、トータルの買取額を上げることができます。</p></div>
-          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：海外販路のある業者を選ぶ</h3><p className="text-sm leading-relaxed text-gray-700">RECLOなど海外販路を持つ業者では、小柄な外国人女性からの需要もあるため、小さいサイズでも比較的高い査定がつく場合があります。</p></div>
+          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：海外販路のある業者を選ぶ</h3><p className="text-sm leading-relaxed text-gray-700">海外にも販路を持つと公式に案内している業者では、小さいサイズでも査定がつく場合があります。業者ごとの販路は公式の記載でご確認ください。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：証紙や証明書を添える</h3><p className="text-sm leading-relaxed text-gray-700">サイズが小さくても、証紙や作家物の証明があれば、それだけで高い評価を受けます。証紙は必ず一緒に査定に出してください。</p></div>
         </div>
       </div></section>
