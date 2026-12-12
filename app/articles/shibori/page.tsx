@@ -268,11 +268,11 @@ export default function ShiboriPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上。絞り染めの種類・技法を正確に評価できる着物専門査定員が在籍。総絞りの振袖や辻が花の高額買取実績も豊富。出張・持ち込み・宅配すべてに対応。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上（公式表記）。店舗買取・出張買取・催事買取のいずれも査定後にその場で現金を受け取れます。宅配買取には対応していません。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>
-              <p className="text-sm leading-relaxed text-gray-700">着物専門の出張買取に強い。京鹿の子絞りや辻が花など高額な絞り染めの査定実績が豊富。1枚1枚丁寧に査定してくれます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">出張買取・催事買取・店舗買取の業者。公式の着物買取ページでは、出張料・査定料は無料・その場で現金買取、タンスに眠った大量の着物も仕分け不要で1点ずつ査定すると案内されています。出張の対応エリアは関東・中部・近畿・岡山の17都府県です（2026年12月12日確認）。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>

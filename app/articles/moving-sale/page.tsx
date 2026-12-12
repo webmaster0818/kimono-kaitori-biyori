@@ -220,7 +220,7 @@ export default function MovingSalePage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">着物専門の出張買取に強い業者。引っ越しで大量の着物を処分したい場合も、自宅で一括査定してくれます。荷造りの合間に査定を受けることも可能。女性査定員の指名もできるので安心です。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">出張買取・催事買取・店舗買取の業者。公式の着物買取ページでは、出張料・査定料は無料・その場で現金買取、タンスに眠った大量の着物も仕分け不要で1点ずつ査定すると案内されています。出張の対応エリアは関東・中部・近畿・岡山の17都府県です（2026年12月12日確認）。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">即日対応</p><p className="font-semibold text-green-600">出張OK</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">大量買取</p><p className="font-semibold text-green-600">点数制限なし</p></div>
