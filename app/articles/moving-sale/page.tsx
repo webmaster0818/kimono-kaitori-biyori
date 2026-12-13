@@ -49,7 +49,7 @@ const articleStructuredData = {
   headline: "引っ越し前の着物処分ガイド｜急ぎで売りたい時のベスト方法",
   description: "引っ越し前に着物を急いで処分するための方法と業者比較。日数別のおすすめ方法も解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/moving-sale/" },
@@ -92,7 +92,7 @@ export default function MovingSalePage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               引っ越しが決まって着物をどうするか困っている方へ。残り日数に合わせた最適な処分方法と、急ぎでも損しない売り方をご紹介します。捨てるのはもったいない着物を、適正価格で売却してください。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年5月17日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月13日</p>
           </div>
         </div>
       </section>
@@ -180,7 +180,7 @@ export default function MovingSalePage() {
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">1〜2週間</td>
                   <td className="px-4 py-3 text-gray-700">出張 + 宅配を併用</td>
-                  <td className="px-4 py-3 text-gray-700">RECLOの宅配買取も並行して利用</td>
+                  <td className="px-4 py-3 text-gray-700">着物の宅配を受け付けている業者を公式で確認して並行利用</td>
                 </tr>
                 <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">2週間以上</td>
@@ -234,13 +234,7 @@ export default function MovingSalePage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">宅配買取に強みを持つ業者。引っ越しまでに1〜2週間の余裕がある場合におすすめ。梱包キット無料・送料無料で、荷造りのついでに着物を梱包して発送できます。海外販路があるため高額査定が期待できます。</p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">即日対応</p><p className="font-semibold text-gray-400">不可</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">入金目安</p><p className="font-semibold">2〜5営業日</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">送料</p><p className="font-semibold text-green-600">無料</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">強み</p><p className="font-semibold">高額査定重視</p></div>
-              </div>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。引っ越し前の利用を考える場合は、申込み前に受付状況を公式でご確認ください。</p>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">

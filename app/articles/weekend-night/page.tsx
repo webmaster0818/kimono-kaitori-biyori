@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 
 const faqs = [
   { question: "土日に出張買取を依頼できる業者はありますか？", answer: "はい、買取大吉やウリエルは土日の出張買取に対応しています。土日は平日と比べて予約が埋まりやすいため、早めに予約することをおすすめします。特に連休の週末は混雑するため、1週間前には予約を入れておくと安心です。" },
-  { question: "夜間（19時以降）に出張買取を依頼できますか？", answer: "業者によりますが、買取大吉の一部店舗は19時〜20時頃まで営業しています。ウリエルは出張買取の時間について相談に応じてくれる場合があります。夜間対応は確約ではないため、事前に電話で確認してみてください。夜間対応が難しい場合は、RECLOの宅配買取やヒカカクのオンライン一括査定が24時間利用可能です。" },
+  { question: "夜間（19時以降）に出張買取を依頼できますか？", answer: "業者によりますが、買取大吉の一部店舗は19時〜20時頃まで営業しています。ウリエルは出張買取の時間について相談に応じてくれる場合があります。夜間対応は確約ではないため、事前に電話で確認してみてください。夜間対応が難しい場合は、宅配買取やヒカカクのオンライン一括査定を検討してください。宅配買取の受付時間や着物の取扱いは業者ごとに異なるため、申込み前に公式でご確認ください。" },
   { question: "土日の持ち込み買取は混雑しますか？", answer: "土日は平日に比べて来店数が多く、待ち時間が発生することがあります。買取大吉は予約不要で持ち込み可能ですが、土日は事前に電話予約しておくと待ち時間を短縮できます。午前中や開店直後は比較的空いている傾向があります。" },
-  { question: "仕事が忙しくてどの方法も使えない場合はどうすれば？", answer: "最も時間効率が良いのは宅配買取です。RECLOなら梱包キットが自宅に届き、好きなタイミングで着物を梱包して集荷を依頼するだけ。24時間集荷手配が可能で、仕事から帰宅後の深夜に梱包して翌朝集荷という使い方もできます。査定結果はメールで届きます。" },
+  { question: "仕事が忙しくてどの方法も使えない場合はどうすれば？", answer: "最も時間効率が良いのは宅配買取です。梱包キットの有無、集荷の依頼方法、着物の取扱いは業者ごとに異なるため、申込み前に公式でご確認ください。各社の対応状況は当サイトの業者レビューにまとめています。" },
   { question: "祝日に着物買取を利用できますか？", answer: "はい、祝日に対応している業者は多く見られます。買取大吉・ティファナの店舗は祝日も通常営業していることが多く見られます。ウリエルの出張買取も祝日に対応しています。ただし、年末年始やゴールデンウィークなど大型連休は営業時間が変更になる場合があるため、事前に確認してください。" },
 ];
 
@@ -29,7 +29,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 夜間・土日対応の業者まとめ｜平日忙しい方向け",
   description: "土日・夜間に着物買取を利用したい方向け。各社の営業時間・休日対応を比較。",
-  datePublished: "2026-05-17", dateModified: "2026-05-17",
+  datePublished: "2026-05-17", dateModified: "2026-12-13",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/weekend-night/" },
@@ -59,7 +59,7 @@ export default function WeekendNightPage() {
           <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
             「平日は仕事で着物買取を利用できない」という方に向けて、土日・祝日・夜間に対応した着物買取業者をまとめました。ライフスタイルに合わせた最適な売却方法をご提案します。
           </p>
-          <p className="mt-3 text-xs text-gray-400">最終更新：2026年5月17日</p>
+          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月13日</p>
         </div></div>
       </section>
 
@@ -113,10 +113,10 @@ export default function WeekendNightPage() {
               </tr></thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">土日の日中</td><td className="px-4 py-3 text-gray-700">持ち込み買取・出張買取</td><td className="px-4 py-3 text-gray-700">買取大吉・ウリエル・ティファナ</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">平日夜（18時〜）</td><td className="px-4 py-3 text-gray-700">オンライン査定・宅配買取申込</td><td className="px-4 py-3 text-gray-700">RECLO・ヒカカク</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">平日夜（18時〜）</td><td className="px-4 py-3 text-gray-700">オンライン査定・宅配買取申込</td><td className="px-4 py-3 text-gray-700">ヒカカク・宅配買取の各社</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">平日夜（19時〜）</td><td className="px-4 py-3 text-gray-700">持ち込み買取（一部店舗）</td><td className="px-4 py-3 text-gray-700">買取大吉（一部20時まで）</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">深夜・早朝</td><td className="px-4 py-3 text-gray-700">宅配買取の梱包・オンライン査定</td><td className="px-4 py-3 text-gray-700">RECLO・ヒカカク</td></tr>
-                <tr className="bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">まとまった時間が取れない</td><td className="px-4 py-3 text-gray-700">宅配買取（スキマ時間で完結）</td><td className="px-4 py-3 text-gray-700 rounded-br-lg">RECLO</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">深夜・早朝</td><td className="px-4 py-3 text-gray-700">宅配買取の梱包・オンライン査定</td><td className="px-4 py-3 text-gray-700">ヒカカク・宅配買取の各社</td></tr>
+                <tr className="bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">まとまった時間が取れない</td><td className="px-4 py-3 text-gray-700">宅配買取（スキマ時間で完結）</td><td className="px-4 py-3 text-gray-700 rounded-br-lg">宅配買取に対応する業者</td></tr>
               </tbody>
             </table>
           </div>
@@ -132,7 +132,7 @@ export default function WeekendNightPage() {
             {[
               { rank: "第1位", name: "買取大吉", color: "#c9a76c", desc: "全国2,500店舗以上。多くの店舗が土日・祝日も営業。一部店舗は19時〜20時まで営業しており、仕事帰りの持ち込みが可能。出張買取も土日対応。予約不要で持ち込めるため、思い立った週末にすぐ利用できます。", tags: [{ label: "土日営業", value: "対応" }, { label: "夜間", value: "一部20時まで" }, { label: "出張土日", value: "対応" }, { label: "査定料", value: "無料" }] },
               { rank: "第2位", name: "ウリエル", color: "#6b4c8a", desc: "出張買取・催事買取・店舗買取の業者。公式の着物買取ページでは、出張料・査定料は無料・その場で現金買取、タンスに眠った大量の着物も仕分け不要で1点ずつ査定すると案内されています。出張の対応エリアは関東・中部・近畿・岡山の17都府県です（2026年12月12日確認）。", tags: [{ label: "土日出張", value: "対応" }, { label: "時間指定", value: "可能" }, { label: "女性査定員", value: "指名可" }, { label: "査定料", value: "無料" }] },
-              { rank: "第3位", name: "RECLO（リクロ）", color: "#6b4c8a", desc: "ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。申込み前に受付状況を公式でご確認ください。", tags: [{ label: "Web申込", value: "24時間" }, { label: "集荷時間", value: "指定可" }, { label: "送料", value: "無料" }, { label: "事前査定", value: "24時間可" }] },
+              { rank: "第3位", name: "RECLO（リクロ）", color: "#6b4c8a", desc: "ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。申込み前に受付状況を公式でご確認ください。", tags: [{ label: "買取サイト", value: "メンテナンス中" }, { label: "着物の受付", value: "公式で確認できず" }] },
               { rank: "第4位", name: "ティファナ", color: "#6b4c8a", desc: "東京都・埼玉県に17店舗を展開（公式の店舗一覧・2026年11月29日確認）。多くの店舗が土日・祝日も営業。持ち込みは予約不要で、週末のお出かけついでに立ち寄れます。出張買取も土日対応可能です。", tags: [{ label: "土日営業", value: "対応" }, { label: "予約", value: "不要" }, { label: "出張土日", value: "対応" }, { label: "査定料", value: "無料" }] },
               { rank: "第5位", name: "ヒカカク", color: "#6b4c8a", desc: "一括査定比較サイト。24時間オンラインで複数業者の見積もりを一括取得可能。平日夜や深夜にスマホでサクッと査定依頼し、週末に最高額の業者を利用する、という使い方が効率的です。", tags: [{ label: "オンライン", value: "24時間" }, { label: "見積もり", value: "一括取得" }, { label: "利用料", value: "無料" }, { label: "使い方", value: "夜に申込→週末に売却" }] },
             ].map((item, i) => (
@@ -167,7 +167,7 @@ export default function WeekendNightPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">買取大吉</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td><td className="px-4 py-3 text-gray-700">一部20時まで</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">ウリエル</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td><td className="px-4 py-3 text-gray-700">相談可</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td><td className="px-4 py-3 text-green-600 font-bold">24時間</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td><td className="px-4 py-3 text-gray-700" colSpan={3}>着物の受付は公式で確認できず・買取サイトはメンテナンス中（2026年12月11日確認）</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td><td className="px-4 py-3 text-gray-700">店舗による</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td></tr>
                 <tr className="bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td><td className="px-4 py-3 text-green-600 font-bold">&#10003;</td><td className="px-4 py-3 text-green-600 font-bold">24時間</td><td className="px-4 py-3 text-green-600 font-bold rounded-br-lg">&#10003;</td></tr>
               </tbody>
@@ -185,7 +185,7 @@ export default function WeekendNightPage() {
           <div className="mt-4 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 flex gap-4">
               <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#c9a76c] text-white flex items-center justify-center font-bold text-lg">月</div>
-              <div><h3 className="font-bold text-[#6b4c8a] mb-1 text-base">月曜夜：Webで申し込み</h3><p className="text-sm text-gray-700">帰宅後にRECLOのWebサイトから宅配買取を申し込み。梱包キットの送付先を入力するだけ。所要時間5分。</p></div>
+              <div><h3 className="font-bold text-[#6b4c8a] mb-1 text-base">月曜夜：Webで申し込み</h3><p className="text-sm text-gray-700">帰宅後に宅配買取に対応する業者のWebサイトから申し込み。梱包キットの有無は業者ごとに異なります。</p></div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 flex gap-4">
               <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#c9a76c] text-white flex items-center justify-center font-bold text-lg">水</div>
@@ -212,10 +212,6 @@ export default function WeekendNightPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2"><span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />24時間利用可能なオンライン査定</h2>
           <div className="space-y-4">
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLOのオンライン事前査定</h3>
-              <p className="text-sm leading-relaxed text-gray-700">スマホで着物の写真を撮って送るだけで、概算の査定額が分かります。深夜でも利用可能で、通勤電車の中やお昼休みにサクッと利用できます。</p>
-            </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ヒカカクの一括査定</h3>
               <p className="text-sm leading-relaxed text-gray-700">Webフォームに情報を入力するだけで、複数業者から見積もりが届きます。24時間受付で、夜間に申し込んでおけば翌日には結果が届きます。</p>
@@ -276,14 +272,14 @@ export default function WeekendNightPage() {
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">フルタイム勤務（土日休み）の方</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 <strong>おすすめ：</strong>土曜午前に出張買取 + 平日夜にオンライン査定で相場確認<br />
-                平日夜にヒカカクやRECLOのオンライン査定で概算額を確認。土曜午前に買取大吉またはウリエルの出張買取を予約し、相場を知った上で査定を受けてください。
+                平日夜にヒカカクの一括査定などで概算額を確認。土曜午前に買取大吉またはウリエルの出張買取を予約し、相場を知った上で査定を受けてください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">シフト勤務・不定休の方</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 <strong>おすすめ：</strong>宅配買取をメインに活用<br />
-                RECLOの宅配買取なら、空いた時間に梱包して集荷依頼するだけ。出勤前の朝や帰宅後の夜など、好きなタイミングで作業できます。
+                宅配買取なら、空いた時間に梱包して集荷依頼するだけ。出勤前の朝や帰宅後の夜など、好きなタイミングで作業できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -310,7 +306,7 @@ export default function WeekendNightPage() {
           <div className="space-y-5">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ1：平日夜にオンライン査定で相場を確認</h3>
-              <p className="text-sm leading-relaxed text-gray-700">ヒカカクやRECLOのオンライン査定は24時間利用可能。平日夜のうちに相場を把握しておけば、週末の査定で安く買い叩かれるリスクを防げます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">ヒカカクの一括査定などオンラインの手段で平日夜のうちに相場を把握しておけば、週末の査定で安く買い叩かれるリスクを防げます。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：証紙と証明書は事前にまとめておく</h3>
@@ -366,8 +362,8 @@ export default function WeekendNightPage() {
                 <tr className="bg-[#faf8f5]">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">RECLO</td>
                   <td className="px-4 py-3 text-gray-700">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">24時間Web受付</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">宅配買取のため店舗なし</td>
+                  <td className="px-4 py-3 text-gray-700">-</td>
+                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">着物の受付は公式で確認できず・買取サイトはメンテナンス中（2026年12月11日確認）</td>
                 </tr>
               </tbody>
             </table>
@@ -480,7 +476,7 @@ export default function WeekendNightPage() {
               <div>
                 <h3 className="font-bold text-[#6b4c8a] mb-1 text-base">平日夜：オンラインで相場確認（5分）</h3>
                 <p className="text-sm text-gray-700">
-                  帰宅後のスキマ時間に、ヒカカクの一括査定やRECLOの写真査定で概算額をご確認ください。スマホで写真を送るだけなので5分もかかりません。相場を知っておくことで、週末の査定で安く買い叩かれるリスクを防げます。
+                  帰宅後のスキマ時間に、ヒカカクの一括査定や、一部業者のLINE査定で概算額をご確認ください。相場を知っておくことで、週末の査定で安く買い叩かれるリスクを防げます。
                 </p>
               </div>
             </div>
