@@ -123,7 +123,7 @@ const localBusinessStructuredData = {
 
 // A8（出張買取【福ちゃん】）の提供コード。href・img・パラメータは改変しない。
 const A8_FUKUCHAN_LINK =
-  `<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" rel="nofollow">価値ある価格と安心を　出張買取買取なら福ちゃん</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" alt="">`;
+  `<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" rel="nofollow">価値ある価格と安心を　出張買取なら福ちゃん</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" alt="">`;
 
 export default function FukuchanReviewPage() {
   return (
