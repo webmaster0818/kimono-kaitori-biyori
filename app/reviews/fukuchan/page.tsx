@@ -121,6 +121,10 @@ const localBusinessStructuredData = {
   "description": "福ちゃんは累計買取実績800万点超、着物買取に特化した専門査定員が在籍する着物買取サービスです。",
 };
 
+// A8（出張買取【福ちゃん】）の提供コード。href・img・パラメータは改変しない。
+const A8_FUKUCHAN_LINK =
+  `<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" rel="nofollow">価値ある価格と安心を　出張買取買取なら福ちゃん</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BIQI9+G24FOY+35HU+2N9KIA" alt="">`;
+
 export default function FukuchanReviewPage() {
   return (
     <>
@@ -753,6 +757,22 @@ export default function FukuchanReviewPage() {
             <p className="text-gray-700 text-sm leading-relaxed">
               「作家物や高級着物を適正に評価してほしい」「事前に査定額の目安を知りたい」「シミがある着物も売りたい」という方には、福ちゃんは最適な選択肢の一つです。
             </p>
+          </div>
+        </section>
+
+        {/* 公式サイトへの申し込み導線（A8・2026-12-14設置。提供されたコードを改変せずそのまま出力） */}
+        <section className="mb-12">
+          <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
+            <p className="text-xs text-gray-500 font-bold mb-2">PR</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">
+              福ちゃんの出張買取は公式サイトから申し込めます。査定料・出張料・送料・キャンセル料はすべて無料で、
+              査定額に納得できなければ無料で断れます（公式サイトで確認した内容です）。
+              対応エリアや実施中のキャンペーンは変わりますので、申し込みの前に公式サイトで最新の内容をご確認ください。
+            </p>
+            <div
+              className="text-sm font-bold [&_a]:text-[#6b4c8a] [&_a]:underline"
+              dangerouslySetInnerHTML={{ __html: A8_FUKUCHAN_LINK }}
+            />
           </div>
         </section>
 
