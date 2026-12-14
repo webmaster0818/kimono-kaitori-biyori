@@ -24,7 +24,7 @@ const faqs = [
   {
     question: "着物の査定だけしてもらって売らなくても大丈夫ですか？",
     answer:
-      "はい、買取大吉・ウリエル・RECLOなど主要業者はすべて「査定だけでもOK」です。査定額に納得できなければキャンセルしても費用は一切かかりません。複数社に査定を依頼して比較するのがおすすめです。",
+      "はい、買取大吉・ウリエルなど主要業者は「査定だけでもOK」と案内しています。査定額に納得できなければキャンセルしても費用は一切かかりません。複数社に査定を依頼して比較するのがおすすめです。",
   },
   {
     question: "無料査定にはどのような方法がありますか？",
@@ -241,7 +241,7 @@ export default function FreeAppraisalPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">2. 宅配査定</h3>
-              <p className="text-sm leading-relaxed text-gray-700">着物を梱包して業者に送って査定。梱包キットが無料で届くケースが多い。RECLOが特に充実。全国どこからでも利用可能。</p>
+              <p className="text-sm leading-relaxed text-gray-700">着物を梱包して業者に送って査定。梱包キットが無料で届くケースが多い。全国どこからでも利用可能。</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">精度：高</span>
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">対面不要</span>

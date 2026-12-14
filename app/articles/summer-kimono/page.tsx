@@ -290,7 +290,7 @@ export default function SummerKimonoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：複数社で比較する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">夏着物は業者によって得意・不得意があります。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。RECLOの海外販路も高額査定のチャンスです。</p>
+              <p className="text-sm leading-relaxed text-gray-700">夏着物は業者によって得意・不得意があります。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。</p>
             </div>
           </div>
         </div>

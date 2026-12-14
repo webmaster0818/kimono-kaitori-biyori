@@ -292,7 +292,7 @@ export default function ElderlyGuidePage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">4. キャンセルが自由にできる</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                査定額に納得できない場合、無理な営業をせずにキャンセルを受け入れてくれる業者を選ぶことをおすすめします。買取大吉・ウリエル・RECLOはいずれもキャンセル料無料で、断っても費用は一切かかりません。
+                査定額に納得できない場合、無理な営業をせずにキャンセルを受け入れてくれる業者を選ぶことをおすすめします。買取大吉・ウリエルはいずれもキャンセル料無料と案内しており、断っても費用は一切かかりません。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

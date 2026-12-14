@@ -173,7 +173,7 @@ export default function BulkSellingPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">宅配買取</h3>
-              <p className="text-sm leading-relaxed text-gray-700">RECLOなら梱包キットを複数箱送ってもらえるため、大量の着物も宅配で売却可能。ただし梱包の手間がかかるため、20枚以下の場合に向いています。</p>
+              <p className="text-sm leading-relaxed text-gray-700">自宅から箱に詰めて送る方法です。梱包の手間がかかるため、枚数が少なめの場合に向いています。箱の数や梱包キットの有無は業者ごとに異なるので、申込前に公式サイトでご確認ください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">持ち込み買取</h3>

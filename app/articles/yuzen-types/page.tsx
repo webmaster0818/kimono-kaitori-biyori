@@ -322,7 +322,7 @@ export default function YuzenTypesPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：複数社で見積もりを比較</h3>
-              <p className="text-sm leading-relaxed text-gray-700">友禅は高額品ほど業者間の査定額の差が大きくなります。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。RECLOの海外販路も高額査定のチャンスです。</p>
+              <p className="text-sm leading-relaxed text-gray-700">友禅は高額品ほど業者間の査定額の差が大きくなります。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：保存状態を保つ</h3>
