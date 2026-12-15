@@ -168,7 +168,11 @@ export default function BingataPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               琉球紅型（りゅうきゅうびんがた）は、琉球王国時代から首里を中心に発達した沖縄を代表する型染めです。鮮やかな顔料と隈取り（ぼかし）による色彩が特徴で、1984年に国の伝統的工芸品「琉球びんがた」に指定されています。人間国宝・玉那覇有公や城間家・知念家など三宗家の作品は高く評価されます。証紙や作家物の見分け方と高く売るポイントを解説します。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年6月13日</p>
+            <div className="mt-5 max-w-2xl mx-auto text-left bg-white border border-[#e8ddd0] rounded-lg p-4 text-sm text-gray-700 leading-relaxed">
+              <p className="font-semibold text-[#6b4c8a] mb-1">琉球紅型の買取相場の目安（先に結論）</p>
+              <p>公開オークションの落札相場（直近30日・2026年7月取得）では、「琉球紅型」53件の平均が約13,778円、「紅型 帯」63件の平均が約20,336円、「紅型 名古屋帯」37件の平均が約23,841円でした。買取業者の査定額は一般にこれより低くなり、人間国宝・三宗家の作家物や証紙の有無で大きく上下します。詳しくは<a href="#auction-data" className="text-[#6b4c8a] underline">実売データの表</a>をご覧ください。</p>
+            </div>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月15日</p>
           </div>
         </div>
       </section>
