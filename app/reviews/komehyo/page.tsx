@@ -64,6 +64,10 @@ const localBusinessStructuredData = {
   "description": "コメ兵（KOMEHYO）は創業75年超の老舗ブランド買取企業で、名古屋本店を中心に着物買取にも対応するリユースサービスです。",
 };
 
+// felmat（コメ兵 店頭買取予約プログラム）の提供コード。href・img・パラメータは改変しない。
+const FELMAT_KOMEHYO_LINK =
+  `<a href="https://t.felmat.net/fmcl?ak=X11176P.1.N154208O.N1396346" target="_blank" rel="nofollow noopener">コメ兵（KOMEHYO）の店頭買取を予約する</a><img src="https://t.felmat.net/fmimp/X11176P.N154208O.N1396346" width="1" height="1" alt="" style="border:none;" />`;
+
 export default function KomehyoReviewPage() {
   return (
     <>
@@ -300,6 +304,22 @@ export default function KomehyoReviewPage() {
             <p className="text-gray-700 text-sm leading-relaxed mb-4">コメ兵は75年以上の歴史を持つ老舗リユース企業で、上場企業の信頼性と自社販売チャネルによる適正な査定が魅力です。特に名古屋本店のきもの館は着物専門の査定を受けられる貴重な拠点です。</p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、出張買取に対応していない点や着物取扱い店舗が限定的な点は、利便性の面でマイナスです。着物だけを売りたい場合は、出張買取に対応しているバイセルや福ちゃんとの併用をご検討ください。</p>
             <p className="text-gray-700 text-sm leading-relaxed">「名古屋近郊にお住まいの方」「ブランド品と着物をまとめて売りたい方」「上場企業の安心感を求める方」にはコメ兵がおすすめです。</p>
+          </div>
+        </section>
+
+        {/* 公式サイトへの申し込み導線（felmat・2026-12-15設置。提供されたコードを改変せずそのまま出力） */}
+        <section className="mb-12">
+          <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
+            <p className="text-xs text-gray-500 font-bold mb-2">PR</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">
+              コメ兵の店頭買取は公式サイトから来店予約ができます（宅配買取の申し込み窓口とは別です）。
+              着物を扱う店舗は一部に限られるため、予約の前に最寄り店舗で着物を取り扱っているかを公式サイトでご確認ください。
+              このページに載せた買取方法・査定料・送料は、公式サイトで2026年7月に確認した内容です。
+            </p>
+            <div
+              className="text-sm font-bold [&_a]:text-[#6b4c8a] [&_a]:underline"
+              dangerouslySetInnerHTML={{ __html: FELMAT_KOMEHYO_LINK }}
+            />
           </div>
         </section>
 
