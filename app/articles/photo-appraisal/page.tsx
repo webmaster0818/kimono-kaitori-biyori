@@ -6,7 +6,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "着物の写真査定のやり方ガイド｜撮影のコツと査定精度",
   description:
-    "着物の写真査定のやり方を解説。スマホで撮影するコツ、送るべき写真の枚数、査定精度を上げるポイントを紹介。買取大吉・ウリエル・RECLOなど写真査定に対応したおすすめ業者も比較します。",
+    "着物の写真査定のやり方を解説。スマホで撮影するコツ、送るべき写真の枚数、査定精度を上げるポイントを紹介。買取大吉・ウリエルなど主な業者の写真査定の対応状況も比較します。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/photo-appraisal/",
   },
@@ -291,10 +291,10 @@ export default function PhotoAppraisalPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">1〜2営業日</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">受付を公式で確認できず</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
@@ -357,7 +357,7 @@ export default function PhotoAppraisalPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 flex items-start gap-4">
               <span className="bg-[#6b4c8a] text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">1</span>
-              <div><h3 className="font-bold text-[#6b4c8a] mb-1">複数業者に写真査定を依頼</h3><p className="text-sm text-gray-700">3社以上に写真を送って概算額を比較します。買取大吉・ウリエル・RECLOなど。</p></div>
+              <div><h3 className="font-bold text-[#6b4c8a] mb-1">複数業者に写真査定を依頼</h3><p className="text-sm text-gray-700">3社以上に写真を送って概算額を比較します。買取大吉・ウリエルなど（受付の有無は各社の公式で確認してください）。</p></div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 flex items-start gap-4">
               <span className="bg-[#6b4c8a] text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">2</span>

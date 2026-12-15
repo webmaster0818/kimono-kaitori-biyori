@@ -172,13 +172,7 @@ export default function TenpoMochikomiPage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">宅配買取がメインの業者です。店舗での持ち込み買取には対応していませんが、近くに買取店がない方には宅配買取が便利。梱包キット・送料ともに無料で、自宅にいながら買取が完了します。海外販路を持ち高額査定が期待できます。</p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">持ち込み</p><p className="font-semibold text-gray-400">非対応</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">強み</p><p className="font-semibold">宅配買取・海外販路</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">送料</p><p className="font-semibold text-green-600">無料</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">特徴</p><p className="font-semibold">事前査定対応</p></div>
-              </div>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月15日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています（2026年12月11日確認）。利用を考える場合は、申込み前に受付状況を公式でご確認ください。</p>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
@@ -297,7 +291,7 @@ export default function TenpoMochikomiPage() {
               <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>証紙・証明書・たとう紙を着物と一緒にまとめる</li>
               <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>帯・和装小物も売る場合は一緒に用意</li>
               <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>着物の数が多い場合は大きめのバッグやキャリーケースを用意</li>
-              <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>ヒカカクやRECLOで事前に相場を確認しておく</li>
+              <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>ヒカカクや当サイトの相場ページで事前に相場を確認しておく</li>
               <li className="flex gap-2"><span className="text-[#c9a76c] font-bold">□</span>店舗の営業時間・アクセスを確認</li>
             </ul>
           </div>
@@ -314,7 +308,7 @@ export default function TenpoMochikomiPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：事前にオンライン査定で相場を把握する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">ヒカカクやRECLOのオンライン査定で事前に相場を確認。店舗で提示された金額が妥当か判断できます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">ヒカカクのオンライン査定や当サイトの相場ページで事前に相場を確認。店舗で提示された金額が妥当か判断できます。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の査定員がいる店舗を選ぶ</h3>

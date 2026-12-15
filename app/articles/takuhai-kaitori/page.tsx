@@ -825,7 +825,7 @@ export default function TakuhaiKaitoriPage() {
                 <p className="text-sm text-gray-600 leading-relaxed">
                   査定額に納得できない場合は、キャンセルして着物を返送してもらえます。
                   返送料は業者によって異なります。
-                  返送料無料の業者（例：RECLO）であれば、
+                  返送料無料の業者であれば（条件は各社の公式で確認してください）、
                   リスクなくキャンセルできます。
                   返送は通常1〜3日程度で届きます。
                   「とりあえず査定額を知りたい」という方は、
@@ -1096,7 +1096,7 @@ export default function TakuhaiKaitoriPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#6b4c8a] font-bold mt-0.5">●</span>
-                <span>ダンボールは業者から無料で送ってもらえる（RECLO等）</span>
+                <span>ダンボールは業者から無料で送ってもらえる場合がある（条件は各社の公式で確認）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#6b4c8a] font-bold mt-0.5">●</span>

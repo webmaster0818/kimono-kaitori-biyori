@@ -245,27 +245,7 @@ export default function SameDayCashPage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取がメインのため即日現金化には不向きですが、事前にオンライン査定で概算額を確認できるのが強みです。急ぎではないが高額査定を重視したい方や、近くに買取店がない方におすすめ。海外販路を持ち高額買取が期待できます。
-              </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">即日対応</p>
-                  <p className="font-semibold text-gray-400">不可（宅配のみ）</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">入金目安</p>
-                  <p className="font-semibold">2〜5営業日</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">高額査定重視</p>
-                </div>
-              </div>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月15日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています（2026年12月11日確認）。利用を考える場合は、申込み前に受付状況を公式でご確認ください。</p>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
@@ -364,8 +344,8 @@ export default function SameDayCashPage() {
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-gray-700">銀行振込</td>
-                  <td className="px-4 py-3 text-gray-700">2〜5営業日</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">受付を公式で確認できず</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>
@@ -446,7 +426,7 @@ export default function SameDayCashPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">5. 事前にオンライン査定で相場を確認</h3>
-              <p className="text-sm leading-relaxed text-gray-700">RECLOやヒカカクのオンライン査定で概算額を把握しておくと、店頭で提示された金額が妥当かどうか判断しやすくなります。<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">買取相場一覧</Link>も参考にしてください。</p>
+              <p className="text-sm leading-relaxed text-gray-700">ヒカカクのオンライン査定などで概算額を把握しておくと、店頭で提示された金額が妥当かどうか判断しやすくなります。<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">買取相場一覧</Link>も参考にしてください。</p>
             </div>
           </div>
         </div>
