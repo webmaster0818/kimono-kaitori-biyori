@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "コメ兵の着物買取を検証。創業75年超の老舗リユース企業の着物買取の実力と口コミを公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-16",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/reviews/komehyo/" },
@@ -219,6 +219,11 @@ export default function KomehyoReviewPage() {
           </h2>
 
           <GoogleReviewNote slug="komehyo" />
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            このほか、コメ兵の公式サイトにも
+            <a href="https://komehyo.jp/kaitori/voice/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">「お客さまの声」</a>
+            のページがあります。公式の説明では「当社のGoogleレビューにお寄せいただいたなかから」選んで紹介しており、ページ上の表示は4.8・27,402件のクチコミです（店舗をまとめた表示と見られ、着物以外の買取や来店の評価も含む可能性があります）。公式が選んで載せたものなので良い評価が中心になります（確認日: 2026年12月16日）。
+          </p>
         </section>
 
 
