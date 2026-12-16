@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "ウリエルの着物買取サービスを検証。運営は株式会社クオーレ。出張買取・催事買取に対応。口コミ・評判を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -179,7 +179,7 @@ export default function UrielReviewPage() {
           </h1>
           <p className="text-gray-600 leading-relaxed">
             ウリエルは株式会社クオーレが運営する着物買取ブランドで、出張買取・催事買取に対応しています。
-            店頭買取店を構えず運営コストを抑え、その分を買取価格に還元するビジネスモデルが特徴。
+            店頭・持込は川崎の1店舗で、出張買取が中心です。
             関東・中部・近畿・岡山エリアに対応し、即現金払い・クーリングオフ8日間など安心の体制を整えています。
             本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとにウリエルを検証します。
           </p>
@@ -275,7 +275,7 @@ export default function UrielReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     特徴
                   </th>
-                  <td className="px-4 py-3">無店舗でコスト削減→高額査定に還元</td>
+                  <td className="px-4 py-3">出張買取が中心（店頭は川崎の1店舗）・出張料と査定料は無料</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -359,7 +359,7 @@ export default function UrielReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    無店舗でコスト削減しているため、他社より高額査定になりやすい
+                    出張料・査定料が無料で、金額を聞いて断ってもキャンセル料はかからない（公式の出張買取ページ）
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -542,11 +542,11 @@ export default function UrielReviewPage() {
                 </span>
                 <div>
                   <span className="font-bold text-gray-900">
-                    できるだけ高く着物を売りたい方
+                    自宅で金額を聞いてから決めたい方
                   </span>
                   <p className="mt-1 text-gray-600">
-                    無店舗でコストを抑えている分、買取価格に還元されるため、
-                    他社と比べて高額査定になりやすいのがウリエルの最大の強みです。
+                    出張料・査定料が無料で、査定額に納得できなければその場で断れます（キャンセル料なし・公式の出張買取ページ）。
+                    他社と金額を比べたいときは、同じ品物で複数社に見積もりを取ってください。
                   </p>
                 </div>
               </li>
@@ -599,16 +599,16 @@ export default function UrielReviewPage() {
         {/* 独自の強みセクション */}
         <section className="mb-12">
           <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-4 pb-2 border-b border-[#e8ddd0]">
-            ウリエルの独自の強み：玄関先査定OK
+            ウリエルの出張買取で事前に頼めること
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            競合調査で判明した、ウリエルならではの特徴をご紹介します。特に女性の一人暮らしや高齢の方に好評なサービスが揃っています。
+            公式の出張買取ページに記載がある内容です（2026年12月17日確認）。
           </p>
           <div className="space-y-3">
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-4">
               <p className="text-sm font-bold text-gray-900 mb-1">玄関先での査定に対応</p>
               <p className="text-sm text-gray-700">
-                出張買取では、自宅内に上がらず<strong>玄関先での査定もOK</strong>です。「知らない人を家に上げるのは不安」という方でも安心して利用できます。女性の一人暮らしや高齢者の方に特に好評です。
+                公式の出張買取ページに「「女性スタッフに対応してもらいたい」「部屋に上がらず玄関で査定してほしい」など、事前にご希望いただくこともできます。」と記載があります。申し込みの時点で伝えてください（<a href="https://www.uriel-cuore.co.jp/visit/" target="_blank" rel="noopener noreferrer" className="underline">公式の出張買取ページ</a>・2026年12月17日確認）。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-4">
@@ -618,9 +618,9 @@ export default function UrielReviewPage() {
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-4">
-              <p className="text-sm font-bold text-gray-900 mb-1">時期限定の買取金額アップキャンペーン</p>
+              <p className="text-sm font-bold text-gray-900 mb-1">買取金額7倍キャンペーン（抽選・2名）</p>
               <p className="text-sm text-gray-700">
-                時期によって<strong>買取金額7倍キャンペーン</strong>を実施していることがあります。査定依頼前に公式サイトで最新のキャンペーン情報をご確認ください。
+                全員の買取金額が7倍になるキャンペーンではありません。公式の案内では、2026年12月1日から12月31日までに広告・Webサイトを見て申し込んだ出張買取1回の成約金額が5,000円以上の人から<strong>抽選で2名</strong>に、買取金額を含めて7倍の金額を還元するもので、1回の当せんにつき10万円が上限です（<a href="https://www.uriel-cuore.co.jp/campaign/" target="_blank" rel="noopener noreferrer" className="underline">公式のキャンペーンページ</a>・2026年12月17日確認）。
               </p>
             </div>
           </div>
@@ -727,17 +727,16 @@ export default function UrielReviewPage() {
         {/* まとめ */}
         <section className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">
-            まとめ：ウリエルは高額査定を求める方におすすめ
+            まとめ：ウリエルの出張買取を使う前に確認したいこと
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              ウリエルは、出張買取に特化し無店舗でコストを削減することで、高額査定を実現している買取サービスです。
+              ウリエルは出張買取が中心の買取サービスで、店頭・持込は川崎の1店舗です。出張料・査定料は無料で、金額に納得できなければ断れます。
               女性査定員の指名が可能で、クーリングオフ8日間、即現金払いなど、利用者に寄り添ったサービス設計が魅力です。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               一方で、対応エリアが関東・中部・近畿・岡山に限られている点や、正絹以外の着物は買取不可の場合がある点には
-              注意が必要です。対応エリア内にお住まいで、正絹の着物をできるだけ高く売りたい方には
-              特におすすめできるサービスです。
+              注意が必要です。対応エリアに入っているかを公式の対応エリア一覧で確かめてから申し込んでください。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed">
               まずは電話やWebで気軽に問い合わせてみてはいかがでしょうか。
