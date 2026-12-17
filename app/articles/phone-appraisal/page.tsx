@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "電話1本で着物の概算買取額がわかる。電話査定対応業者3社と利用の流れを解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function PhoneAppraisalPage() {
               「出張や宅配を依頼する前に、まず電話で大まかな金額を知りたい」という方のために、電話査定に対応した着物買取業者3社をご紹介します。電話1本で概算査定額を教えてもらえるので、効率よく業者を比較検討できます。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年5月17日
+              最終更新：2026年12月17日
             </p>
           </div>
         </div>
@@ -335,24 +335,24 @@ export default function PhoneAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つブランド品買取業者で、電話での概算査定にも対応しています。海外販路を持っているため、国内相場よりも高い概算額が提示されることもあります。電話査定の後は宅配キットを無料で送ってもらえるため、着物をキットに詰めて送るだけで正式査定が完了します。遠方にお住まいで出張買取が利用しにくい方には特におすすめです。
+                ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月17日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。電話査定の対応も、申込み前に公式でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">電話査定</p>
-                  <p className="font-semibold text-green-600">対応</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">受付時間</p>
-                  <p className="font-semibold">10:00〜19:00</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">海外販路あり</p>
+                  <p className="font-semibold">着物の受付は要確認</p>
                 </div>
               </div>
             </div>

@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "着物を最高額で売るための一括査定サービスの活用法を解説。複数業者の比較で損をしない売り方。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -151,7 +151,7 @@ export default function BulkAppraisalPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               着物を1社だけに査定を依頼するのはもったいない。複数業者に一括で見積もりを依頼し、最高額を提示してくれた業者に売却することで、数万円の差が出ることも。一括査定の活用法を解説します。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月17日</p>
           </div>
         </div>
       </section>
@@ -370,7 +370,7 @@ export default function BulkAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に特化し、海外販路も持つ買取業者。宅配で手軽に査定を受けられるため、一括査定の比較対象に加えやすい。オンラインで事前査定も可能です。
+                ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月17日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。比較の候補に入れる場合は、申込み前に受付状況を公式でご確認ください。
               </p>
             </div>
 

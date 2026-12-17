@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "着物の買取相場はどうやって調べればよいですか？",
     answer:
-      "最も確実なのは複数の業者に無料査定を依頼することです。インターネットの相場情報はあくまで目安で、着物の状態・サイズ・産地・作家によって大きく変動します。買取大吉・ウリエル・RECLOなどの無料査定を活用してください。",
+      "最も確実なのは複数の業者に無料査定を依頼することです。インターネットの相場情報はあくまで目安で、着物の状態・サイズ・産地・作家によって大きく変動します。買取大吉・ウリエルなど、着物の買取を公式で案内している業者の無料査定を活用してください。",
   },
   {
     question: "着物を売る前にクリーニングに出すべきですか？",
@@ -52,7 +52,7 @@ const articleStructuredData = {
   headline: "着物買取で損しないための10の知識",
   description: "着物買取で損しないための重要知識を解説。高額査定を引き出すポイントをまとめました。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/avoid-loss/" },
@@ -117,7 +117,7 @@ export default function AvoidLossPage() {
               着物を売る前に知っておくべき10の重要知識を解説。買取相場の調べ方、悪質業者の見分け方、高額査定を引き出すテクニックなど、損しないためのポイントをまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月17日
             </p>
           </div>
         </div>

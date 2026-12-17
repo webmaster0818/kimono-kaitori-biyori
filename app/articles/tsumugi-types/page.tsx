@@ -29,7 +29,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "紬の種類と買取相場まとめ｜大島紬・結城紬・塩沢紬・牛首紬",
   description: "紬の種類と買取相場を解説。大島紬・結城紬・塩沢紬・牛首紬の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-04-26",
+  datePublished: "2026-04-26", dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/tsumugi-types/" },
@@ -62,7 +62,7 @@ export default function TsumugiTypesPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               日本を代表する紬の着物について、種類・産地・特徴・買取相場を解説。大島紬・結城紬・塩沢紬・牛首紬・久米島紬など主要な紬の価値と、高く売るためのポイントをまとめました。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月17日</p>
           </div>
         </div>
       </section>
@@ -287,7 +287,7 @@ export default function TsumugiTypesPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>
-              <p className="text-sm leading-relaxed text-gray-700">海外販路を持ち、大島紬・結城紬は海外でも人気が高いため高額査定が期待できる。宅配買取で全国対応。</p>
+              <p className="text-sm leading-relaxed text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月17日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。紬の査定を依頼する場合は、申込み前に受付状況を公式でご確認ください。</p>
             </div>
           </div>
         </div>

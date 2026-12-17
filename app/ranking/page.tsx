@@ -84,7 +84,7 @@ const articleStructuredData = {
   description:
     "着物買取はどこがいい？買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの5社を6つの基準で比較。",
   datePublished: "2026-04-15",
-  dateModified: "2026-04-15",
+  dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -421,7 +421,7 @@ export default function RankingPage() {
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・宅配</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">関東〜関西・岡山</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張買取特化、無店舗で高額査定</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張買取が中心（店頭は川崎の1店舗）</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">すべて無料</td>
                 </tr>
                 <tr className="hover:bg-[#faf8f5]">
@@ -537,12 +537,12 @@ export default function RankingPage() {
               <span className="inline-flex items-center justify-center w-10 h-10 bg-white/20 rounded-full text-sm font-bold">2位</span>
               <div>
                 <h3 className="text-lg font-bold">ウリエル</h3>
-                <p className="text-xs text-white/80">出張買取専門・無店舗でコスト削減、高額査定に還元</p>
+                <p className="text-xs text-white/80">出張買取が中心・店頭は川崎の1店舗</p>
               </div>
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                ウリエルは出張買取を専門とする買取業者です。実店舗を持たないことで運営コストを削減し、その分を買取価格に反映させているのが特徴です。対応エリアは関東から関西、岡山まで幅広くカバーしています。着物をはじめ、骨董品・ブランド品・金・プラチナなど幅広い品目に対応しており、着物以外のものもまとめて査定してもらえます。
+                ウリエルは出張買取が中心の買取業者で、店頭・持込は川崎の1店舗です（公式の店頭買取ページ・2026年12月4日確認）。対応エリアは関東から関西、岡山まで幅広くカバーしています。着物をはじめ、骨董品・ブランド品・金・プラチナなど幅広い品目に対応しており、着物以外のものもまとめて査定してもらえます。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -555,7 +555,7 @@ export default function RankingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#c9a76c] shrink-0">&#9679;</span>
-                      無店舗経営でコスト削減→買取額に還元
+                      店頭・持込は川崎の1店舗
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#c9a76c] shrink-0">&#9679;</span>
@@ -1313,7 +1313,7 @@ export default function RankingPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#c9a76c] shrink-0">&#10003;</span>
-                  無店舗経営のコスト削減分が買取額に反映される
+                  出張料・査定料は無料（公式の記載）
                 </li>
               </ul>
               <p className="text-xs text-gray-500">

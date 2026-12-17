@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物の素材の見分け方｜正絹・化繊・ウール・木綿の特徴と買取価格",
   description: "着物の素材の見分け方と買取価格の関係を解説。正絹・化繊・ウール・木綿の特徴も。",
-  datePublished: "2026-04-26", dateModified: "2026-04-26",
+  datePublished: "2026-04-26", dateModified: "2026-12-17",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/fabric-guide/" },
@@ -60,7 +60,7 @@ export default function FabricGuidePage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               着物の買取価格は素材によって大きく変わります。正絹なら高額査定が期待できますが、化繊では値段がつかないことも。自宅でできる素材の見分け方と、素材別の買取相場を詳しく解説します。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月17日</p>
           </div>
         </div>
       </section>
@@ -254,7 +254,7 @@ export default function FabricGuidePage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">対処法2：LINE査定で聞く</h3>
-              <p className="text-sm leading-relaxed text-gray-700">着物の写真をLINE査定で送り、「素材がわかりません」と伝えれば、査定員が写真から素材の推定をしてくれます。買取大吉やRECLOのLINE査定を活用してください。</p>
+              <p className="text-sm leading-relaxed text-gray-700">着物の写真をLINE査定で送り、「素材がわかりません」と伝えれば、査定員が写真から素材の推定をしてくれます。LINE査定に対応している業者を活用してください（対応状況は各社の公式でご確認ください）。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">対処法3：複数業者に査定を依頼</h3>
