@@ -49,7 +49,7 @@ const articleStructuredData = {
   headline: "着物はフリマと買取業者どっちが高く売れる？メリット・デメリット比較",
   description: "フリマアプリと買取業者の着物売却方法を比較。手数料、手間、売れやすさの違いを解説。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-18",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/flea-vs-dealer/" },
@@ -93,7 +93,7 @@ export default function FleaVsDealerPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               着物を売る方法として「メルカリなどのフリマアプリ」と「買取業者」のどちらを選ぶべきか。それぞれのメリット・デメリット、手数料、手間、トラブルリスクを比較し、最適な売り方を提案します。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月18日</p>
           </div>
         </div>
       </section>
@@ -393,7 +393,7 @@ export default function FleaVsDealerPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>
-              <p className="text-sm text-gray-700">宅配買取に特化。送料無料で梱包キットも無料。海外販路で高額査定も。</p>
+              <p className="text-sm text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中です（2026年12月18日確認）。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ティファナ</h3>

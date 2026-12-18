@@ -29,7 +29,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取アプリおすすめ比較｜スマホで完結する売り方ガイド",
   description: "スマホで着物を売る方法をガイド。フリマアプリと買取業者アプリの比較も。",
-  datePublished: "2026-05-17", dateModified: "2026-05-17",
+  datePublished: "2026-05-17", dateModified: "2026-12-18",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/app-guide/" },
@@ -59,7 +59,7 @@ export default function AppGuidePage() {
           <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
             「スマホだけで着物を売りたい」という方に向けて、フリマアプリ（メルカリ・ヤフオク・ラクマ）と買取業者のオンライン査定を比較。それぞれのメリット・デメリット、手数料、使い方のコツを解説します。
           </p>
-          <p className="mt-3 text-xs text-gray-400">最終更新：2026年5月17日</p>
+          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月18日</p>
         </div></div>
       </section>
 
@@ -94,7 +94,7 @@ export default function AppGuidePage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">方法2：買取業者のオンライン査定</h3>
-              <p className="text-sm text-gray-700 mb-3">RECLOの写真査定やLINE査定など、スマホで写真を送って概算査定を受け、宅配買取につなげる方法です。</p>
+              <p className="text-sm text-gray-700 mb-3">買取業者のLINE査定や一括Web査定など、スマホで写真を送って概算査定を受け、宅配買取や出張買取につなげる方法です。</p>
               <div className="space-y-1 text-sm">
                 <p className="text-green-600">○ 手間がほとんどかからない</p>
                 <p className="text-green-600">○ 手数料・送料が無料</p>
@@ -135,8 +135,8 @@ export default function AppGuidePage() {
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2"><span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />買取業者のオンライン査定サービス</h2>
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO：写真査定（スマホ対応）</h3>
-              <p className="text-sm leading-relaxed text-gray-700">スマホで着物の写真を撮って送信するだけで、概算査定額がわかります。24時間受付で、通勤時間やお昼休みにサクッと利用可能。査定結果に納得すればそのまま宅配買取に進めます。送料・手数料すべて無料です。</p>
+              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>
+              <p className="text-sm leading-relaxed text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中です（2026年12月18日確認）。着物の写真査定に使う前に、公式で受付の有無をご確認ください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル・買取大吉：LINE査定</h3>
@@ -362,7 +362,7 @@ export default function AppGuidePage() {
               <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#6b4c8a] text-white flex items-center justify-center font-bold text-lg">1</div>
               <div>
                 <h3 className="font-bold text-[#6b4c8a] mb-1 text-base">まず買取業者のオンライン査定で相場を把握</h3>
-                <p className="text-sm text-gray-700">RECLOの写真査定やヒカカクの一括査定で、お手持ちの着物の概算価値を確認します。</p>
+                <p className="text-sm text-gray-700">買取業者のLINE査定やヒカカクの一括査定で、お手持ちの着物の概算価値を確認します。</p>
               </div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 flex gap-4">
@@ -436,7 +436,7 @@ export default function AppGuidePage() {
               <div>
                 <h3 className="font-bold text-[#6b4c8a] mb-1 text-base">買取業者にオンライン査定を依頼</h3>
                 <p className="text-sm text-gray-700">
-                  RECLOの写真査定やLINE査定で概算額を確認します。無料で利用でき、1〜2日で結果が届きます。
+                  買取業者のLINE査定などで概算額を確認します。受付方法・料金・結果が届くまでの日数は業者ごとに異なるため、各社の公式でご確認ください。
                 </p>
               </div>
             </div>
