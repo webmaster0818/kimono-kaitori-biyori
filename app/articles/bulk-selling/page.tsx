@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "着物を大量にまとめて売りたい方向けガイド。高額査定のポイントとおすすめ業者を紹介。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-19",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/bulk-selling/" },
@@ -222,12 +222,12 @@ export default function BulkSellingPage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第3位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">宅配買取のリーディングカンパニー。梱包キットを複数箱送ってもらえるため、宅配でもまとめ売りが可能。海外販路による高額査定も。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">ブランド品の買取が中心で、着物の受付は公式サイトで確認できていません（2026年7月の確認時点で、着物買取の受付ページなし）。着物をまとめて売る場合は、着物の受付を公式サイトで案内している業者を選んでください。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">宅配キット</p><p className="font-semibold text-green-600">複数箱OK</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">送料</p><p className="font-semibold text-green-600">無料</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">海外販路</p><p className="font-semibold text-green-600">あり</p></div>
-                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">返送料</p><p className="font-semibold text-green-600">無料</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">着物の受付</p><p className="font-semibold">公式で未確認</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">送料・返送料</p><p className="font-semibold">要確認</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">中心の品目</p><p className="font-semibold">ブランド品</p></div>
+                <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">買取サイト</p><p className="font-semibold">メンテナンス中</p></div>
               </div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">

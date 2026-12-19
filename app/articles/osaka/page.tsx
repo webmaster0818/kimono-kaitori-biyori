@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "大阪から宅配買取を利用する場合、送料はかかりますか？",
     answer:
-      "RECLOの宅配買取は大阪からも利用できます（送料などの条件はRECLOの公式サイトでご確認ください。ウリエルは出張・催事の買取で、宅配買取の案内は公式にありません）。梱包キットも無料で届けてもらえるため、段ボールを用意する必要もありません。着物をキットに詰めて集荷依頼するだけなので、忙しい方でも手軽に利用できます。査定結果に不満な場合の返送料も無料です。",
+      "送料・梱包キット・返送料の条件は業者ごとに違います。このページで紹介している業者では、買取大吉とウリエルは宅配買取の案内が公式になく、ティファナの宅配買取は一時停止中です。RECLOは着物の受付を公式で確認できていません。大阪から宅配で売る場合は、着物の宅配買取を公式サイトで案内している業者を選び、キャンセル時の返送料まで確かめてから申し込んでください。",
   },
   {
     question: "大阪は京都に近いので着物の買取相場は高いですか？",
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "大阪府内で着物を高く売るためのおすすめ買取業者5選。関西エリアの出張買取対応状況を比較。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-19",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -331,19 +331,19 @@ export default function OsakaPage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">宅配・出張</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">海外販路あり</p>
+                  <p className="font-semibold">ブランド品が中心</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
+                  <p className="font-semibold">要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">事前査定対応</p>
+                  <p className="font-semibold">着物の受付は未確認</p>
                 </div>
               </div>
             </div>
@@ -443,9 +443,9 @@ export default function OsakaPage() {
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-gray-700">宅配メイン・海外販路</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-400">-</td>
+                  <td className="px-4 py-3 text-gray-700">着物の受付は公式で未確認（買取サイトはメンテナンス中）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>

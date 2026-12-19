@@ -19,18 +19,18 @@ const faqCategories = [
     { q: "証紙がないと査定額は下がりますか？", a: "はい、証紙がないと2〜5割程度下がる傾向があります。ただし経験豊富な査定員なら生地から産地を判断できる場合もあります。" },
   ]},
   { category: "査定・買取方法について", faqs: [
-    { q: "査定だけでも大丈夫ですか？", a: "はい、買取大吉・ウリエル・RECLOなど主要業者はすべて「査定だけでもOK」です。キャンセル料もかかりません。" },
-    { q: "出張買取はどのように行われますか？", a: "電話やWebで予約後、査定員が自宅に訪問。着物を1枚ずつ査定し、査定額を提示します。納得できればその場で買取成立、現金を受け取れます。出張費・査定料は無料です。" },
-    { q: "宅配買取の流れを教えてください", a: "申し込み→梱包キットが届く→着物を梱包して発送→業者が査定→査定額に同意すれば入金→不同意なら無料返送、という流れです。RECLOが特に宅配に強い傾向があります。" },
+    { q: "査定だけでも大丈夫ですか？", a: "はい、査定だけの依頼を受け付けている業者が多くあります。査定料・出張料・キャンセル料の有無は業者ごとに違うため、申し込み前に公式サイトでご確認ください。" },
+    { q: "出張買取はどのように行われますか？", a: "電話やWebで予約後、査定員が自宅に訪問。着物を1枚ずつ査定し、査定額を提示します。納得できればその場で買取成立となり、代金を受け取れます。出張料・査定料の有無と支払い方法は、予約のときにご確認ください。" },
+    { q: "宅配買取の流れを教えてください", a: "申し込み→梱包キットが届く→着物を梱包して発送→業者が査定→査定額に同意すれば入金、という流れです。同意しない場合は返送となり、返送料を負担する側は業者ごとに違います。宅配を扱わない業者や、着物の受付を公式で確認できない業者もあるため、申し込み前に公式サイトでご確認ください。" },
     { q: "着物は何枚から買取してもらえますか？", a: "1枚からでも買取可能です。ただし出張買取の場合は、コスト効率の観点から3〜5枚以上をまとめて出すのがおすすめです。" },
-    { q: "買取にかかる費用はありますか？", a: "買取大吉・ウリエルなど主要業者は、査定料・出張費・送料・キャンセル料すべて無料です。着物の売却に費用がかかることはありません。" },
+    { q: "買取にかかる費用はありますか？", a: "査定料や出張料を無料としている業者が多くあります。一方で、宅配買取の返送料や振込手数料は利用者負担の業者もあります。申し込み前に、公式サイトで費用の項目をご確認ください。" },
   ]},
   { category: "業者選びについて", faqs: [
     { q: "おすすめの着物買取業者はどこですか？", a: "買取大吉（全国2,500店舗以上）、ウリエル（着物の出張買取）、ティファナ（持ち込み買取に便利）、ヒカカク（一括比較）が候補になります。RECLOは公式サイトで着物買取の受付を確認できないため、着物については候補から外しています（当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で内容を確認できません）。" },
     { q: "リサイクルショップと着物買取専門店の違いは？", a: "着物買取専門店は着物に精通した査定員が在籍しており、大島紬や加賀友禅など高級着物の価値を正確に評価できます。リサイクルショップでは見落とされがちな価値も適正に査定されます。" },
     { q: "悪質な買取業者の見分け方は？", a: "出張費やキャンセル料を請求する、買取額を明示せずにまとめて引き取ろうとする、強引に買取を迫るなどの業者は要注意です。買取大吉・ウリエルなど大手業者は透明性の高い査定を行っています。" },
     { q: "複数の業者に査定を依頼すべきですか？", a: "はい、3社以上に査定を依頼して比較するのがおすすめです。業者によって得意ジャンルが異なり、査定額に数倍の差がつくこともあります。ヒカカクの一括比較が便利です。" },
-    { q: "ネットの買取業者は安全ですか？", a: "買取大吉・ウリエル・RECLOなど大手業者は安全です。古物商許可番号を持ち、透明性の高い査定を行っています。口コミや実績を確認してからご利用ください。" },
+    { q: "ネットの買取業者は安全ですか？", a: "業者の公式サイトで、運営会社・所在地・古物商許可番号の3つを確認してください。記載が見つからない業者の利用は避けるのが安全です。査定額の内訳を書面で示してもらえるか、キャンセルの条件が明記されているかも判断材料になります。" },
   ]},
   { category: "着物の種類について", faqs: [
     { q: "紬と小紋の違いは何ですか？", a: "紬は先染め（糸を染めてから織る）の織物で、小紋は後染め（白生地を織ってから染める）の染め物です。紬はカジュアルな普段着、小紋はカジュアルなおしゃれ着に分類されます。" },
@@ -52,7 +52,7 @@ const faqCategories = [
     { q: "着物を寄付する方法はありますか？", a: "はい、NPO法人や着付け教室、国際支援団体などに着物を寄付できます。ただし寄付の前に無料査定で買取額を確認するのがおすすめです。" },
     { q: "着物リメイクと買取、どちらがお得ですか？", a: "高額な着物（大島紬・加賀友禅など）は売却がお得です。値段がつかない着物（シミあり・化繊など）はリメイクで活用するのがおすすめです。まず無料査定でご確認ください。" },
     { q: "着物の買取額は現金でもらえますか？", a: "出張買取・持ち込み買取の場合はその場で現金払いが一般的です。宅配買取の場合は銀行振込での支払いとなります。" },
-    { q: "買取をキャンセルした場合、着物は返してもらえますか？", a: "はい、買取大吉・ウリエル・RECLOなど主要業者はキャンセル無料で、宅配買取の場合も無料で返送してくれます。" },
+    { q: "買取をキャンセルした場合、着物は返してもらえますか？", a: "はい、契約前であれば着物は戻ります。宅配買取では返送料が利用者負担になる業者もあるため、発送前にキャンセル時の返送料をご確認ください。出張買取（訪問購入）には、原則として契約書面を受け取った日から8日以内のクーリング・オフ制度があります。" },
     { q: "着物以外に和装品で売れるものはありますか？", a: "帯・帯締め・帯揚げ・草履・バッグ・かんざし・扇子・着付け小物なども買取対象です。着物と一緒にまとめて出すのがおすすめです。" },
     { q: "着物の買取に身分証明書は必要ですか？", a: "はい、古物営業法により買取時には身分証明書（運転免許証・マイナンバーカード・パスポートなど）の提示が必要です。" },
     { q: "買取価格に納得できない場合はどうすればよいですか？", a: "買取大吉・ウリエルなどはキャンセル無料なので、納得できなければ売らなくて大丈夫です。他の業者にも査定を依頼して比較することをおすすめします。" },
@@ -63,7 +63,7 @@ const faqCategories = [
 const allFaqs = faqCategories.flatMap(c => c.faqs);
 const schemaFaqs = allFaqs.slice(0, 5);
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物買取のよくある質問50選｜総合FAQ", description: "着物買取に関するよくある質問50選。買取相場・査定方法・業者選びの疑問にお答え。", datePublished: "2026-04-26", dateModified: "2026-04-26", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/faq-50/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物買取のよくある質問50選｜総合FAQ", description: "着物買取に関するよくある質問50選。買取相場・査定方法・業者選びの疑問にお答え。", datePublished: "2026-04-26", dateModified: "2026-12-19", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/faq-50/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: schemaFaqs.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "よくある質問50選", item: "https://kimonokaitori-biyori.com/articles/faq-50/" } ] };
 
@@ -79,7 +79,7 @@ export default function Faq50Page() {
         <span className="inline-block px-4 py-1.5 text-xs font-semibold rounded-full bg-[#6b4c8a] text-white mb-4 tracking-wide">総合FAQ</span>
         <h1 className="text-2xl md:text-4xl font-bold leading-tight mb-4"><span className="text-gradient">着物買取のよくある質問50選</span><br className="md:hidden" /><span className="block mt-2 text-lg md:text-2xl text-gray-700">総合FAQ</span></h1>
         <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">着物買取に関するよくある質問を50問厳選。買取相場・査定方法・業者選び・着物の種類・高く売るコツなど、カテゴリ別にすべてお答えします。</p>
-        <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+        <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月19日</p>
       </div></div></section>
 
       <section className="py-10"><div className="max-w-4xl mx-auto px-4"><div className="card">
