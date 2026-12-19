@@ -58,7 +58,7 @@ const articleStructuredData = {
   description:
     "京友禅の買取相場と高く売る方法を解説。証紙・人間国宝作品の有無が査定を左右します。",
   datePublished: "2026-06-13",
-  dateModified: "2026-06-13",
+  dateModified: "2026-12-19",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -166,8 +166,23 @@ export default function KyoYuzenPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               京友禅（きょうゆうぜん）は、京都で作られる華やかな友禅染です。友禅染の祖・宮崎友禅斎が大成し、金箔や刺繍を多用した絢爛な仕上がりと分業制が特徴。人間国宝の作品や証紙の有無が買取価格を大きく左右します。相場の傾向や高く売るためのポイントを詳しく解説します。
             </p>
+            <div className="mt-5 max-w-2xl mx-auto text-left bg-white border border-[#e8ddd0] rounded-lg p-4 text-sm text-gray-700 leading-relaxed">
+              <p className="font-semibold text-[#6b4c8a] mb-1">友禅の落札相場の目安（先に結論）</p>
+              <p className="mb-3">公開オークションでの京友禅の落札は直近90日で288件あり、平均は約6,916円、単品の最高は60,000円（刺繍入りの訪問着）でした。加賀友禅・東京友禅とあわせると次のとおりです。</p>
+              <div className="overflow-x-auto">
+                <table className="w-full min-w-[520px] text-xs border-collapse">
+                  <thead><tr className="bg-[#f5f0eb]"><th className="border border-[#e8ddd0] px-3 py-2 text-left">種類</th><th className="border border-[#e8ddd0] px-3 py-2 text-left">落札件数（直近90日）</th><th className="border border-[#e8ddd0] px-3 py-2 text-left">平均落札価格</th><th className="border border-[#e8ddd0] px-3 py-2 text-left">最高落札価格</th><th className="border border-[#e8ddd0] px-3 py-2 text-left">集計日</th></tr></thead>
+                  <tbody>
+                    <tr><td className="border border-[#e8ddd0] px-3 py-2">京友禅</td><td className="border border-[#e8ddd0] px-3 py-2">288件</td><td className="border border-[#e8ddd0] px-3 py-2">約6,916円</td><td className="border border-[#e8ddd0] px-3 py-2">60,000円</td><td className="border border-[#e8ddd0] px-3 py-2">2026年11月27日</td></tr>
+                    <tr><td className="border border-[#e8ddd0] px-3 py-2"><Link href="/articles/kaga-yuzen/" className="text-[#6b4c8a] underline">加賀友禅</Link></td><td className="border border-[#e8ddd0] px-3 py-2">121件</td><td className="border border-[#e8ddd0] px-3 py-2">約18,052円</td><td className="border border-[#e8ddd0] px-3 py-2">198,000円</td><td className="border border-[#e8ddd0] px-3 py-2">2026年11月7日</td></tr>
+                    <tr><td className="border border-[#e8ddd0] px-3 py-2">東京友禅</td><td className="border border-[#e8ddd0] px-3 py-2">33件</td><td className="border border-[#e8ddd0] px-3 py-2">約13,613円</td><td className="border border-[#e8ddd0] px-3 py-2">90,454円</td><td className="border border-[#e8ddd0] px-3 py-2">2026年11月28日</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-xs text-gray-500">出典：オークファン（aucfan.com）・Yahoo!オークションの落札相場。最高落札価格はまとめ売りなどを除いた単品です。落札価格は買取業者の査定額ではなく、査定額は一般にこれより低くなります。集計の条件は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の実売データ</Link>、反物の落札相場は<a href="#auction-data" className="text-[#6b4c8a] underline">このページの実売データ</a>をご覧ください。</p>
+            </div>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年6月13日
+              最終更新：2026年12月19日
             </p>
           </div>
         </div>
