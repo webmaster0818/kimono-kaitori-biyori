@@ -24,7 +24,7 @@ const faqs = [
   {
     question: "80代の祖母一人でも出張買取を依頼して大丈夫ですか？",
     answer:
-      "大手買取業者であれば安心して依頼できます。ウリエルや買取大吉は女性査定員の指名が可能で、丁寧な対応に定評があります。ただし、ご心配であればご家族が同席されることをおすすめします。電話での事前相談も可能なので、不安な点は事前に確認しておいてください。クーリングオフ制度（8日間）も適用されるため、万が一のときも安心です。",
+      "大手買取業者であれば安心して依頼できます。ウリエルは公式の出張買取ページで「女性スタッフに対応してもらいたい」という希望を事前に受け付けると案内しています（2026年12月17日確認）。ご心配であればご家族が同席されることをおすすめします。電話での事前相談も可能なので、不安な点は事前に確認しておいてください。クーリングオフ制度（8日間）も適用されるため、万が一のときも安心です。",
   },
   {
     question: "認知症の家族の着物を代わりに売ることはできますか？",
@@ -39,7 +39,7 @@ const faqs = [
   {
     question: "足が不自由で店舗に行けない場合はどうすればいいですか？",
     answer:
-      "出張買取を利用すれば、自宅にいながら査定を受けられます。買取大吉やウリエルは全国各地で出張買取に対応しており、出張費・査定料は無料です。また、宅配買取であれば、梱包キットが自宅に届き、集荷も自宅で行えるため外出の必要がありません。RECLOの宅配買取は梱包キット・送料ともに無料で利用できます。",
+      "出張買取を利用すれば、自宅にいながら査定を受けられます。買取大吉とウリエルは出張買取に対応していますが、対応エリアは業者ごとに違うため、申込み前に公式サイトで確認してください。宅配買取を使う場合は、着物の受付をしているかと、送料・返送料の条件を先に確認すると安心です。",
   },
   {
     question: "生前整理として着物を買取してもらう場合の注意点は？",
@@ -55,7 +55,7 @@ const articleStructuredData = {
   description:
     "高齢者が安心して着物買取を利用するための業者選びと注意点。出張買取・女性査定員対応も解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-20",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -151,7 +151,7 @@ export default function ElderlyGuidePage() {
               高齢のご家族が着物を売りたいとお考えの方へ。安心して利用できる買取業者の選び方、悪質業者の見分け方、女性査定員対応、クーリングオフ制度まで、高齢者ならではの注意点を網羅したガイドです。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年5月17日
+              最終更新：2026年12月20日
             </p>
           </div>
         </div>
@@ -278,9 +278,9 @@ export default function ElderlyGuidePage() {
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">2. 女性査定員を指名できる</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">2. 女性スタッフを希望できるか確認する</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                一人暮らしの高齢女性にとって、見知らぬ男性を自宅に上げることに不安を感じる方は多く見られます。ウリエルや買取大吉は女性査定員の指名が可能で、安心して出張買取を利用できます。
+                一人暮らしの高齢女性にとって、見知らぬ男性を自宅に上げることに不安を感じる方は多く見られます。ウリエルは公式の出張買取ページで、女性スタッフの対応や玄関での査定の希望を事前に受け付けると案内しています（2026年12月17日確認）。ほかの業者は、申込み時に希望できるかをご確認ください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -324,16 +324,16 @@ export default function ElderlyGuidePage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,500店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。査定員の対応が丁寧で、高齢者にも分かりやすく説明してくれると口コミで評判です。クーリングオフの説明も書面で行ってくれます。
+                全国2,500店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。宅配買取には対応していません（店舗・出張・催事）。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">持込・出張・催事</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">女性査定員</p>
-                  <p className="font-semibold text-green-600">指名可能</p>
+                  <p className="font-semibold text-green-600">申込み時に要確認</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -341,7 +341,7 @@ export default function ElderlyGuidePage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">安心ポイント</p>
-                  <p className="font-semibold">丁寧な説明・書面交付</p>
+                  <p className="font-semibold">近くの店舗で相談できる</p>
                 </div>
               </div>
             </div>
@@ -352,7 +352,7 @@ export default function ElderlyGuidePage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。女性査定員の指名ができ、出張買取は査定料・出張料・キャンセル料が無料です（当サイトのレビューで公式確認）。対応エリアは申込前に公式サイトでご確認ください。
+                着物買取の業者で、当サイトのレビューで公式確認した買取方法は出張買取と催事買取です（宅配買取の案内は公式にありません。店頭は川崎の1店舗）。女性スタッフの希望を事前に伝えられ、出張買取は査定料・出張料・キャンセル料が無料です（当サイトのレビューで公式確認）。対応エリアは申込前に公式サイトでご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -361,7 +361,7 @@ export default function ElderlyGuidePage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">女性査定員</p>
-                  <p className="font-semibold text-green-600">指名可能</p>
+                  <p className="font-semibold text-green-600">事前に希望可</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">査定料</p>
@@ -380,26 +380,9 @@ export default function ElderlyGuidePage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配買取に強みを持つ買取業者。対面でのやり取りに不安がある方には宅配買取がおすすめです。梱包キットが自宅に届き、着物を入れて集荷を依頼するだけ。ご家族が代わりに梱包・発送をサポートすることもできます。送料・査定料は無料で、査定額に納得できなければ着物は無料返送されます。
+                ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトは接続できない状態が続いており（2026年12月20日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています（2026年12月11日確認）。
+                申込みの前に、着物を受け付けているかを公式でご確認ください。
               </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">宅配・出張</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">強み</p>
-                  <p className="font-semibold">対面不要の宅配</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">安心ポイント</p>
-                  <p className="font-semibold">返送料も無料</p>
-                </div>
-              </div>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">

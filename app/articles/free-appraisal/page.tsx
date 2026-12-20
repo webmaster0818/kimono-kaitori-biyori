@@ -55,7 +55,7 @@ const articleStructuredData = {
   description:
     "着物の無料査定ができるおすすめ業者5選。査定だけでもOK・キャンセル無料の業者を厳選。",
   datePublished: "2026-04-26",
-  dateModified: "2026-04-26",
+  dateModified: "2026-12-20",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -157,7 +157,7 @@ export default function FreeAppraisalPage() {
               「まずは値段だけ知りたい」「売るかどうかは査定後に決めたい」という方のために、査定だけでもOK・キャンセル無料の着物買取業者5選を紹介。出張査定・宅配査定・LINE査定の違いも解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月20日
             </p>
           </div>
         </div>
@@ -250,7 +250,7 @@ export default function FreeAppraisalPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">3. 持ち込み査定</h3>
-              <p className="text-sm leading-relaxed text-gray-700">買取店舗に着物を持ち込んで査定。その場で結果がわかり即日買取も可能。買取大吉・ティファナが全国に店舗を展開。</p>
+              <p className="text-sm leading-relaxed text-gray-700">買取店舗に着物を持ち込んで査定。その場で結果がわかり即日買取も可能。買取大吉は全国2,500店舗以上、ティファナは東京都・埼玉県に17店舗を展開。</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">精度：高</span>
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">即日対応</span>
@@ -341,26 +341,9 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">RECLO（リクロ）</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                宅配査定に特化。無料の梱包キットを取り寄せて着物を送るだけ。査定額に納得できなければ無料で返送。事前にオンラインで概算査定も可能です。
+                ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトは接続できない状態が続いており（2026年12月20日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています（2026年12月11日確認）。
+                無料査定を頼む前に、着物を受け付けているかを公式でご確認ください。
               </p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定方法</p>
-                  <p className="font-semibold">宅配・出張</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">査定のみ</p>
-                  <p className="font-semibold text-green-600">OK</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">返送料</p>
-                  <p className="font-semibold text-green-600">無料</p>
-                </div>
-                <div className="bg-[#faf8f5] rounded-lg p-3">
-                  <p className="text-gray-500 mb-1">事前査定</p>
-                  <p className="font-semibold">オンライン対応</p>
-                </div>
-              </div>
             </div>
 
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
@@ -369,7 +352,7 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国に店舗を持つリユース企業。予約不要で持ち込み査定が可能。和装小物もまとめて査定でき、その場で査定額がわかるスピーディーさが魅力です。
+                東京都・埼玉県に17店舗を持つリユース企業（公式の店舗一覧・2026年11月29日確認）。予約不要で持ち込み査定が可能。和装小物もまとめて査定でき、その場で査定額がわかるスピーディーさが魅力です。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -460,11 +443,11 @@ export default function FreeAppraisalPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">RECLO</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
+                  <td className="px-4 py-3 text-green-600 font-bold">-</td>
+                  <td className="px-4 py-3 text-green-600 font-bold">-</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
-                  <td className="px-4 py-3 text-green-600 font-bold">OK</td>
+                  <td className="px-4 py-3 text-green-600 font-bold">-</td>
+                  <td className="px-4 py-3 text-green-600 font-bold">着物の受付を確認できず</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">ティファナ</td>

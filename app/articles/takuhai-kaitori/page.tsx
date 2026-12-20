@@ -3,17 +3,17 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "【2026年最新】着物の宅配買取おすすめ3選｜送料無料・キャンセル返送無料",
+  title: "着物の宅配買取の流れと選び方｜3社の受付状況と確認点【2026年12月】",
   description:
-    "着物の宅配買取おすすめ業者3選を比較。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ6ステップ、梱包のコツ、トラブル回避法まで詳しく解説します。",
+    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月20日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ6ステップ、梱包のコツ、トラブル回避法まで詳しく解説します。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/takuhai-kaitori/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "【2026年最新】着物の宅配買取おすすめ3選｜送料無料・キャンセル返送無料",
+    title: "着物の宅配買取の流れと選び方｜3社の受付状況と確認点【2026年12月】",
     description:
-      "着物の宅配買取おすすめ3社を比較。送るだけで完了する簡単買取を徹底ガイドします。",
+      "着物の宅配買取の流れと、3社の受付状況・申込み前の確認点を解説します。",
     url: "https://kimonokaitori-biyori.com/articles/takuhai-kaitori/",
     siteName: "着物の買取びより",
     type: "article",
@@ -23,11 +23,11 @@ export const metadata: Metadata = {
 const articleStructuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
-  headline: "着物の宅配買取おすすめ業者3選｜自宅から送るだけの簡単買取",
+  headline: "着物の宅配買取の流れと選び方｜3社の受付状況と確認点",
   description:
-    "着物の宅配買取おすすめ業者3選を比較。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ、梱包のコツまで詳しく解説します。",
+    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月20日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ、梱包のコツまで詳しく解説します。",
   datePublished: "2026-04-16",
-  dateModified: "2026-04-16",
+  dateModified: "2026-12-20",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -50,7 +50,7 @@ const faqStructuredData = {
       name: "宅配買取の送料は誰が負担しますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "大手の買取業者であれば、送料は業者が負担します（着払い）。ただし、査定額に納得できずキャンセルした場合の返送料は自己負担になる業者もありますので、事前にご確認ください。本記事で紹介している業者はいずれも送料無料です。",
+        text: "大手の買取業者であれば、送料は業者が負担します（着払い）。ただし、査定額に納得できずキャンセルした場合の返送料は自己負担になる業者もありますので、事前にご確認ください。申込みの前に、業者の公式サイトで条件をご確認ください。",
       },
     },
     {
@@ -177,13 +177,13 @@ export default function TakuhaiKaitoriPage() {
             <span className="inline-block bg-[#c9a76c] text-white text-xs font-bold px-3 py-1 rounded-full">
               買取方法ガイド
             </span>
-            <time dateTime="2026-04-16" className="text-xs text-gray-500">
-              2026年4月16日
+            <time dateTime="2026-12-20" className="text-xs text-gray-500">
+              2026年12月20日更新
             </time>
           </div>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
             着物の宅配買取
-            <span className="text-[#6b4c8a]">おすすめ業者3選</span>
+            <span className="text-[#6b4c8a]">3社の受付状況と選び方</span>
             <br className="md:hidden" />
             自宅から送るだけの簡単買取
           </h1>
@@ -193,8 +193,8 @@ export default function TakuhaiKaitoriPage() {
             そんな方にぴったりなのが宅配買取です。
             ダンボールに着物を詰めて送るだけで、
             自宅にいながら全国どこからでも買取が完了します。
-            本記事では、宅配買取の仕組みからおすすめ業者3社の比較、
-            梱包のコツ、トラブル回避法まで徹底的に解説します。
+            本記事では、宅配買取の仕組みから3社の受付状況、
+            梱包のコツ、トラブル回避法まで解説します。
           </p>
         </header>
 
@@ -219,7 +219,7 @@ export default function TakuhaiKaitoriPage() {
             </li>
             <li>
               <a href="#recommend" className="hover:underline">
-                4. 宅配買取おすすめ業者3選【比較表あり】
+                4. 宅配買取3社の受付状況【2026年12月20日確認】
               </a>
             </li>
             <li>
@@ -471,14 +471,13 @@ export default function TakuhaiKaitoriPage() {
         {/* おすすめ業者3選 */}
         <section id="recommend" className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">
-            <span className="text-[#c9a76c]">4.</span> 宅配買取おすすめ業者3選【比較表あり】
+            <span className="text-[#c9a76c]">4.</span> 宅配買取3社の受付状況【2026年12月20日確認】
           </h2>
 
           <p className="text-sm text-gray-600 leading-relaxed mb-6">
-            宅配買取に対応している着物買取業者の中から、
-            送料・梱包キット・査定スピード・返送料などを総合的に評価し、
-            特におすすめの3社を厳選しました。
-            いずれも送料無料で、安心して利用できる業者です。
+            当サイトでレビューしている業者のうち、宅配買取を案内していた3社の現在の状況です。
+            2026年12月20日の時点で、RECLOは着物の受付を公式で確認できず、ティファナは宅配買取を一時停止しています。
+            宅配で売る場合は、申込みの前に受付状況と送料・返送料の条件を公式でご確認ください。
           </p>
 
           {/* 比較表 */}
@@ -497,19 +496,19 @@ export default function TakuhaiKaitoriPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">RECLO</td>
-                  <td className="px-4 py-3 text-gray-600">無料</td>
-                  <td className="px-4 py-3 text-gray-600">無料提供</td>
-                  <td className="px-4 py-3 text-gray-600">到着後2〜3日</td>
-                  <td className="px-4 py-3 text-gray-600">無料</td>
-                  <td className="px-4 py-3 text-gray-600">高級品に強い</td>
+                  <td className="px-4 py-3 text-gray-600">-</td>
+                  <td className="px-4 py-3 text-gray-600">-</td>
+                  <td className="px-4 py-3 text-gray-600">-</td>
+                  <td className="px-4 py-3 text-gray-600">-</td>
+                  <td className="px-4 py-3 text-gray-600">着物の受付を公式で確認できず</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">ティファナ</td>
-                  <td className="px-4 py-3 text-gray-600">無料</td>
-                  <td className="px-4 py-3 text-gray-600">無料提供</td>
-                  <td className="px-4 py-3 text-gray-600">到着後3〜5日</td>
-                  <td className="px-4 py-3 text-gray-600">要確認</td>
-                  <td className="px-4 py-3 text-gray-600">幅広い品目対応</td>
+                  <td className="px-4 py-3 text-gray-600">停止中</td>
+                  <td className="px-4 py-3 text-gray-600">停止中</td>
+                  <td className="px-4 py-3 text-gray-600">停止中</td>
+                  <td className="px-4 py-3 text-gray-600">停止中</td>
+                  <td className="px-4 py-3 text-gray-600">宅配は一時停止中（出張・店頭は受付）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">ヒカカク</td>
@@ -527,79 +526,32 @@ export default function TakuhaiKaitoriPage() {
           <div className="border border-[#e8ddd0] rounded-lg p-6 mb-6">
             <div className="flex items-center gap-3 mb-4">
               <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">
-                おすすめ1
+                確認待ち
               </span>
               <h3 className="text-lg font-bold text-gray-900">RECLO（リクロ）</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               RECLOはブランド品（バッグ・衣料・時計・ジュエリー）のリユースを中心とする買取サービスです。
               当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。
-              2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。
+              2026年12月20日時点でも買取サイトには接続できません。
               着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
             </p>
-            <div className="grid md:grid-cols-2 gap-4">
-              <div className="bg-[#faf8f5] rounded-lg p-4">
-                <h4 className="font-bold text-gray-900 text-xs mb-2">強み</h4>
-                <ul className="space-y-1 text-sm text-gray-600">
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    ブランド品の買取が中心（着物の受付は公式サイトで確認できず）
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    送料・返送料ともに完全無料
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    査定スピードが早い（到着後2〜3日）
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    Webで査定状況を確認できる
-                  </li>
-                </ul>
-              </div>
-              <div className="bg-[#faf8f5] rounded-lg p-4">
-                <h4 className="font-bold text-gray-900 text-xs mb-2">こんな人におすすめ</h4>
-                <ul className="space-y-1 text-sm text-gray-600">
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#c9a76c]">&#9656;</span>
-                    ブランド着物・高級着物を売りたい方
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#c9a76c]">&#9656;</span>
-                    証紙付きの着物をお持ちの方
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#c9a76c]">&#9656;</span>
-                    返送料も無料で安心したい方
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-[#c9a76c]">&#9656;</span>
-                    早めに査定結果を知りたい方
-                  </li>
-                </ul>
-              </div>
-            </div>
           </div>
 
           {/* ティファナ */}
           <div className="border border-[#e8ddd0] rounded-lg p-6 mb-6">
             <div className="flex items-center gap-3 mb-4">
               <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">
-                おすすめ2
+                宅配は停止中
               </span>
               <h3 className="text-lg font-bold text-gray-900">ティファナ</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               ティファナは着物からブランド品、家電、家具まで幅広く取り扱う
               総合リユース業者です。
-              宅配買取では無料の梱包キットを提供しており、
-              初めて宅配買取を利用する方でも安心して利用できます。
-              着物だけでなく、帯・和装小物・草履・バッグなど
-              和装関連の品物もまとめて送れるのが魅力です。
-              出張買取や店頭買取にも対応しているため、
-              宅配買取以外の方法に切り替えることも可能です。
+              宅配買取はシステムリニューアルのため一時停止しています（2026年12月20日に公式の宅配買取ページで確認）。
+              いま利用できるのは出張買取と店頭買取です。
+              店舗は東京都・埼玉県の17店舗です（2026年11月29日確認）。
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               <div className="bg-[#faf8f5] rounded-lg p-4">
@@ -607,15 +559,15 @@ export default function TakuhaiKaitoriPage() {
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    幅広い品目に対応（着物以外も送れる）
+                    幅広い品目に対応
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    無料梱包キットで初心者にも親切
+                    出張買取と店頭買取を受付中
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    出張・店頭への切り替えも可能
+                    店頭は予約不要
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
@@ -628,15 +580,15 @@ export default function TakuhaiKaitoriPage() {
                 <ul className="space-y-1 text-sm text-gray-600">
                   <li className="flex items-start gap-2">
                     <span className="text-[#c9a76c]">&#9656;</span>
-                    着物と一緒に他の不用品も送りたい方
+                    着物と一緒に他の不用品も売りたい方
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#c9a76c]">&#9656;</span>
-                    宅配買取が初めての方
+                    東京・埼玉の店舗に持ち込める方
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#c9a76c]">&#9656;</span>
-                    状況に応じて出張・店頭に切り替えたい方
+                    出張買取を利用したい方
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#c9a76c]">&#9656;</span>
@@ -651,7 +603,7 @@ export default function TakuhaiKaitoriPage() {
           <div className="border border-[#e8ddd0] rounded-lg p-6 mb-6">
             <div className="flex items-center gap-3 mb-4">
               <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">
-                おすすめ3
+                一括査定
               </span>
               <h3 className="text-lg font-bold text-gray-900">ヒカカク</h3>
             </div>
@@ -1126,7 +1078,7 @@ export default function TakuhaiKaitoriPage() {
                 大手の買取業者であれば、送料は業者が負担します（着払い）。
                 ただし、査定額に納得できずキャンセルした場合の返送料は
                 自己負担になる業者もありますので、事前にご確認ください。
-                本記事で紹介している業者はいずれも送料無料です。
+                申込みの前に、業者の公式サイトで条件をご確認ください。
               </div>
             </details>
 
@@ -1252,7 +1204,7 @@ export default function TakuhaiKaitoriPage() {
             まずは無料で着物の価値を確認してみてください
           </h3>
           <p className="text-purple-100 text-sm mb-6 leading-relaxed">
-            送料・査定料すべて無料。ダンボールに詰めて送るだけ。<br />
+            送料・返送料・受付状況は業者ごとに違います。申込み前に公式でご確認ください。<br />
             信頼できる業者をランキングで比較できます。
           </p>
           <Link
