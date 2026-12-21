@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "バイセル vs 福ちゃん 比較｜業界2強の違い",
   description:
-    "バイセルと福ちゃんの着物買取を比較。出張スピード、査定の専門性、買取価格、口コミ・評判の違いを詳しく解説。業界2強の特徴を把握して、あなたの着物に最適な業者を選ぶことをおすすめします。",
+    "バイセルと福ちゃんの着物買取を比較。出張スピード、査定の専門性、買取価格、Googleクチコミの掲載先まで解説。業界2強の特徴を把握して、あなたの着物に最適な業者を選ぶことをおすすめします。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/buysell-vs-fukuchan/",
   },
@@ -84,7 +84,7 @@ export default function BuysellVsFukuchanPage() {
             <li><a href="#quality" className="hover:underline">3. 査定の専門性の比較</a></li>
             <li><a href="#price" className="hover:underline">4. 買取価格の比較</a></li>
             <li><a href="#service" className="hover:underline">5. サービス・サポートの比較</a></li>
-            <li><a href="#reviews" className="hover:underline">6. 口コミ・評判の比較</a></li>
+            <li><a href="#reviews" className="hover:underline">6. 口コミの掲載状況</a></li>
             <li><a href="#recommend" className="hover:underline">7. タイプ別おすすめ</a></li>
             <li><a href="#faq" className="hover:underline">8. よくある質問（FAQ）</a></li>
           </ol>
@@ -188,35 +188,10 @@ export default function BuysellVsFukuchanPage() {
         </section>
 
         <section id="reviews" className="mb-12">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">口コミ・評判の比較</h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <div className="bg-white border border-[#e8ddd0] rounded-lg p-6">
-              <h3 className="font-bold text-[#6b4c8a] mb-3">バイセルの口コミ傾向</h3>
-              <div className="space-y-3 text-sm text-gray-700">
-                <div className="bg-[#faf8f5] rounded p-3">
-                  <p className="font-medium text-gray-900 mb-1">好評ポイント</p>
-                  <ul className="space-y-1"><li>出張スピードが早い（最短即日）</li><li>上場企業で安心感がある</li><li>着物以外もまとめて売れる</li><li>フォローコールが丁寧</li></ul>
-                </div>
-                <div className="bg-red-50 rounded p-3">
-                  <p className="font-medium text-gray-900 mb-1">不評ポイント</p>
-                  <ul className="space-y-1"><li>着物以外の買取も勧められる</li><li>着物専門店より査定額が低い場合がある</li><li>本部確認で査定に時間がかかる</li></ul>
-                </div>
-              </div>
-            </div>
-            <div className="bg-white border border-[#e8ddd0] rounded-lg p-6">
-              <h3 className="font-bold text-[#6b4c8a] mb-3">福ちゃんの口コミ傾向</h3>
-              <div className="space-y-3 text-sm text-gray-700">
-                <div className="bg-[#faf8f5] rounded p-3">
-                  <p className="font-medium text-gray-900 mb-1">好評ポイント</p>
-                  <ul className="space-y-1"><li>着物専門の査定員が詳しい</li><li>シミがある着物でも値段がつく</li><li>LINE査定で事前に概算がわかる</li><li>作家物の評価が高い</li></ul>
-                </div>
-                <div className="bg-red-50 rounded p-3">
-                  <p className="font-medium text-gray-900 mb-1">不評ポイント</p>
-                  <ul className="space-y-1"><li>出張予約が取りにくい時期がある</li><li>宅配査定に時間がかかる</li><li>ポリエステル着物は対象外</li></ul>
-                </div>
-              </div>
-            </div>
-          </div>
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">口コミの掲載状況</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed">
+            当サイトは、出典を示せない口コミの本文や「好評・不評の傾向」は掲載していません。バイセル・福ちゃんのGoogleクチコミの評価・件数（確認日・出典リンクつき）は、<Link href="/reviews/buysell/" className="text-[#6b4c8a] underline">バイセルのレビュー</Link>と<Link href="/reviews/fukuchan/" className="text-[#6b4c8a] underline">福ちゃんのレビュー</Link>に掲載しています。口コミの本文は投稿者に著作権があるため転載していません。
+          </p>
         </section>
 
         <section id="recommend" className="mb-12">

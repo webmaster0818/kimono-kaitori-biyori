@@ -575,7 +575,6 @@ export default function RankingPage() {
                   <div className="bg-[#edf7f0] rounded-xl p-4 mb-3">
                     <p className="text-sm font-bold text-green-700 mb-2">メリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
-                      <li>&#9675; 店舗コストがない分、高額査定が期待できる</li>
                       <li>&#9675; 女性査定士を指名でき、一人暮らしの女性も安心</li>
                       <li>&#9675; 着物以外もまとめて売れるので手間が省ける</li>
                       <li>&#9675; 出張料・査定料・キャンセル料すべて無料</li>
@@ -655,7 +654,6 @@ export default function RankingPage() {
                   <div className="bg-[#edf7f0] rounded-xl p-4 mb-3">
                     <p className="text-sm font-bold text-green-700 mb-2">メリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
-                      <li>&#9675; 高級着物・作家物の査定に強く、高額買取が期待できる</li>
                       <li>&#9675; オンライン完結で手軽</li>
                       <li>&#9675; 事前査定で安心して発送できる</li>
                       <li>&#9675; ブランド品と一緒にまとめて査定可能</li>
@@ -1042,68 +1040,14 @@ export default function RankingPage() {
             </p>
           </div>
 
-          {/* ④ 口コミ・評判の傾向 */}
+          {/* ④ 口コミの掲載状況 */}
           <div className="mb-10">
             <h3 className="text-lg font-bold text-gray-900 mb-4 pl-4 border-l-4 border-[#c9a76c]">
-              ④ 口コミ・評判の傾向
+              ④ 口コミの掲載状況
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-              実際に利用した方の口コミや評判から、各社の傾向をまとめました。
+              当サイトは、出典を示せない口コミの本文や「口コミの傾向」は掲載していません。各社のGoogleクチコミの評価・件数（確認日・出典リンクつき）は、<Link href="/reviews/" className="text-[#6b4c8a] underline">着物買取業者の口コミ・評判一覧</Link>と各社のレビューページに掲載しています。口コミの本文は投稿者に著作権があるため転載していません。
             </p>
-            <div className="space-y-4 mb-4">
-              <div className="border border-[#e8ddd0] rounded-xl p-5 hover:bg-[#faf8f5] transition-colors">
-                <p className="text-sm font-bold text-gray-900 mb-2">買取大吉の口コミ傾向</p>
-                <div className="flex flex-wrap gap-2 mb-2">
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">査定額に満足</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">丁寧な説明</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">店舗が近くにある</span>
-                </div>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  「近くの店舗で気軽に査定してもらえた」「着物の知識がある査定員で安心できた」「査定額の根拠を丁寧に説明してくれた」という声が多く見られます。一方で「店舗によって対応に差がある」という口コミもあり、フランチャイズならではのばらつきが指摘されることがあります。
-                </p>
-              </div>
-              <div className="border border-[#e8ddd0] rounded-xl p-5 hover:bg-[#faf8f5] transition-colors">
-                <p className="text-sm font-bold text-gray-900 mb-2">ウリエルの口コミ傾向</p>
-                <div className="flex flex-wrap gap-2 mb-2">
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">高額査定</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">女性査定士が安心</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">まとめ売りが便利</span>
-                </div>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  「他社より高い査定額を提示してもらえた」「女性の査定士を指名できて安心だった」「着物以外もまとめて売れて助かった」という口コミが目立ちます。「対応エリアがもう少し広ければ」という声もあり、地方在住の方からは利用できないことへの不満も見られます。
-                </p>
-              </div>
-              <div className="border border-[#e8ddd0] rounded-xl p-5 hover:bg-[#faf8f5] transition-colors">
-                <p className="text-sm font-bold text-gray-900 mb-2">RECLO（リクロ）の口コミ傾向</p>
-                <div className="flex flex-wrap gap-2 mb-2">
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">高級品の査定に満足</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">オンラインで手軽</span>
-                </div>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  「高級着物を適正価格で買い取ってもらえた」「LINEで事前査定ができて便利」という高評価の口コミが多い一方、「普段着レベルの着物は買取不可だった」「返送料がかかった」という声もあります。高級品に特化しているため、すべての着物が対象というわけではない点に注意が必要です。
-                </p>
-              </div>
-              <div className="border border-[#e8ddd0] rounded-xl p-5 hover:bg-[#faf8f5] transition-colors">
-                <p className="text-sm font-bold text-gray-900 mb-2">ティファナの口コミ傾向</p>
-                <div className="flex flex-wrap gap-2 mb-2">
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">対応が早い</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">何でも買い取ってくれる</span>
-                </div>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  「即日対応してくれて助かった」「他では断られた着物も買い取ってくれた」「引っ越し前にまとめて処分できた」という口コミが多く見られます。ただし「着物専門店ほどの査定額にはならなかった」という声もあり、着物の価値よりもスピードや利便性を重視する方に向いている印象です。
-                </p>
-              </div>
-              <div className="border border-[#e8ddd0] rounded-xl p-5 hover:bg-[#faf8f5] transition-colors">
-                <p className="text-sm font-bold text-gray-900 mb-2">ヒカカク！の口コミ傾向</p>
-                <div className="flex flex-wrap gap-2 mb-2">
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">比較が簡単</span>
-                  <span className="text-xs bg-[#edf7f0] text-green-700 px-2 py-0.5 rounded-full">最高値が見つかる</span>
-                </div>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  「複数業者を比較できて便利」「一括査定で一番高い業者を見つけられた」という口コミが多い一方、「査定依頼後にたくさんの業者から電話がかかってきた」「対応が遅い業者もあった」という声もあります。比較サイトとしての機能は便利ですが、業者の質はばらつきがある点に注意が必要です。
-                </p>
-              </div>
-            </div>
           </div>
 
           {/* ⑤ 買取価格の傾向 */}
