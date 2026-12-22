@@ -200,7 +200,7 @@ export default function BuysellReviewPage() {
             </li>
             <li>
               <a href="#market-price" className="hover:underline">
-                4. 買取実績・相場
+                4. 相場の調べ方
               </a>
             </li>
             <li>
@@ -386,59 +386,12 @@ export default function BuysellReviewPage() {
           </p>
         </section>
 
-        {/* 買取実績・相場 */}
+        {/* 相場の調べ方 */}
         <section id="market-price" className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">
-            買取実績・相場
+            相場の調べ方
           </h2>
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left">着物の種類</th>
-                  <th className="px-4 py-3 text-left">買取相場（税込）</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3">振袖（正絹・状態良好）</td>
-                  <td className="px-4 py-3">10,000〜100,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
-                  <td className="px-4 py-3">訪問着（正絹・作家物）</td>
-                  <td className="px-4 py-3">10,000〜200,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3">大島紬（証紙付き）</td>
-                  <td className="px-4 py-3">15,000〜250,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
-                  <td className="px-4 py-3">結城紬（証紙付き）</td>
-                  <td className="px-4 py-3">20,000〜300,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3">留袖（正絹）</td>
-                  <td className="px-4 py-3">5,000〜50,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
-                  <td className="px-4 py-3">袋帯（正絹・西陣織等）</td>
-                  <td className="px-4 py-3">3,000〜80,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3">小紋・色無地</td>
-                  <td className="px-4 py-3">1,000〜20,000円</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 text-xs text-gray-500">
-            ※上記はあくまで参考相場です。実際の買取価格は着物の状態、産地、作家、証紙の有無、市場動向により変動します。正確な査定額は実物を見ての判断となります。
-          </p>
-          <div className="mt-4 bg-amber-50 border border-amber-200 rounded-lg p-4">
-            <p className="text-xs text-amber-800">
-              【景品表示法に基づく表記】当サイトに掲載されている買取相場は、過去の買取実績や業者公表データに基づく参考値であり、実際の買取価格を保証するものではありません。買取価格は査定時点の市場状況や商品状態により変動します。
-            </p>
-          </div>
+          <p className="text-sm text-gray-700 leading-relaxed">このページでは、業者ごとの買取相場の表を掲載していません。以前の表は出典と取得日を示せない数値だったため外しました。着物の種類ごとの相場は、公開オークションの落札データ（出典・集計日つき）をまとめた<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の買取相場ページ</a>で確認できます。実際の買取価格は、着物の状態・産地・作家・証紙の有無によって変わるため、複数の業者で査定を受けて比べてください。</p>
         </section>
 
 

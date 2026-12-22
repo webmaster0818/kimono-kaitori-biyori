@@ -82,7 +82,7 @@ export default function BuysellVsFukuchanPage() {
             <li><a href="#overview" className="hover:underline">1. 基本情報の比較</a></li>
             <li><a href="#speed" className="hover:underline">2. 出張スピード・対応力の比較</a></li>
             <li><a href="#quality" className="hover:underline">3. 査定の専門性の比較</a></li>
-            <li><a href="#price" className="hover:underline">4. 買取価格の比較</a></li>
+            <li><a href="#price" className="hover:underline">4. 相場の調べ方</a></li>
             <li><a href="#service" className="hover:underline">5. サービス・サポートの比較</a></li>
             <li><a href="#reviews" className="hover:underline">6. 口コミの掲載状況</a></li>
             <li><a href="#recommend" className="hover:underline">7. タイプ別おすすめ</a></li>
@@ -147,27 +147,8 @@ export default function BuysellVsFukuchanPage() {
         </section>
 
         <section id="price" className="mb-12">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">買取価格の比較</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
-              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left">着物の種類</th><th className="px-4 py-3 text-center">バイセルの相場</th><th className="px-4 py-3 text-center">福ちゃんの相場</th></tr></thead>
-              <tbody>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">振袖（正絹・良好）</td><td className="px-4 py-3 text-center">10,000〜100,000円</td><td className="px-4 py-3 text-center">10,000〜120,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">訪問着（作家物）</td><td className="px-4 py-3 text-center">10,000〜200,000円</td><td className="px-4 py-3 text-center">15,000〜250,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">大島紬（証紙付き）</td><td className="px-4 py-3 text-center">15,000〜250,000円</td><td className="px-4 py-3 text-center">20,000〜300,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">結城紬（証紙付き）</td><td className="px-4 py-3 text-center">20,000〜300,000円</td><td className="px-4 py-3 text-center">25,000〜350,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">袋帯（西陣織等）</td><td className="px-4 py-3 text-center">3,000〜80,000円</td><td className="px-4 py-3 text-center">5,000〜100,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">人間国宝の作品</td><td className="px-4 py-3 text-center">30,000〜500,000円</td><td className="px-4 py-3 text-center">50,000〜1,000,000円以上</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 text-xs text-gray-500">※上記は参考相場です。実際の買取価格は着物の状態、産地、市場動向により変動します。</p>
-          <div className="mt-4 bg-amber-50 border border-amber-200 rounded-lg p-4">
-            <p className="text-xs text-amber-800">【景品表示法に基づく表記】当サイトに掲載されている買取相場は、過去の買取実績や業者公表データに基づく参考値であり、実際の買取価格を保証するものではありません。</p>
-          </div>
-          <div className="mt-4 bg-white border border-[#e8ddd0] rounded-lg p-4">
-            <p className="text-sm text-gray-700"><strong>結論：</strong>相場的には福ちゃんがやや高い傾向がありますが、着物の種類や状態によって逆転することもあります。必ず両社で査定を比較することをおすすめします。</p>
-          </div>
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">相場の調べ方</h2>
+          <p className="text-sm text-gray-700 leading-relaxed">このページでは、業者ごとの買取相場の表を掲載していません。以前の表は出典と取得日を示せない数値だったため外しました。着物の種類ごとの相場は、公開オークションの落札データ（出典・集計日つき）をまとめた<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の買取相場ページ</a>で確認できます。実際の買取価格は、着物の状態・産地・作家・証紙の有無によって変わるため、複数の業者で査定を受けて比べてください。</p>
         </section>
 
         <section id="service" className="mb-12">

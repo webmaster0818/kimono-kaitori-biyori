@@ -40,7 +40,7 @@ const faqStructuredData = {
     { "@type": "Question", name: "まんがく屋の着物買取は無料で利用できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、まんがく屋では査定料・出張料・キャンセル料すべて無料です。査定だけの利用も可能で、金額に納得できなければ無料でお断りできます。" } },
     { "@type": "Question", name: "まんがく屋はどの地域で出張買取に対応していますか？", acceptedAnswer: { "@type": "Answer", text: "まんがく屋は全国対応の出張買取サービスを提供しています。大阪に本社を構えていますが、北海道から沖縄まで出張費無料で対応しています。ただし、一部離島や山間部では対応できない場合があります。" } },
     { "@type": "Question", name: "まんがく屋ではどのような着物が買取対象ですか？", acceptedAnswer: { "@type": "Answer", text: "振袖、訪問着、留袖、小紋、紬、色無地、帯、和装小物などの正絹着物が主な買取対象です。ウールやポリエステルの着物は買取対象外となることがあります。シミや汚れがある着物でも査定は可能です。" } },
-    { "@type": "Question", name: "まんがく屋の着物買取の相場はどれくらいですか？", acceptedAnswer: { "@type": "Answer", text: "着物の種類や状態によって異なりますが、振袖で5,000〜80,000円、訪問着で5,000〜150,000円、大島紬（証紙付き）で10,000〜200,000円程度が一般的な相場です。作家物や状態の良い着物は高額査定が期待できます。" } },
+    { "@type": "Question", name: "まんがく屋の着物買取の相場はどれくらいですか？", acceptedAnswer: { "@type": "Answer", text: "まんがく屋の公式サイトで着物の種類別の買取価格は確認できていないため、当サイトでは金額を掲載していません。着物の種類ごとの相場は、公開オークションの落札データをまとめた当サイトの着物の買取相場ページで確認できます。実際の金額は、査定を受けて確かめてください。" } },
     { "@type": "Question", name: "まんがく屋と大手業者（バイセル等）の違いは何ですか？", acceptedAnswer: { "@type": "Answer", text: "まんがく屋は中堅規模の買取業者で、大手と比べると知名度では劣りますが、着物買取に注力しており、丁寧な査定対応が特徴です。大手業者は出張スピードやブランド力に強みがありますが、まんがく屋は個々の着物に対する丁寧な対応が評価されています。" } },
   ],
 };
@@ -85,7 +85,7 @@ export default function MangakuyaReviewPage() {
             <li><a href="#overview" className="hover:underline">1. まんがく屋の基本情報・会社概要</a></li>
             <li><a href="#features" className="hover:underline">2. サービスの特徴</a></li>
             <li><a href="#items" className="hover:underline">3. 買取対応品目</a></li>
-            <li><a href="#market-price" className="hover:underline">4. 買取実績・相場</a></li>
+            <li><a href="#market-price" className="hover:underline">4. 相場の調べ方</a></li>
             <li><a href="#google-reviews" className="hover:underline">5. まんがく屋の口コミの掲載状況（Googleクチコミの実査）</a></li>
             <li><a href="#merit-demerit" className="hover:underline">6. メリット・デメリットまとめ</a></li>
             <li><a href="#recommend" className="hover:underline">7. こんな人におすすめ</a></li>
@@ -171,24 +171,8 @@ export default function MangakuyaReviewPage() {
         </section>
 
         <section id="market-price" className="mb-12">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">買取実績・相場</h2>
-          <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-sm">
-              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left">着物の種類</th><th className="px-4 py-3 text-left">買取相場（税込）</th></tr></thead>
-              <tbody>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">振袖（正絹・状態良好）</td><td className="px-4 py-3">5,000〜80,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">訪問着（正絹・作家物）</td><td className="px-4 py-3">5,000〜150,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">大島紬（証紙付き）</td><td className="px-4 py-3">10,000〜200,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">結城紬（証紙付き）</td><td className="px-4 py-3">15,000〜250,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3">袋帯（正絹）</td><td className="px-4 py-3">2,000〜50,000円</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3">小紋・色無地</td><td className="px-4 py-3">500〜10,000円</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 text-xs text-gray-500">※上記はあくまで参考相場です。実際の買取価格は着物の状態、産地、作家、証紙の有無、市場動向により変動します。</p>
-          <div className="mt-4 bg-amber-50 border border-amber-200 rounded-lg p-4">
-            <p className="text-xs text-amber-800">【景品表示法に基づく表記】当サイトに掲載されている買取相場は、過去の買取実績や業者公表データに基づく参考値であり、実際の買取価格を保証するものではありません。買取価格は査定時点の市場状況や商品状態により変動します。</p>
-          </div>
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">相場の調べ方</h2>
+          <p className="text-sm text-gray-700 leading-relaxed">このページでは、業者ごとの買取相場の表を掲載していません。以前の表は出典と取得日を示せない数値だったため外しました。着物の種類ごとの相場は、公開オークションの落札データ（出典・集計日つき）をまとめた<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の買取相場ページ</a>で確認できます。実際の買取価格は、着物の状態・産地・作家・証紙の有無によって変わるため、複数の業者で査定を受けて比べてください。</p>
         </section>
 
 
@@ -273,7 +257,7 @@ export default function MangakuyaReviewPage() {
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. まんがく屋の着物買取は無料ですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. はい、査定料・出張料・キャンセル料すべて無料です。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. どの地域で出張買取に対応していますか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 全国対応ですが、関西エリアが最もスムーズです。地方では予約に時間がかかる場合があります。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. どのような着物が買取対象ですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 正絹の着物が主な対象です。振袖・訪問着・紬・帯・和装小物など幅広く対応。シミがある着物も査定可能です。</div></details>
-            <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 買取相場はどれくらいですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 振袖で5,000〜80,000円、訪問着で5,000〜150,000円、大島紬で10,000〜200,000円程度が一般的な相場です。</div></details>
+            <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 買取相場はどれくらいですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. まんがく屋の公式サイトで着物の種類別の買取価格は確認できていないため、当サイトでは金額を掲載していません。種類ごとの相場は<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の買取相場ページ</a>（落札データ・出典と集計日つき）で確認できます。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 大手業者との違いは何ですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. まんがく屋は中堅規模ですが着物買取に注力しており、丁寧な対応が特徴です。大手は出張スピードやブランド力に強みがあります。</div></details>
           </div>
         </section>
