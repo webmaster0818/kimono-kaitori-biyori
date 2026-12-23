@@ -64,10 +64,10 @@ const faqStructuredData = {
     },
     {
       "@type": "Question",
-      name: "ウリエルで女性の査定員を指名できますか？",
+      name: "ウリエルで女性の査定員を希望できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、ウリエルでは女性の査定員を指名することが可能です。一人暮らしの女性や高齢の方でも安心して出張買取を利用できます。予約時にお申し出ください。",
+        text: "はい、公式サイトは「女性スタッフに対応してもらいたい」という希望を事前に受け付けると案内しています。一人暮らしの女性や高齢の方でも安心して出張買取を利用できます。予約時にお申し出ください。",
       },
     },
     {
@@ -307,8 +307,7 @@ export default function UrielReviewPage() {
             ウリエルは、愛知県大府市に本社を置く株式会社クオーレ（CUORE GROUP INC.）が運営する買取ブランドです。
             出張買取・催事買取が中心で、店頭・持込買取は川崎の1店舗のみです（公式は「※川崎店以外の店舗は現在準備中です。」と記載・
             <a href="https://www.uriel-cuore.co.jp/shop/" target="_blank" rel="noopener noreferrer" className="underline">公式の店頭買取ページ</a>・2026年12月4日確認）。着物の査定では、産地・技法・作家・状態を
-            総合的に判断し、適正な価格を提示してくれます。女性査定員の指名も可能で、
-            一人暮らしの方でも安心して利用できる配慮がなされています。
+            総合的に判断し、適正な価格を提示してくれます。申し込みのときに、女性スタッフの対応を希望することもできます。
           </p>
         </section>
 
@@ -365,7 +364,7 @@ export default function UrielReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    女性査定員の指名が可能で、一人暮らしの方でも安心
+                    女性スタッフの対応を希望できる（申し込み時に伝える）
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -446,7 +445,7 @@ export default function UrielReviewPage() {
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
                   電話またはWebフォームから出張買取を申し込みます。売りたい着物の種類や点数、
-                  希望の訪問日時を伝えます。この時点で女性査定員の指名も可能です。
+                  希望の訪問日時を伝えます。女性スタッフの対応を希望する場合は、このときに伝えます。
                   スタッフが対応エリアを確認し、最短で翌日の訪問予約が取れます。
                 </p>
               </div>
@@ -573,8 +572,8 @@ export default function UrielReviewPage() {
                     女性査定員に来てほしい方
                   </span>
                   <p className="mt-1 text-gray-600">
-                    女性査定員の指名が可能なので、一人暮らしの女性やご高齢の方でも
-                    安心して出張買取を利用できます。
+                    公式は、女性スタッフの対応を希望できると案内しています。
+                    申し込みのときに伝えてください。
                   </p>
                 </div>
               </li>
@@ -671,7 +670,7 @@ export default function UrielReviewPage() {
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden">
               <summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors">
                 <span className="font-medium text-gray-900 text-sm pr-4">
-                  Q. ウリエルで女性の査定員を指名できますか？
+                  Q. ウリエルで女性の査定員を希望できますか？
                 </span>
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">
                   &#9662;
@@ -679,7 +678,7 @@ export default function UrielReviewPage() {
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
                 A.
-                はい、ウリエルでは女性の査定員を指名することが可能です。
+                はい、公式サイトは「女性スタッフに対応してもらいたい」という希望を事前に受け付けると案内しています。
                 予約時に「女性査定員を希望」とお伝えください。一人暮らしの女性や高齢の方でも
                 安心して出張買取を利用できるよう配慮されています。
                 ただし、エリアや日程によっては対応できない場合もあるため、早めの予約をおすすめします。
@@ -732,7 +731,7 @@ export default function UrielReviewPage() {
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               ウリエルは出張買取が中心の買取サービスで、店頭・持込は川崎の1店舗です。出張料・査定料は無料で、金額に納得できなければ断れます。
-              女性査定員の指名が可能で、クーリングオフ8日間、即現金払いなど、利用者に寄り添ったサービス設計が魅力です。
+              女性スタッフの対応を希望でき、クーリングオフ8日間、即現金払いなど、利用者に寄り添ったサービス設計が魅力です。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               一方で、対応エリアが関東・中部・近畿・岡山に限られている点や、正絹以外の着物は買取不可の場合がある点には

@@ -306,7 +306,7 @@ export default function PhoneAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者で、電話での概算査定にも丁寧に対応してくれます。特に高齢のお客様への対応に定評があり、ゆっくりとわかりやすく説明してくれると口コミでも好評です。電話で概算額を確認した後、出張買取を依頼すると、経験豊富な着物専門の査定員が自宅まで訪問してくれます。女性査定員の指名も可能なので、一人暮らしの方でも安心して利用できます。
+                出張買取と催事買取が中心の業者です。申し込みのときに、女性スタッフの対応を希望できます。電話で金額の目安を聞けるかどうかは、当サイトでは公式の記載を確認できていないため、問い合わせのときに確かめてください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

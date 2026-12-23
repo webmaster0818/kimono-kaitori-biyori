@@ -559,7 +559,7 @@ export default function RankingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#c9a76c] shrink-0">&#9679;</span>
-                      女性査定士の指名が可能
+                      女性スタッフの対応を希望できる
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#c9a76c] shrink-0">&#9679;</span>
@@ -575,7 +575,7 @@ export default function RankingPage() {
                   <div className="bg-[#edf7f0] rounded-xl p-4 mb-3">
                     <p className="text-sm font-bold text-green-700 mb-2">メリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
-                      <li>&#9675; 女性査定士を指名でき、一人暮らしの女性も安心</li>
+                      <li>&#9675; 女性スタッフの対応を希望できる</li>
                       <li>&#9675; 着物以外もまとめて売れるので手間が省ける</li>
                       <li>&#9675; 出張料・査定料・キャンセル料すべて無料</li>
                     </ul>
@@ -594,7 +594,7 @@ export default function RankingPage() {
               <div className="bg-[#faf8f5] rounded-xl p-4 mb-4">
                 <p className="text-sm font-bold text-[#c9a76c] mb-1">こんな人におすすめ</p>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  自宅にいながら着物を売りたい方、特に大量の着物がある方や、着物以外にも売りたいものがある方。女性査定士を指名できるので、一人暮らしの女性にも安心です。関東〜関西・岡山にお住まいの方が対象です。
+                  自宅にいながら着物を売りたい方、特に大量の着物がある方や、着物以外にも売りたいものがある方。女性スタッフの対応を希望でき、申し込みのときに伝えられます。関東〜関西・岡山にお住まいの方が対象です。
                 </p>
               </div>
 
@@ -1253,7 +1253,7 @@ export default function RankingPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#c9a76c] shrink-0">&#10003;</span>
-                  女性査定士の指名が可能で一人暮らしでも安心
+                  女性スタッフの対応を希望できる
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#c9a76c] shrink-0">&#10003;</span>
@@ -1388,7 +1388,7 @@ export default function RankingPage() {
                 <span className="inline-flex items-center justify-center w-8 h-8 bg-[#6b4c8a] text-white rounded-full text-sm font-bold shrink-0">1</span>
                 <div>
                   <p className="text-sm font-bold text-gray-900 mb-1">電話またはWebで申し込み</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の公式サイトまたは電話で出張買取を申し込みます。希望の日時・住所・買取希望品の概要を伝えてください。ウリエルの場合、この時点で女性査定士の指名も可能です。</p>
+                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の公式サイトまたは電話で出張買取を申し込みます。希望の日時・住所・買取希望品の概要を伝えてください。ウリエルの場合、女性スタッフの対応も希望可能です。</p>
                 </div>
               </div>
               <div className="flex gap-4 items-start">

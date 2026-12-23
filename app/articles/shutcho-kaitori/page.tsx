@@ -55,10 +55,10 @@ const faqStructuredData = {
     },
     {
       "@type": "Question",
-      name: "出張買取で女性の査定員を指名できますか？",
+      name: "出張買取で女性の査定員を希望できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、多くの大手買取業者では女性査定員の指名が可能です。特にウリエルでは女性査定員の在籍を公表しており、予約時に「女性の査定員を希望」と伝えれば対応してもらえます。一人暮らしの女性やご高齢の方でも安心して利用できます。",
+        text: "はい、女性の査定員に来てほしいという希望を受け付ける業者があります。個人を選ぶ「指名」はできない業者もあるため、申し込みのときに確認してください。特にウリエルでは女性査定員の在籍を公表しており、予約時に「女性の査定員を希望」と伝えれば対応してもらえます。一人暮らしの女性やご高齢の方でも安心して利用できます。",
       },
     },
     {
@@ -408,7 +408,7 @@ export default function ShutchoKaitoriPage() {
                 という方にはハードルが高い場合があります。
                 ただし、大手業者は接客マナーの教育を徹底しており、
                 強引な買取はしないよう管理されています。
-                また、女性査定員を指名できる業者もありますので、
+                また、女性の査定員を希望できる業者もありますので、
                 不安な方は事前にご確認ください。
               </p>
             </div>
@@ -484,10 +484,10 @@ export default function ShutchoKaitoriPage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">ウリエル</td>
-                  <td className="px-4 py-3 text-gray-600">全国</td>
+                  <td className="px-4 py-3 text-gray-600">関東・中部・近畿・岡山など（要確認）</td>
                   <td className="px-4 py-3 text-gray-600">無料</td>
                   <td className="px-4 py-3 text-gray-600">即日現金</td>
-                  <td className="px-4 py-3 text-gray-600">指名可能</td>
+                  <td className="px-4 py-3 text-gray-600">希望可能</td>
                   <td className="px-4 py-3 text-gray-600">出張買取に特化</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
@@ -522,7 +522,7 @@ export default function ShutchoKaitoriPage() {
               ウリエルは出張買取に特化した買取業者で、
               全国どこでも出張料無料で対応しています。
               着物の買取実績が豊富で、専門の査定員が丁寧に1点ずつ査定してくれます。
-              女性査定員の指名が可能な点も、一人暮らしの女性やご高齢の方に
+              女性スタッフの対応を希望できる点も、一人暮らしの女性やご高齢の方に
               安心材料となっています。
             </p>
             <div className="grid md:grid-cols-2 gap-4">
@@ -535,7 +535,7 @@ export default function ShutchoKaitoriPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                    女性査定員の指名が可能
+                    女性スタッフの対応を希望できる
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-[#6b4c8a] font-bold">&#10003;</span>
@@ -858,7 +858,7 @@ export default function ShutchoKaitoriPage() {
               <p className="text-sm text-gray-600 leading-relaxed mb-3">
                 一人暮らしの女性やご高齢の方が出張買取を利用する際、
                 見知らぬ男性を自宅に上げることに不安を感じる場合は、
-                女性査定員を指名してください。
+                女性の査定員を希望すると伝えてください。
               </p>
               <ul className="space-y-1 text-sm text-gray-600">
                 <li className="flex items-start gap-2">
@@ -1152,7 +1152,7 @@ export default function ShutchoKaitoriPage() {
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden">
               <summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors">
                 <span className="font-medium text-gray-900 text-sm pr-4">
-                  Q. 出張買取で女性の査定員を指名できますか？
+                  Q. 出張買取で女性の査定員を希望できますか？
                 </span>
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">
                   &#9662;
@@ -1160,7 +1160,7 @@ export default function ShutchoKaitoriPage() {
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
                 A.
-                はい、多くの大手買取業者では女性査定員の指名が可能です。
+                はい、女性の査定員に来てほしいという希望を受け付ける業者があります。個人を選ぶ「指名」はできない業者もあるため、申し込みのときに確認してください。
                 特にウリエルでは女性査定員の在籍を公表しており、
                 予約時に「女性の査定員を希望」と伝えれば対応してもらえます。
                 一人暮らしの女性やご高齢の方でも安心して利用できます。
@@ -1246,7 +1246,7 @@ export default function ShutchoKaitoriPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                  女性査定員の指名も可能で、一人暮らしの方も安心
+                  女性スタッフの対応を希望でき、一人暮らしの方も安心
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>

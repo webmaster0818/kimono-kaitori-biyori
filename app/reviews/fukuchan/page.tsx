@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "福ちゃんの着物買取サービスを検証。着物専門査定員の質と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-23",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -59,7 +59,7 @@ const faqStructuredData = {
       name: "福ちゃんは着物のシミや汚れがあっても買取してくれますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、シミ・汚れ・虫食いがある着物でも査定してもらえます。福ちゃんは独自のクリーニング・修復技術を持っているため、他社で断られた着物でも値段がつく可能性があります。ただし、状態が著しく悪い場合は買取不可となることもあります。",
+        text: "はい、シミ・汚れ・虫食いがある着物でも査定してもらえます。公式サイトは「シミや色褪せなど状態不良で、他店が買取できなかった着物でも福ちゃんではお買取できる可能性がございます。」と案内しています。状態によっては断られる場合もあります（2026年12月23日確認）。",
       },
     },
     {
@@ -337,15 +337,15 @@ export default function FukuchanReviewPage() {
                 3. シミ・汚れがある着物でも買取対応
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                福ちゃんは独自のクリーニング・修復技術を持っているため、シミ・汚れ・虫食いがある着物でも買取対応しています。他社で「値段がつかない」と断られた着物でも、福ちゃんなら値段がつく可能性があります。古い着物や保管状態が良くない着物をお持ちの方にとって心強い存在です。
+                公式サイトは「シミや色褪せなど状態不良で、他店が買取できなかった着物でも福ちゃんではお買取できる可能性がございます。」と案内しています。あわせて「状態によっては買取をお断りする場合もございます。」とも書かれています（2026年12月23日確認）。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-gray-900 mb-2">
-                4. 作家物・ブランド着物に強い
+                4. 作家物・高級織物の買取
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                福ちゃんは人間国宝の作品や有名作家物の着物の買取に特に力を入れています。久保田一竹、由水十久、羽田登喜男、木村雨山などの作家物を適正価格で評価できる査定力があり、希少価値の高い着物をお持ちの方におすすめです。
+                公式サイトは「特に作家物の着物や大島紬や結城紬といった高級織物の着物なら高価格で買取させていただく事が可能です。」と案内し、人間国宝・玉那覇有公の琉球びんがた名古屋帯などの買取例を載せています（2026年12月23日確認）。他社より高いかどうかを示す公開データは確認できていないため、作家物は複数社の査定額を比べてください。
               </p>
             </div>
           </div>
@@ -435,7 +435,7 @@ export default function FukuchanReviewPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>作家物・人間国宝の作品の査定力が高い</span>
+                  <span>作家物・高級織物の買取を公式が案内している</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
@@ -484,7 +484,7 @@ export default function FukuchanReviewPage() {
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#6b4c8a] text-white text-xs shrink-0 mt-0.5">1</span>
                 <div>
                   <span className="font-bold text-gray-900">作家物や高級着物を適正価格で売りたい方</span>
-                  <p className="mt-1 text-gray-600">着物専門の査定員が在籍しているため、作家物の価値を正確に評価してもらえます。</p>
+                  <p className="mt-1 text-gray-600">公式が作家物や大島紬・結城紬の買取を案内しています。証紙や落款が分かるものを一緒に用意してください。</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -498,21 +498,21 @@ export default function FukuchanReviewPage() {
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#6b4c8a] text-white text-xs shrink-0 mt-0.5">3</span>
                 <div>
                   <span className="font-bold text-gray-900">シミや汚れがある着物を売りたい方</span>
-                  <p className="mt-1 text-gray-600">独自のクリーニング技術があるため、状態の悪い着物でも値段がつく可能性があります。</p>
+                  <p className="mt-1 text-gray-600">公式が、状態不良で他店が買取できなかった着物でも買取できる可能性があると案内しています（断られる場合もあります）。</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#6b4c8a] text-white text-xs shrink-0 mt-0.5">4</span>
                 <div>
                   <span className="font-bold text-gray-900">一点一点丁寧に査定してほしい方</span>
-                  <p className="mt-1 text-gray-600">着物の産地や技法について詳しく説明してくれるため、納得感のある取引ができます。</p>
+                  <p className="mt-1 text-gray-600">公式は、経験が豊富な査定士が着物・帯・和装小物をしっかり査定すると案内しています。</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#6b4c8a] text-white text-xs shrink-0 mt-0.5">5</span>
                 <div>
                   <span className="font-bold text-gray-900">女性の査定員を希望する方</span>
-                  <p className="mt-1 text-gray-600">福ちゃんでは女性の査定員の指名が可能です。一人暮らしの女性でも安心して出張買取を利用できます。</p>
+                  <p className="mt-1 text-gray-600">受付・訪問・アフターフォローを女性スタッフが担当する「出張買取レディースプラン」があります。女性のお客様限定・地域限定で、家族以外の男性は同席できません。査定士個人の指名はできません（公式サイト・2026年12月23日確認）。</p>
                 </div>
               </li>
             </ul>
@@ -596,12 +596,6 @@ export default function FukuchanReviewPage() {
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-3 py-3 font-medium">着物専門性</td>
-                  <td className="px-3 py-3 text-center">高い</td>
-                  <td className="px-3 py-3 text-center">中〜高</td>
-                  <td className="px-3 py-3 text-center">高い</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">LINE査定</td>
                   <td className="px-3 py-3 text-center">対応</td>
                   <td className="px-3 py-3 text-center">対応</td>
@@ -609,7 +603,7 @@ export default function FukuchanReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">出張スピード</td>
-                  <td className="px-3 py-3 text-center">数日〜1週間</td>
+                  <td className="px-3 py-3 text-center">即日出張の案内あり（混雑時は希望日に添えない場合あり）</td>
                   <td className="px-3 py-3 text-center">最短即日</td>
                   <td className="px-3 py-3 text-center">要予約</td>
                 </tr>
@@ -626,9 +620,9 @@ export default function FukuchanReviewPage() {
                   <td className="px-3 py-3 text-center">完全無料</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
-                  <td className="px-3 py-3 font-medium">女性査定員指名</td>
-                  <td className="px-3 py-3 text-center">可能</td>
-                  <td className="px-3 py-3 text-center">可能</td>
+                  <td className="px-3 py-3 font-medium">女性の査定員</td>
+                  <td className="px-3 py-3 text-center">レディースプランあり（地域限定・指名は不可）</td>
+                  <td className="px-3 py-3 text-center">在籍（地域・日による）</td>
                   <td className="px-3 py-3 text-center">要相談</td>
                 </tr>
               </tbody>
@@ -659,7 +653,7 @@ export default function FukuchanReviewPage() {
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. はい、シミ・汚れ・虫食いがある着物でも査定してもらえます。福ちゃんは独自のクリーニング・修復技術を持っているため、他社で断られた着物でも値段がつく可能性があります。
+                A. はい、シミ・汚れ・虫食いがある着物でも査定してもらえます。公式サイトは「シミや色褪せなど状態不良で、他店が買取できなかった着物でも福ちゃんではお買取できる可能性がございます。」と案内しています。状態によっては断られる場合もあります（2026年12月23日確認）。
               </div>
             </details>
 
@@ -698,14 +692,14 @@ export default function FukuchanReviewPage() {
         {/* まとめ */}
         <section className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">
-            まとめ：福ちゃんは着物専門力の高さが魅力
+            まとめ：福ちゃんを使う前に確認したいこと
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              福ちゃんは、着物専門の査定員が在籍し、作家物やブランド着物の査定力に定評がある買取サービスです。LINE・WEB査定による事前確認、シミ・汚れがある着物の買取対応、女性査定員の指名が可能な点など、利用者目線のサービスが充実しています。
+              福ちゃんは、着物専門の査定員が在籍し、作家物や高級織物の買取を案内している買取サービスです。LINE・WEB査定による事前確認、シミ・汚れがある着物の買取対応、女性スタッフが対応するレディースプラン（女性限定・地域限定）があります。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              一方で、出張買取の予約が取りにくい時期がある点や、宅配買取の査定に時間がかかる場合がある点は留意が必要です。急ぎの場合はバイセルとの併用もご検討ください。
+              一方で、出張買取の予約が取りにくい時期がある点や、宅配買取の査定に時間がかかる場合がある点は留意が必要です。急ぎの場合は、申し込みのときに最短の訪問日を確認してください。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed">
               「作家物や高級着物を適正に評価してほしい」「事前に査定額の目安を知りたい」「シミがある着物も売りたい」という方には、福ちゃんは最適な選択肢の一つです。
