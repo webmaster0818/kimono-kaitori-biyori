@@ -901,7 +901,7 @@ export default function KomonTsukesagePage() {
                 加賀友禅の買取相場
               </h3>
               <p className="text-xs text-gray-600">
-                加賀友禅の作家別買取価格表。人間国宝・木村雨山の作品は100万円超も。
+                加賀友禅の種類別・作家別の落札価格。木村雨山・由水十久などの落札例を掲載。
               </p>
             </Link>
           </div>

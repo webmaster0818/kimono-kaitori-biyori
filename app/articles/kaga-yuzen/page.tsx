@@ -4,17 +4,17 @@ import Breadcrumb from "../../components/Breadcrumb";
 import SoubaNote from "../../components/SoubaNote";
 
 export const metadata: Metadata = {
-  title: "【2026年最新】加賀友禅の買取相場｜作家物は100万円超｜証紙・落款で価格倍増",
+  title: "加賀友禅の買取相場｜木村雨山・由水十久など作家別の落札価格【2026年12月】",
   description:
-    "加賀友禅の買取相場を作家別に解説。人間国宝・木村雨山の作品は100万円超、由水十久・矢田博・百貫華峰など有名作家の価格表も掲載。加賀友禅vs京友禅の違いや証紙の見方、高く売るポイントをまとめました。",
+    "加賀友禅の落札相場を種類別・作家別に掲載。直近30日の落札は118件・平均22,054円、単品の最高は660,000円（初代 由水十久の訪問着）。木村雨山・矢田博・毎田仁郎などの落札例と、証紙・落款の見方をまとめました。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/kaga-yuzen/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "【2026年最新】加賀友禅の買取相場｜作家物は100万円超｜証紙・落款で価格倍増",
+    title: "加賀友禅の買取相場｜木村雨山・由水十久など作家別の落札価格【2026年12月】",
     description:
-      "加賀友禅の作家別買取価格表と高く売る方法を解説。人間国宝の作品は超高額査定。",
+      "加賀友禅の種類別・作家別の落札価格と、証紙・落款の見方をまとめました。",
     url: "https://kimonokaitori-biyori.com/articles/kaga-yuzen/",
     siteName: "着物の買取びより",
     type: "article",
@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "加賀友禅はどのくらいの価格で買い取ってもらえますか？",
     answer:
-      "加賀友禅の買取相場は作家や種類によって幅があります。一般的な加賀友禅で1,000円〜10万円、有名作家物で5万円〜50万円超、人間国宝・木村雨山の作品は100万円を超えることもあります。証紙・落款の有無、状態、柄の人気度によっても大きく変動します。",
+      "公開オークションの落札価格は、直近30日で118件・平均22,054円でした（2026年12月24日取得）。単品の最高は初代 由水十久の訪問着の660,000円で、作家や種類によって大きな差があります。買取業者の査定額は、業者の利益や販売コストが差し引かれるため、落札価格より低くなるのが一般的です。",
   },
   {
     question: "加賀友禅と京友禅の見分け方を教えてください。",
@@ -36,7 +36,7 @@ const faqs = [
   {
     question: "作家がわからない加賀友禅でも買い取ってもらえますか？",
     answer:
-      "はい、作家がわからなくても買取は可能です。加賀友禅には落款（作家のサイン・印）が入っているのが一般的で、専門の査定員であれば落款から作家を特定できます。落款がない場合でも、加賀友禅の証紙があれば産地が証明されるため、一定の買取価格がつきます。作家不明でも数千円〜数万円の査定になることが多く見られます。",
+      "はい、作家がわからなくても買取は可能です。加賀友禅には落款（作家のサイン・印）が入っているのが一般的で、専門の査定員であれば落款から作家を特定できます。落款がない場合でも、証紙や購入時の資料が残っていれば、産地を確かめる手がかりになります。",
   },
   {
     question: "加賀友禅の証紙はどこに付いていますか？",
@@ -54,11 +54,11 @@ const articleStructuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline:
-    "加賀友禅の買取相場｜作家物は100万円超も？高く売る方法",
+    "加賀友禅の買取相場｜作家別の落札価格と高く売る方法",
   description:
-    "加賀友禅の作家別買取価格表と高く売る方法を解説。人間国宝の作品は超高額査定。",
+    "加賀友禅の種類別・作家別の落札価格と、証紙・落款の見方をまとめました。",
   datePublished: "2026-04-16",
-  dateModified: "2026-11-11",
+  dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -114,7 +114,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const datasetStructuredData = {"@context": "https://schema.org", "@type": "Dataset", "name": "加賀友禅の実売相場データ（公開オークション落札相場）", "description": "加賀友禅について、公開オークション（Yahoo!オークションの落札相場）で実際に売買が成立した落札件数・平均落札価格・最高落札価格を集計した実売データ（一次情報）です。買取業者の査定額ではなく、個人間取引で成立した実売価格の集計値です。", "creator": {"@type": "Organization", "name": "着物の買取びより", "url": "https://kimonokaitori-biyori.com"}, "publisher": {"@type": "Organization", "name": "着物の買取びより", "url": "https://kimonokaitori-biyori.com"}, "isBasedOn": "https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E5%8A%A0%E8%B3%80%E5%8F%8B%E7%A6%85/0/", "variableMeasured": ["落札件数", "平均落札価格", "最高落札価格"], "measurementTechnique": "公開オークションの落札相場ページの手動集計（推定値・出典不明の数値は不採用）", "temporalCoverage": "P180D", "dateModified": "2026-08-24", "url": "https://kimonokaitori-biyori.com/articles/kaga-yuzen/#auction-data", "isAccessibleForFree": true};
+const datasetStructuredData = {"@context": "https://schema.org", "@type": "Dataset", "name": "加賀友禅の実売相場データ（公開オークション落札相場）", "description": "加賀友禅について、公開オークション（Yahoo!オークションの落札相場）で実際に売買が成立した落札件数・平均落札価格・最高落札価格を集計した実売データ（一次情報）です。買取業者の査定額ではなく、個人間取引で成立した実売価格の集計値です。", "creator": {"@type": "Organization", "name": "着物の買取びより", "url": "https://kimonokaitori-biyori.com"}, "publisher": {"@type": "Organization", "name": "着物の買取びより", "url": "https://kimonokaitori-biyori.com"}, "isBasedOn": "https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E5%8A%A0%E8%B3%80%E5%8F%8B%E7%A6%85/0/", "variableMeasured": ["落札件数", "平均落札価格", "最高落札価格"], "measurementTechnique": "公開オークションの落札相場ページの手動集計（推定値・出典不明の数値は不採用）", "temporalCoverage": "P180D", "dateModified": "2026-12-24", "url": "https://kimonokaitori-biyori.com/articles/kaga-yuzen/#price-by-type", "isAccessibleForFree": true};
 
 export default function KagaYuzenPage() {
   return (
@@ -160,14 +160,14 @@ export default function KagaYuzenPage() {
               <span className="text-gradient">加賀友禅の買取相場</span>
               <br className="md:hidden" />
               <span className="block mt-2 text-lg md:text-2xl text-gray-700">
-                作家物は100万円超も？高く売る方法
+                作家別の落札価格と高く売る方法
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              加賀友禅は石川県金沢市を代表する染色工芸品です。「加賀五彩」の美しい色使いと「虫食い」表現が特徴で、特に人間国宝・木村雨山の作品は100万円を超える買取価格がつくことも。作家別の買取価格表や高く売るためのポイントを詳しく解説します。
+              加賀友禅は石川県金沢市を代表する染色工芸品です。「加賀五彩」の美しい色使いと「虫食い」表現が特徴です。公開オークションの落札は直近30日で118件、平均22,054円、単品の最高は初代 由水十久の訪問着の660,000円でした（2026年12月24日取得）。種類別・作家別の落札価格と、売るときに確認したい証紙・落款の見方をまとめます。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月16日
+              最終更新：2026年12月24日
             </p>
           </div>
         </div>
@@ -193,12 +193,12 @@ export default function KagaYuzenPage() {
                     href="#price-by-type"
                     className="text-[#6b4c8a] hover:underline"
                   >
-                    2. 【種類別】加賀友禅の買取相場一覧
+                    2. 【種類別】加賀友禅の落札相場
                   </a>
                 </li>
                 <li>
                   <a href="#artist" className="text-[#6b4c8a] hover:underline">
-                    3. 有名作家別の買取価格表
+                    3. 【作家別】木村雨山・由水十久などの落札価格
                   </a>
                 </li>
                 <li>
@@ -296,131 +296,45 @@ export default function KagaYuzenPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            【種類別】加賀友禅の買取相場一覧
+            【種類別】加賀友禅の落札相場
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            加賀友禅の買取相場は、作家の知名度や着物の種類によって大きく異なります。以下に2026年時点の買取相場をまとめました。
+            公開オークションで売買が成立した落札価格を、2026年12月24日に集計しました。買取業者の査定額ではありません。業者の利益や販売コストが差し引かれるため、査定額は落札価格より低くなるのが一般的です。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">
-                    種類
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    着物の種類
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
-                    備考
-                  </th>
-                </tr>
-              </thead>
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th></tr></thead>
               <tbody>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    一般的な加賀友禅
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    訪問着・付け下げ
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    1,000円〜10万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    証紙・落款ありが前提
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅（全体）</td>
+                  <td className="px-4 py-3 text-gray-700">118件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">22,054円</td>
+                  <td className="px-4 py-3 font-medium">660,000円<span className="block text-xs text-gray-500 font-normal">初代 由水十久の訪問着・2026年12月18日落札</span></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    有名作家物
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    訪問着・留袖
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    5万円〜50万円超
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    作家の知名度で変動
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">訪問着</td>
+                  <td className="px-4 py-3 text-gray-700">38件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">48,020円</td>
+                  <td className="px-4 py-3 font-medium">660,000円<span className="block text-xs text-gray-500 font-normal">初代 由水十久の訪問着（全体の行と同じ出品）・2026年12月18日落札</span></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    人間国宝の作品
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    訪問着・色留袖
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    100万円超
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    木村雨山の作品など
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">留袖</td>
+                  <td className="px-4 py-3 text-gray-700">24件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">7,985円</td>
+                  <td className="px-4 py-3 font-medium">275,000円<span className="block text-xs text-gray-500 font-normal">東藤岳の色留袖（お引きずり）・2026年10月19日落札</span></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    加賀友禅の小紋
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">小紋</td>
-                  <td className="px-4 py-3 font-medium">
-                    3,000円〜5万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    柄と作家による
-                  </td>
-                </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">
-                    加賀友禅の帯
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    名古屋帯・袋帯
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    5,000円〜10万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">
-                    作家物は高額
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">帯</td>
+                  <td className="px-4 py-3 text-gray-700">7件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">15,608円</td>
+                  <td className="px-4 py-3 font-medium">77,000円<span className="block text-xs text-gray-500 font-normal">由水煌人の塩瀬名古屋帯・2026年7月23日落札</span></td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は美品・証紙ありの場合の目安です。状態やサイズ、柄の人気度によっても変動します。
+            出典：件数・平均は<a href="https://aucfan.com/intro/q-~b2c3b2eccda7c1b5/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">オークファン（aucfan.com）</a>の落札相場ページの表示値、最高は<a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E5%8A%A0%E8%B3%80%E5%8F%8B%E7%A6%85/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">Yahoo!オークションの落札相場</a>（過去約180日）を価格の高い順に確認した単品の最上位です。まとめ売りとフリマ出品は除いています。いずれも2026年12月24日取得。
           </p>
-
-          <div className="mt-8 space-y-4">
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                一般的な加賀友禅（1,000円〜10万円）
-              </h3>
-              <p className="text-sm leading-relaxed text-gray-700">
-                加賀友禅の登録作家が手がけた一般的な作品です。訪問着で3万円〜10万円、付け下げで1万円〜5万円程度が相場です。加賀染振興協会の証紙と作家の落款があることが買取の前提となります。柄の人気（季節の花鳥図案は特に人気）や状態によっても価格が変わります。
-              </p>
-            </div>
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                有名作家物（5万円〜50万円超）
-              </h3>
-              <p className="text-sm leading-relaxed text-gray-700">
-                由水十久、矢田博、百貫華峰、初代由水十久、柿本市郎といった有名作家の作品は、一般的な加賀友禅を大きく上回る買取価格がつきます。特に訪問着や色留袖は需要が高く、状態が良ければ数十万円の査定も珍しくありません。作家の知名度、作品の出来栄え、保存状態が価格を左右します。
-              </p>
-            </div>
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                人間国宝・木村雨山の作品（100万円超）
-              </h3>
-              <p className="text-sm leading-relaxed text-gray-700">
-                加賀友禅で唯一の人間国宝である木村雨山（きむら うざん、1891-1977）の作品は、着物の中でも最高峰の買取価格がつきます。木村雨山は1955年に「友禅」の技法で重要無形文化財保持者（人間国宝）に認定されました。作品数が限られているうえ、国内外のコレクターからの需要が非常に高いため、100万円を超える買取価格になることがあります。
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -429,165 +343,64 @@ export default function KagaYuzenPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            有名作家別の買取価格表
+            【作家別】木村雨山・由水十久などの落札価格
           </h2>
-          <div className="space-y-4 text-sm md:text-base leading-relaxed">
-            <p>
-              加賀友禅は「一人制作」が基本で、作家が下絵から仕上げまでを一貫して手がけます。そのため、作家の知名度と技量が買取価格に直結します。以下に代表的な作家の買取価格表をまとめました。
-            </p>
-          </div>
+          <p className="text-sm md:text-base leading-relaxed">
+            過去約180日の落札一覧から、作家名が出品名に入っている単品を高い順に確認しました。同じ作家でも、着物か帯か、図案や状態によって価格に大きな差があります。人間国宝の木村雨山の作品も、この期間で確認できた最高は88,000円の黒留袖でした。
+          </p>
           <div className="overflow-x-auto mt-6">
             <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">
-                    作家名
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    代表作・特徴
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    肩書き
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
-                    買取相場の目安
-                  </th>
-                </tr>
-              </thead>
+              <thead><tr className="bg-[#c9a76c] text-white"><th className="px-4 py-3 text-left font-semibold">作家名</th><th className="px-4 py-3 text-left font-semibold">落札例（単品）</th><th className="px-4 py-3 text-left font-semibold">出典</th></tr></thead>
               <tbody>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    木村雨山
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    写実的な花鳥画、格調高い色彩
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    人間国宝
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    100万円〜300万円超
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">木村雨山（人間国宝）</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>88,000円：黒留袖・2026年9月18日落札</li><li>59,400円：名古屋帯（木村雨山 画・吉田芳彩 作）・2026年8月4日落札</li><li>45,526円：付下げ（しつけ付き）・2026年12月5日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E6%9C%A8%E6%9D%91%E9%9B%A8%E5%B1%B1/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    由水十久（初代）
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    童子柄で知られる。独特の人物表現
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    加賀友禅の巨匠
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    30万円〜100万円超
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">由水十久（初代）</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>660,000円：訪問着・2026年12月18日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E7%94%B1%E6%B0%B4%E5%8D%81%E4%B9%85/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    由水十久（二代目）
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    初代の技法を継承、童子柄の名手
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    伝統工芸士
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    15万円〜50万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">由水十久（二代目）</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>389,400円：道中着・2026年12月4日落札</li><li>275,000円：訪問着・2026年12月7日落札</li><li>110,000円：訪問着・2026年9月15日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E7%94%B1%E6%B0%B4%E5%8D%81%E4%B9%85/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    矢田博
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    繊細な花の描写、透明感のある色彩
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    加賀友禅作家
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    10万円〜40万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">矢田博</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>330,000円：振袖・2026年11月13日落札</li><li>37,400円：黒留袖（未使用）・2026年8月18日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E7%9F%A2%E7%94%B0%E5%8D%9A/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    百貫華峰
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    大胆な構図と鮮やかな色使い
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    加賀友禅作家
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    10万円〜50万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">毎田仁郎</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>198,000円：振袖・2026年8月22日落札</li><li>30,800円：訪問着（未使用）・2026年9月17日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E6%AF%8E%E7%94%B0%E4%BB%81%E9%83%8E/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    柿本市郎
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    格調高い古典柄、技法の正統派
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    加賀友禅作家
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    10万円〜30万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">柿本市郎</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>49,800円：訪問着（未着用）・2026年10月19日落札</li><li>39,050円：訪問着・2026年11月10日落札</li><li>32,670円：色留袖・2026年12月5日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E6%9F%BF%E6%9C%AC%E5%B8%82%E9%83%8E/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    中町博志
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    四季の花々を得意とする繊細な技法
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    伝統工芸士
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    5万円〜20万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">中町博志</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>36,634円：訪問着・2026年10月26日落札</li><li>34,470円：名古屋帯・2026年10月24日落札</li><li>27,135円：黒留袖（未使用）・2026年10月24日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E4%B8%AD%E7%94%BA%E5%8D%9A%E5%BF%97/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
-                    二代目 毎田仁郎
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    古典的な花鳥風月、伝統技法の継承者
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    伝統工芸士
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">
-                    5万円〜25万円
-                  </td>
-                </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">
-                    その他登録作家
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    加賀染振興協会に登録された作家
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    登録作家
-                  </td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a] rounded-br-lg">
-                    1万円〜10万円
-                  </td>
+                <tr className="border-b border-[#e8ddd0] bg-white align-top">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] whitespace-nowrap">百貫華峰</td>
+                  <td className="px-4 py-3 text-gray-700"><ul className="space-y-1"><li>26,400円：袋帯（監修）・2026年8月10日落札</li><li>9,163円：色留袖・2026年9月12日落札</li><li>7,305円：黒留袖・2026年12月9日落札</li></ul></td>
+                  <td className="px-4 py-3 whitespace-nowrap"><a href="https://auctions.yahoo.co.jp/closedsearch/closedsearch/%E7%99%BE%E8%B2%AB%E8%8F%AF%E5%B3%B0/0/" target="_blank" rel="noopener noreferrer" className="text-[#6b4c8a] underline">落札一覧</a></td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は訪問着の場合の目安です。留袖はさらに高額、小紋は低めになる傾向があります。
+            出典：Yahoo!オークションの落札相場（2026年12月24日取得）。作家名・未使用などの状態は出品者の記載によるもので、当サイトが真贋を確認したものではありません。落札例は件数が少なく、査定額を保証するものでもありません。
           </p>
-
+          <p className="text-sm md:text-base leading-relaxed mt-6">
+            木村雨山（きむら うざん、1891-1977）は、1955年に「友禅」の重要無形文化財保持者（人間国宝）に認定された作家です。作品を売るときは、落款・証紙・共箱など、作者を確かめられるものをそろえたうえで、作家物を扱う複数の業者に査定を依頼してください。
+          </p>
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">ポイント：</strong>
@@ -769,7 +582,7 @@ export default function KagaYuzenPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-green-600 mt-0.5">&#10003;</span>
                   <span>
-                    証紙＋落款の両方あり：最高額での買取が期待できる
+                    証紙＋落款の両方あり：作家と産地の両方を示せる
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -809,7 +622,7 @@ export default function KagaYuzenPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-green-600 mt-0.5">&#10003;</span>
                   <span>
-                    買取相場の上限に近い価格が期待できる
+                    作家物を扱う業者に評価してもらいやすい
                   </span>
                 </li>
               </ul>
@@ -834,7 +647,7 @@ export default function KagaYuzenPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5">&#10007;</span>
                   <span>
-                    査定額が50〜80%下がることもある
+                    本加賀友禅と確認できず、評価が下がりやすい
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -870,7 +683,7 @@ export default function KagaYuzenPage() {
                 ポイント2：加賀友禅に詳しい専門業者を選ぶ
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                加賀友禅は作家によって価値が大きく変わるため、落款から作家を特定できる専門知識を持った査定員がいる業者を選ぶことが不可欠です。一般的なリサイクルショップでは、有名作家物でも数千円で買い叩かれてしまうケースがあります。着物専門の買取業者であれば、加賀友禅の画風や技法から作家を推定し、適正価格を提示してくれます。
+                加賀友禅は作家によって価値が大きく変わるため、落款から作家を特定できる専門知識を持った査定員がいる業者を選ぶことが不可欠です。着物専門の買取業者であれば、加賀友禅の画風や技法から作家を推定し、適正価格を提示してくれます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -878,7 +691,7 @@ export default function KagaYuzenPage() {
                 ポイント3：複数業者で相見積もりを取る
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                加賀友禅の作家物は、業者によって数十万円の差が出ることもあります。特に人間国宝・木村雨山の作品や、由水十久・百貫華峰といった人気作家の作品は、業者の販路や在庫状況によって査定額が大きく変動します。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。
+                加賀友禅の作家物は、業者の販路や在庫状況によって査定額が変わります。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -909,7 +722,7 @@ export default function KagaYuzenPage() {
           </h3>
           <div className="bg-white border border-[#e8ddd0] rounded-lg p-5 space-y-3">
             <p className="text-gray-700 leading-relaxed">
-              加賀友禅には作家ごとの落款（印鑑）が着物に押されています。落款があれば作家を特定でき、査定額が大幅にアップする可能性があります。
+              加賀友禅には作家ごとの落款（印鑑）が着物に押されています。落款は作家を特定する手がかりになります。
             </p>
             <p className="text-gray-700 leading-relaxed">
               加賀染振興協会のデータベースでは、落款から作家を検索することが可能です。お手持ちの加賀友禅に落款がある場合は、事前に作家名を調べておくと査定がスムーズに進みます。
@@ -927,13 +740,13 @@ export default function KagaYuzenPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            【実売データ】公開オークションでの加賀友禅のリアルな落札相場
+            【実売データ】加賀友禅の過去の集計（2026年6月・8月・11月）
           </h2>
           <p className="text-sm md:text-base mb-4 leading-relaxed">
-            以下は買取相場ではなく、公開オークション（Yahoo!オークション）で実際に売買された「実売価格」の集計です。リアルな取引価格帯の参考としてご覧ください。
+            以下は買取相場ではなく、公開オークションで売買が成立した「実売価格」の、過去の取得時点の集計です。12月24日取得の集計は上の「種類別」「作家別」の表をご覧ください。
           </p>
           <div className="bg-white border-2 border-[#6b4c8a] rounded-xl p-5 mb-6">
-            <p className="font-bold text-[#6b4c8a] mb-2">2026年8月の最新集計（8月24日取得）</p>
+            <p className="font-bold text-[#6b4c8a] mb-2">2026年8月の集計（8月24日取得）</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm">
               <div><span className="text-gray-500">落札件数（直近30日）</span><br /><span className="text-lg font-bold">79件</span></div>
               <div><span className="text-gray-500">平均落札価格</span><br /><span className="text-lg font-bold">約15,654円</span></div>
@@ -966,7 +779,7 @@ export default function KagaYuzenPage() {
             <p className="font-bold text-[#b5402f] mb-1">※実売価格と買取価格の違い</p>
             上記は公開オークションで実際に売買された“実売価格”の集計です。買取業者の査定額（買取価格）とは異なり、一般に買取価格は実売価格より低くなります。1円〜の極端な安値は証紙なし・状態不良・入札不成立に近い例も含むため、価格帯の“幅”の参考としてご覧ください。加賀友禅は作家・落款の有無で価値が大きく変わります。金額は取得時点のもので、相場は時期・状態により変動し、査定額を保証するものではありません。
           </div>
-          <p className="text-sm text-gray-800 leading-relaxed mt-4 mb-3 bg-[#faf7f3] border border-[#e8ddd0] rounded-lg p-3"><strong>最新の集計（2026年11月7日取得）：</strong>直近90日の落札121件・平均 約18,052円・最高 198,000円（本加賀友禅作家 毎田仁郎の振袖）。出典はオークファン（aucfan.com）の落札相場です。このページの各表は、それぞれに記載した取得時点の集計です。他の種類との比較は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>をご覧ください。</p>
+          <p className="text-sm text-gray-800 leading-relaxed mt-4 mb-3 bg-[#faf7f3] border border-[#e8ddd0] rounded-lg p-3"><strong>2026年11月7日取得の集計：</strong>直近90日の落札121件・平均 約18,052円・最高 198,000円（本加賀友禅作家 毎田仁郎の振袖）。出典はオークファン（aucfan.com）の落札相場です。このページの各表は、それぞれに記載した取得時点の集計です。他の種類との比較は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>をご覧ください。</p>
           <p className="text-xs text-gray-500 mt-3">
             本データは公開オークションの落札済み一覧から、品目・状態・落札価格・出典・取得日を記録したものです（取得：2026年6月）。詳しくは<Link href="/articles/souba-method/" className="text-[#6b4c8a] underline">相場データの調査方法</Link>をご覧ください。
           </p>
