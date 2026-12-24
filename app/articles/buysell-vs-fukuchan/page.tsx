@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "バイセル vs 福ちゃん 比較｜業界2強の違い",
   description:
-    "バイセルと福ちゃんの着物買取を比較。出張買取の受付、女性スタッフの対応、シミのある着物の扱い、手数料を、両社の公式サイトの記載（2026年12月23日確認）で比べます。Googleクチコミの掲載先も案内します。",
+    "バイセルと福ちゃんの着物買取を比較。出張買取の受付、女性スタッフの対応、シミのある着物の扱い、手数料を、両社の公式サイトの記載（2026年12月24日確認）で比べます。両社は同じグループの会社です。Googleクチコミの掲載先も案内します。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/buysell-vs-fukuchan/",
   },
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "バイセルと福ちゃん、着物を高く売れるのはどちらですか？", answer: "どちらが高いかを示す公開データは、当サイトでは確認できていません。買取価格は着物の種類・状態・産地・作家によって変わるため、両社に査定を依頼して金額を比べてください。査定料とキャンセル料は、どちらも無料です。" },
-  { question: "バイセルと福ちゃんに同時に査定を依頼しても問題ありませんか？", answer: "問題ありません。複数社に査定を依頼して比べることは一般的です。両社とも査定料・キャンセル料は無料です。" },
+  { question: "バイセルと福ちゃん、着物を高く売れるのはどちらですか？", answer: "どちらが高いかを示す公開データは、当サイトでは確認できていません。買取価格は着物の種類・状態・産地・作家によって変わるため、査定を依頼して金額を比べてください。なおバイセルと福ちゃんは同じグループの会社です（福ちゃんの運営会社は、バイセルを運営する株式会社BuySell Technologiesのグループ会社。福ちゃん公式の会社概要・2026年12月24日確認）。別のグループの業者も1社以上入れると、比較の幅が広がります。" },
+  { question: "バイセルと福ちゃんに同時に査定を依頼しても問題ありませんか？", answer: "問題ありません。ただし両社は同じグループの会社です。相見積もりには、別のグループの業者も入れてください。出張買取の査定料・キャンセル料は両社とも無料ですが、宅配買取で返送を希望する場合は、両社とも着払い（利用者負担）です（2026年12月24日確認）。" },
   { question: "出張買取のスピードはどちらが早いですか？", answer: "公式の記載だけでは優劣を決められません。福ちゃんは公式サイトで即日出張買取を案内していますが、混雑状況により希望の日程に添えない場合があるとしています。バイセルは24時間受付・全国対応と案内しています。急ぐ場合は、両社に最短の訪問日を聞いて比べてください（2026年12月23日確認）。" },
   { question: "シミや汚れがある着物を売る場合、どちらがおすすめですか？", answer: "どちらも相談できます。バイセルは、シミや汚れがある着物や帯も買取可能で、状態が良いものより価格が下がる場合があると案内しています。福ちゃんは、状態不良で他店が買取できなかった着物でも買取できる可能性がある一方、状態によっては断る場合もあると案内しています（2026年12月23日確認）。" },
   { question: "女性の査定員を希望する場合、どちらが対応してくれますか？", answer: "どちらも女性の査定士が在籍しています。福ちゃんには、受付から訪問まで女性スタッフが対応する「出張買取レディースプラン」があります（女性のお客様限定・地域限定）。個人を選んで指名することはできません。バイセルは、地域や日によって女性査定士が対応できない場合があると案内しています。申し込みのときに希望を伝えてください（2026年12月23日確認）。" },
@@ -32,7 +32,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "バイセル vs 福ちゃん 比較｜業界2強の違い",
   description: "バイセルと福ちゃんの着物買取を比較。業界2強の違いとあなたに合う選び方を解説。",
-  datePublished: "2026-05-17", dateModified: "2026-12-23",
+  datePublished: "2026-05-17", dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/buysell-vs-fukuchan/" },
@@ -65,14 +65,14 @@ export default function BuysellVsFukuchanPage() {
         <header className="mb-12 rounded-2xl p-6 md:p-10 border border-[#e8ddd0]" style={{ backgroundImage: "linear-gradient(135deg, rgba(248,243,250,0.45), rgba(252,248,242,0.40)), url('/images/heroes/buysell-vs-fukuchan.jpg')", backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" }}>
           <div className="flex items-center gap-3 mb-4">
             <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">業界2強比較</span>
-            <time dateTime="2026-12-23" className="text-xs text-gray-500">2026年12月23日更新</time>
+            <time dateTime="2026-12-24" className="text-xs text-gray-500">2026年12月24日更新</time>
           </div>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
             バイセル vs 福ちゃん<br className="md:hidden" />
             <span className="text-[#6b4c8a]">比較</span>｜業界2強の違い
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            着物買取業界で「2強」と称されるバイセルと福ちゃん。どちらも全国対応の出張買取サービスを提供し、テレビCMでも知名度が高い大手業者です。本記事では、両社の公式サイトに書かれている内容を並べ、申し込みの前に確認したい違いを整理します。
+            着物買取業界で「2強」と称されるバイセルと福ちゃん。どちらも全国対応の出張買取サービスを提供し、テレビCMでも知名度が高い大手業者です。なお、福ちゃんを運営する株式会社REGATEは、バイセルを運営する株式会社BuySell Technologiesのグループ会社です。本記事では、両社の公式サイトに書かれている内容を並べ、申し込みの前に確認したい違いを整理します。
           </p>
         </header>
 
@@ -97,16 +97,17 @@ export default function BuysellVsFukuchanPage() {
               <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left">項目</th><th className="px-4 py-3 text-center">バイセル</th><th className="px-4 py-3 text-center">福ちゃん</th></tr></thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">運営会社</td><td className="px-4 py-3 text-center">株式会社BuySell Technologies</td><td className="px-4 py-3 text-center">株式会社REGATE</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">上場</td><td className="px-4 py-3 text-center">東証グロース（7685）</td><td className="px-4 py-3 text-center">非上場</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">設立</td><td className="px-4 py-3 text-center">2001年</td><td className="px-4 py-3 text-center">2014年</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">累計実績</td><td className="px-4 py-3 text-center">4,800万点以上（2015〜2025年・同社調べ）</td><td className="px-4 py-3 text-center">800万点超</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">上場</td><td className="px-4 py-3 text-center">東証グロース（7685）</td><td className="px-4 py-3 text-center">東証グロース上場の株式会社BuySell Technologiesのグループ会社</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">設立</td><td className="px-4 py-3 text-center">2001年</td><td className="px-4 py-3 text-center">2014年5月1日</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">累計実績</td><td className="px-4 py-3 text-center">4,800万点以上（2015〜2025年・同社調べ）</td><td className="px-4 py-3 text-center">公式の着物・会社概要ページに記載を確認できず</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">買取方法</td><td className="px-4 py-3 text-center">出張・宅配・店頭</td><td className="px-4 py-3 text-center">出張・宅配・店頭</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">対応エリア</td><td className="px-4 py-3 text-center">全国47都道府県</td><td className="px-4 py-3 text-center">全国対応</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">手数料</td><td className="px-4 py-3 text-center">完全無料</td><td className="px-4 py-3 text-center">完全無料</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">手数料</td><td className="px-4 py-3 text-center">出張は無料。宅配の返送は着払い</td><td className="px-4 py-3 text-center">出張は無料。宅配の返送は着払い</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">出張スピード</td><td className="px-4 py-3 text-center">24時間受付（即日訪問の記載は未確認）</td><td className="px-4 py-3 text-center">即日出張買取の案内あり（混雑時は希望日に添えない場合あり）</td></tr>
               </tbody>
             </table>
           </div>
+          <p className="mt-3 text-xs text-gray-500">出典: <a href="https://buysell-kaitori.com/kimono/" target="_blank" rel="noopener noreferrer nofollow" className="underline">バイセル公式「着物買取」</a>／<a href="https://buysell-kaitori.com/delivery/" target="_blank" rel="noopener noreferrer nofollow" className="underline">バイセル公式「宅配買取」</a>／<a href="https://www.fuku-chan.info/company.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">福ちゃん公式「会社概要」</a>／<a href="https://www.fuku-chan.info/takuhai/" target="_blank" rel="noopener noreferrer nofollow" className="underline">福ちゃん公式「宅配買取」</a>（宅配の返送条件と福ちゃんの会社概要は2026年12月24日確認）</p>
         </section>
 
         <section id="speed" className="mb-12">
@@ -136,7 +137,7 @@ export default function BuysellVsFukuchanPage() {
             <table className="w-full border-collapse text-sm">
               <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left">サービス内容</th><th className="px-4 py-3 text-center">バイセル</th><th className="px-4 py-3 text-center">福ちゃん</th></tr></thead>
               <tbody>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">LINE査定</td><td className="px-4 py-3 text-center">着物・出張買取のページに案内なし</td><td className="px-4 py-3 text-center">LINEでの相談を案内</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">LINE査定</td><td className="px-4 py-3 text-center">あり（宅配買取のページで案内）</td><td className="px-4 py-3 text-center">対応なし（LINEは相談・申し込みのみ）</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">フォローコール</td><td className="px-4 py-3 text-center">あり</td><td className="px-4 py-3 text-center">あり</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-4 py-3 font-medium">女性の査定員</td><td className="px-4 py-3 text-center">女性査定士が在籍（対応できない地域・日あり）</td><td className="px-4 py-3 text-center">レディースプランあり（女性限定・地域限定。個人の指名は不可）</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-4 py-3 font-medium">シミ品対応</td><td className="px-4 py-3 text-center">買取可能（価格が下がる場合あり）</td><td className="px-4 py-3 text-center">買取できる可能性あり（断る場合もあり）</td></tr>
@@ -169,14 +170,14 @@ export default function BuysellVsFukuchanPage() {
               <h3 className="font-bold text-[#c9a76c] text-lg mb-4">福ちゃんが向いている方</h3>
               <ul className="space-y-3 text-sm text-gray-700">
                 <li className="flex items-start gap-2"><span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span><span>受付から訪問まで女性スタッフに対応してほしい女性の方（レディースプランの対象地域の場合）</span></li>
-                <li className="flex items-start gap-2"><span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span><span>申し込む前にLINEで相談したい方</span></li>
+                <li className="flex items-start gap-2"><span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span><span>女性スタッフだけでなく、査定士の顔ぶれを公式ページで見てから頼みたい方</span></li>
                 <li className="flex items-start gap-2"><span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span><span>他店で買取を断られた着物を相談したい方</span></li>
               </ul>
             </div>
           </div>
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-lg p-6">
-            <h3 className="font-bold text-gray-900 mb-3">両方に査定を依頼して比べる</h3>
-            <p className="text-sm text-gray-700 leading-relaxed mb-3">両社とも査定料・キャンセル料は無料です。買取価格は業者によって変わるため、両方に査定を依頼して金額を比べると判断しやすくなります。</p>
+            <h3 className="font-bold text-gray-900 mb-3">別のグループの業者も入れて比べる</h3>
+            <p className="text-sm text-gray-700 leading-relaxed mb-3">出張買取の査定料・キャンセル料は両社とも無料です。ただし両社は同じグループの会社なので、比べるときは別のグループの業者も1社以上入れてください。</p>
             <p className="text-sm text-gray-700 leading-relaxed mb-3">日程を詰めたい場合は、同じ週に両社の出張査定を予約し、1社目の金額をその場で決めずに2社目と比べてください。</p>
             <p className="text-sm text-gray-700 leading-relaxed">作家物や産地の着物は、証紙や落款が分かるものを一緒に用意しておくと、査定のときに確認してもらえます。</p>
           </div>
@@ -198,11 +199,11 @@ export default function BuysellVsFukuchanPage() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：業界2強は「どちらか」ではなく「両方」に査定を</h2>
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：同じグループの2社。別の業者も入れて比べる</h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">公式の記載で確認できる主な違いは、福ちゃんにレディースプランとLINEでの相談があること、バイセルに全国150店舗と鑑定担当者による二重チェックがあることです。手数料の扱いに大きな差はありません。</p>
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">どちらが高く買い取るかは、着物ごとに変わります。両方に査定を依頼し、金額を比べて決めてください。</p>
-            <p className="text-gray-700 text-sm leading-relaxed">大切な着物を納得のいく価格で手放すために、まずは気軽に両社に査定を依頼してみてください。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">公式の記載で確認できる主な違いは、福ちゃんにレディースプランがあること、バイセルにLINE査定・全国150店舗・鑑定担当者による二重チェックがあることです。手数料の扱いに大きな差はなく、宅配買取の返送はどちらも着払いです。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">どちらが高く買い取るかは、着物ごとに変わります。別のグループの業者も含めて査定を依頼し、金額を比べて決めてください。</p>
+            <p className="text-gray-700 text-sm leading-relaxed">大切な着物を納得のいく価格で手放すために、その場で決めずに、複数の金額を並べてから判断してください。</p>
           </div>
         </section>
 

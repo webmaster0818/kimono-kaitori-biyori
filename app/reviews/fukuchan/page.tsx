@@ -8,14 +8,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "福ちゃんの着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "福ちゃんの着物買取サービスを検証。累計買取実績800万点超、着物買取に特化した専門査定員、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・作家物の買取を検討中の方必見。",
+    "福ちゃんの着物買取を公式サイトの記載で検証。出張・宅配・店舗の手数料、宅配の返送料、シミのある着物や作家物の扱い、レディースプラン、Googleクチコミの評価と件数を確認日つきでまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/fukuchan/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "福ちゃんの着物買取｜口コミ・評判・買取実績を検証",
     description:
-      "福ちゃんの着物買取サービスを検証。着物専門査定員の質と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
+      "福ちゃんの着物買取を公式サイトの記載とGoogleクチコミの評価・件数で検証。手数料、宅配の返送料、作家物の扱いを確認日つきでまとめました。",
     url: "https://kimonokaitori-biyori.com/reviews/fukuchan/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,9 +27,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "福ちゃんの着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "福ちゃんの着物買取サービスを検証。着物専門査定員の質と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
+    "福ちゃんの着物買取を公式サイトの記載とGoogleクチコミの評価・件数で検証。手数料、宅配の返送料、作家物の扱いを確認日つきでまとめました。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -51,7 +51,7 @@ const faqStructuredData = {
       name: "福ちゃんの着物買取は無料で利用できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、福ちゃんでは査定料・出張料・送料・キャンセル料すべて無料です。査定額に納得できなければ無料でお断りでき、費用は一切かかりません。",
+        text: "出張買取は査定料・出張料・キャンセル料が無料です。宅配買取も送料と査定料は無料ですが、金額に納得できず品物の返送を希望する場合は着払い（利用者負担）と案内されています（公式サイト・2026年12月24日確認）。",
       },
     },
     {
@@ -64,10 +64,10 @@ const faqStructuredData = {
     },
     {
       "@type": "Question",
-      name: "福ちゃんのWEB査定とはどのようなサービスですか？",
+      name: "福ちゃんはLINEやWEBで査定額の目安が分かりますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "福ちゃんのWEB査定は、着物の写真をスマートフォンで撮影し、LINEまたは専用フォームから送信するだけで概算の査定額がわかるサービスです。自宅にいながら気軽に査定額の目安を確認でき、24時間いつでも申し込み可能です。",
+        text: "福ちゃんはLINE査定・写真査定に対応していません。公式のLINEの案内に「LINE査定・写真査定は対応しておりません。」と書かれています。LINEでできるのは、買取の相談や申し込み、買取方法の診断です（2026年12月24日確認）。金額を知りたいときは、出張・宅配・店舗のいずれかで査定を受けてください。",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqStructuredData = {
       name: "福ちゃんの着物買取の対応エリアはどこですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "福ちゃんの出張買取は全国対応しています。北海道から沖縄まで出張費無料で対応しており、地方のお客様も安心して利用できます。宅配買取であれば全国どこからでも送料無料で利用可能です。",
+        text: "公式サイトは、出張・宅配・店舗の3つの方法で全国各地からの申し込みに対応し、訪問料は無料と案内しています。離島など訪問できる範囲や日程は、申し込みのときに確認してください（2026年12月24日確認）。",
       },
     },
     {
@@ -83,7 +83,7 @@ const faqStructuredData = {
       name: "福ちゃんで着物を売る際に必要なものは何ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "本人確認書類（運転免許証、マイナンバーカード、パスポートなど）が必要です。着物の証紙や落款がある場合は一緒に提示すると査定額がアップする可能性があります。購入時の箱やたとう紙があればなお良いでしょう。",
+        text: "本人確認書類が必要です。公式サイトは、運転免許証・在留カード・特別永住者証明書・資格確認書・マイナンバーカードのうち、いずれか一つを用意するよう案内しています。出張買取では、書類に記載された住所でのみ買い取るとも書かれています（2026年12月24日確認）。着物の証紙があれば一緒に出してください。",
       },
     },
   ],
@@ -118,7 +118,7 @@ const localBusinessStructuredData = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "福ちゃん",
-  "description": "福ちゃんは累計買取実績800万点超、着物買取に特化した専門査定員が在籍する着物買取サービスです。",
+  "description": "福ちゃんは、株式会社REGATEが運営する総合買取サービスです。着物の出張買取・宅配買取・店舗買取を案内しています。",
 };
 
 // A8（出張買取【福ちゃん】）の提供コード。href・img・パラメータは改変しない。
@@ -165,7 +165,7 @@ export default function FukuchanReviewPage() {
         <header className="mb-12 rounded-2xl p-6 md:p-10 border border-[#e8ddd0]" style={{ backgroundImage: "linear-gradient(135deg, rgba(248,243,250,0.45), rgba(252,248,242,0.40)), url('/images/heroes/fukuchan.jpg')", backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" }}>
           <div className="flex items-center gap-3 mb-4">
             <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">
-              着物専門力が高い
+              業者レビュー
             </span>
             <time dateTime="2026-05-17" className="text-xs text-gray-500">
               2026年5月17日
@@ -178,7 +178,7 @@ export default function FukuchanReviewPage() {
             を検証
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            福ちゃんは、株式会社REGATEが運営する買取サービスで、特に着物買取に強みを持つことで知られています。累計買取実績800万点を超え、着物専門の査定員による丁寧な査定が高く評価されています。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、福ちゃんの着物買取サービスを検証します。
+            福ちゃんは、株式会社REGATEが運営する総合買取サービスです。着物は出張・宅配・店舗の3つの方法で買い取っています。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、福ちゃんの着物買取サービスを検証します。
           </p>
         </header>
 
@@ -257,19 +257,19 @@ export default function FukuchanReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     設立
                   </th>
-                  <td className="px-4 py-3">2014年3月</td>
+                  <td className="px-4 py-3">2014年5月1日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     本社所在地
                   </th>
-                  <td className="px-4 py-3">大阪府大阪市中央区島之内1-21-19 オリエンタル堺筋ビル7F</td>
+                  <td className="px-4 py-3">大阪府大阪市東成区中本3-10-6 REGATEビル</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
-                    累計買取実績
+                    グループ会社
                   </th>
-                  <td className="px-4 py-3">800万点以上</td>
+                  <td className="px-4 py-3">株式会社BuySell Technologies（東証グロース上場・「バイセル」の運営会社）のグループ会社</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -281,14 +281,14 @@ export default function FukuchanReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     対応エリア
                   </th>
-                  <td className="px-4 py-3">全国対応</td>
+                  <td className="px-4 py-3">全国（公式は「全国各地からのお申込みに対応」と案内）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     手数料
                   </th>
                   <td className="px-4 py-3">
-                    査定料・出張料・送料・キャンセル料すべて無料
+                    査定料・出張料・キャンセル料・振込手数料は無料。宅配で品物の返送を希望する場合は着払い（利用者負担）
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
@@ -296,17 +296,17 @@ export default function FukuchanReviewPage() {
                     入金方法
                   </th>
                   <td className="px-4 py-3">
-                    出張・店頭はその場で現金、宅配は銀行振込（1〜5営業日）
+                    出張・店舗はその場で現金（高額の場合は振込になることがあります）、宅配は銀行振込。宅配の査定結果は、到着からおおむね1週間以内に電話で連絡
                   </td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="mt-4 text-xs text-gray-500 bg-[#faf8f5] border border-[#e8ddd0] rounded-md px-4 py-3 leading-relaxed">
-            ※本ページに記載のサービス情報（買取方法・対応エリア・査定料／出張料／送料／キャンセル料・クーリングオフ）は、公式サイト（fuku-chan.info）で2026年7月に確認しています。最新の内容は公式サイトをご確認ください。
+            ※本ページに記載のサービス情報（会社概要・買取方法・対応エリア・手数料・支払い・クーリングオフ）は、公式サイト（fuku-chan.info）で2026年12月24日に確認しています。最新の内容は公式サイトをご確認ください。
           </p>
           <p className="mt-4 text-gray-600 leading-relaxed">
-            福ちゃんは、2014年に設立された株式会社REGATEが運営する総合買取サービスです。着物・ブランド品・貴金属・切手・古銭などの買取を行っていますが、特に着物買取に注力しており、着物の専門知識を持つ査定員が多数在籍しています。テレビCMでも知られ、タレントの鈴木福さんを起用した広告でも有名です。大阪に本社を構え、東京・名古屋・福岡にも拠点を持っています。
+            福ちゃんを運営する株式会社REGATEは、バイセルを運営する株式会社BuySell Technologiesのグループ会社です（会社概要に記載）。着物のほか、ブランド品・貴金属・切手・古銭・食器・カメラなども買い取っています。イメージキャラクターは鈴木福さんです。大阪の本社のほか、札幌・仙台・埼玉・千葉・東京・横浜・静岡・名古屋・京都・神戸・広島・福岡に事業所があります。
           </p>
         </section>
 
@@ -318,18 +318,18 @@ export default function FukuchanReviewPage() {
           <div className="space-y-6">
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-gray-900 mb-2">
-                1. 着物専門の査定員が多数在籍
+                1. 経験が豊富な査定士が着物を査定
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                福ちゃんの最大の特徴は、着物専門の査定員が在籍していることです。着物の産地・技法・作家に精通した査定員が、証紙や落款の確認はもちろん、生地の質感や染色技法まで細かく確認して適正価格を算出します。総合買取店にありがちな「まとめていくら」ではなく、一点一点の価値を見極めた査定が期待できます。
+                公式サイトは「着物買取の経験が豊富な査定士がどのような着物・帯・和装小物でも、しっかりと査定し価値に見合った買取価格をご提示いたします。」と案内しています。査定では、使われている素材（絹・ウールなど）や落款などを確認するとしています（2026年12月24日確認）。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-gray-900 mb-2">
-                2. WEB査定・LINE査定で事前に概算がわかる
+                2. 電話・WEB・LINEで申し込める
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                福ちゃんでは、着物の写真をスマートフォンで撮影し、LINEまたは専用フォームから送信するだけで概算の査定額がわかるWEB査定サービスを提供しています。出張査定を依頼する前に査定額の目安がわかるため、売るかどうかの判断がしやすくなります。24時間いつでも申し込み可能です。
+                電話は24時間受付です（年末年始を除く）。WEBフォームとLINEでも相談・申し込みができます。ただし、公式は「LINE査定・写真査定は対応しておりません。」と案内しているため、写真を送って概算額を知ることはできません。年末年始の電話受付は、12月28日〜31日と1月2日〜3日が8時〜20時、1月1日が9時〜18時です。1月4日から24時間受付に戻ります（2026年12月24日確認）。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
@@ -382,7 +382,7 @@ export default function FukuchanReviewPage() {
             </div>
           </div>
           <p className="mt-4 text-sm text-gray-600 leading-relaxed">
-            福ちゃんは正絹の着物を中心に幅広く買取を行っています。ウールやポリエステルの着物は基本的に買取対象外ですが、正絹の着物と合わせて出すことで引き取り可能な場合もあります。着物以外にもブランド品・貴金属・古銭・切手なども買取対象です。
+            ウールやポリエステルの着物を買い取るかどうかは、公式の着物買取ページでは明記を確認できませんでした（査定で素材を確認するとは書かれています。2026年12月24日確認）。化学繊維の着物は、申し込みのときに確認してください。着物以外では、ブランド品・貴金属・古銭・切手なども買取対象です。
           </p>
         </section>
 
@@ -423,15 +423,15 @@ export default function FukuchanReviewPage() {
               <ul className="space-y-3 text-sm text-gray-700">
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>着物専門の査定員による正確な査定が受けられる</span>
+                  <span>出張・宅配・店舗の3つの方法から選べる</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>LINE・WEB査定で事前に概算額を確認できる</span>
+                  <span>電話・WEB・LINEで相談や申し込みができる</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>シミ・汚れがある着物でも買取対応してくれる</span>
+                  <span>シミ・汚れがある着物も査定を相談できる（断られる場合あり）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
@@ -439,7 +439,7 @@ export default function FukuchanReviewPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>査定料・出張料・キャンセル料すべて無料</span>
+                  <span>出張買取は査定料・出張料・キャンセル料が無料</span>
                 </li>
               </ul>
             </div>
@@ -454,19 +454,19 @@ export default function FukuchanReviewPage() {
               <ul className="space-y-3 text-sm text-gray-700">
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
-                  <span>出張買取の予約が取りにくい時期がある</span>
+                  <span>出張の訪問日は、混雑状況により希望に添えない場合がある</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
-                  <span>宅配買取の査定結果通知に時間がかかる場合がある</span>
+                  <span>宅配買取で品物を返してもらうときは、返送料が利用者負担（着払い）</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
-                  <span>ウール・ポリエステルの着物は買取対象外</span>
+                  <span>LINE査定・写真査定には対応していない</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
-                  <span>店頭買取の拠点が限られている</span>
+                  <span>店舗のない県がある。来店予約が必要な店舗もある</span>
                 </li>
               </ul>
             </div>
@@ -490,8 +490,8 @@ export default function FukuchanReviewPage() {
               <li className="flex items-start gap-3">
                 <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-[#6b4c8a] text-white text-xs shrink-0 mt-0.5">2</span>
                 <div>
-                  <span className="font-bold text-gray-900">事前に査定額の目安を知りたい方</span>
-                  <p className="mt-1 text-gray-600">LINE・WEB査定で概算額を確認してから出張査定を依頼できます。</p>
+                  <span className="font-bold text-gray-900">訪問の前に相談したい方</span>
+                  <p className="mt-1 text-gray-600">電話・WEB・LINEで相談を受け付けています。写真やLINEでの査定には対応していないため、金額は出張・宅配・店舗の査定で確認します。</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -534,7 +534,7 @@ export default function FukuchanReviewPage() {
               <div className="pb-6">
                 <h3 className="font-bold text-gray-900 mb-2">お問い合わせ・申し込み</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  電話、Webフォーム、LINEのいずれかで申し込み。出張買取の場合は訪問日時を予約します。事前にLINE査定で概算額を確認してからの依頼も可能です。
+                  電話、Webフォーム、LINEのいずれかで申し込み。出張買取の場合は訪問日時を予約します。LINEは相談と申し込みの窓口で、LINEや写真での査定には対応していません。
                 </p>
               </div>
             </div>
@@ -547,7 +547,7 @@ export default function FukuchanReviewPage() {
               <div className="pb-6">
                 <h3 className="font-bold text-gray-900 mb-2">査定</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  着物専門の査定員が、着物の状態・産地・技法・証紙・落款を確認し、一点一点丁寧に査定します。査定にかかる時間は点数によりますが、10点程度で1時間前後が目安です。
+                  査定士が、着物の素材や落款などを確認して査定します。店舗へ持ち込む場合の査定時間は、公式が「15～30分を目安に」と案内しています（2026年12月24日確認）。出張で点数が多い場合は、予約のときに所要時間を聞いておくと予定を立てやすくなります。
                 </p>
               </div>
             </div>
@@ -560,7 +560,7 @@ export default function FukuchanReviewPage() {
               <div className="pb-6">
                 <h3 className="font-bold text-gray-900 mb-2">査定額の提示・成約</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  査定額に納得すれば、本人確認書類を提示して契約。出張・店頭買取の場合はその場で現金を受け取れます。宅配買取は指定口座に振込されます。キャンセル料は無料です。
+                  査定額に納得すれば、本人確認書類を提示して契約。出張・店頭買取の場合はその場で現金を受け取れます。宅配買取は指定口座に振り込まれます。断る場合のキャンセル料は無料ですが、宅配で返送を希望するときは着払い（利用者負担）です。
                 </p>
               </div>
             </div>
@@ -596,8 +596,8 @@ export default function FukuchanReviewPage() {
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-3 py-3 font-medium">LINE査定</td>
-                  <td className="px-3 py-3 text-center">対応</td>
+                  <td className="px-3 py-3 font-medium">LINE・写真での査定</td>
+                  <td className="px-3 py-3 text-center">対応なし（相談・申し込みのみ）</td>
                   <td className="px-3 py-3 text-center">対応</td>
                   <td className="px-3 py-3 text-center">対応</td>
                 </tr>
@@ -609,14 +609,14 @@ export default function FukuchanReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">シミ汚れ品</td>
-                  <td className="px-3 py-3 text-center">買取可</td>
+                  <td className="px-3 py-3 text-center">相談可（断られる場合あり）</td>
                   <td className="px-3 py-3 text-center">査定可</td>
                   <td className="px-3 py-3 text-center">査定可</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">手数料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                   <td className="px-3 py-3 text-center">完全無料</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
@@ -643,7 +643,7 @@ export default function FukuchanReviewPage() {
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. はい、福ちゃんでは査定料・出張料・送料・キャンセル料すべて無料です。査定額に納得できなければ無料でお断りでき、費用は一切かかりません。
+                A. 出張買取は査定料・出張料・キャンセル料が無料です。宅配買取も送料と査定料は無料ですが、金額に納得できず品物の返送を希望する場合は着払い（利用者負担）と案内されています（公式サイト・2026年12月24日確認）。
               </div>
             </details>
 
@@ -659,11 +659,11 @@ export default function FukuchanReviewPage() {
 
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden">
               <summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors">
-                <span className="font-medium text-gray-900 text-sm pr-4">Q. WEB査定・LINE査定とはどのようなサービスですか？</span>
+                <span className="font-medium text-gray-900 text-sm pr-4">Q. LINEやWEBで査定額の目安が分かりますか？</span>
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. 着物の写真をスマートフォンで撮影し、LINEまたは専用フォームから送信するだけで概算の査定額がわかるサービスです。24時間いつでも申し込み可能で、自宅にいながら気軽に査定額の目安を確認できます。
+                A. 福ちゃんはLINE査定・写真査定に対応していません。公式のLINEの案内に「LINE査定・写真査定は対応しておりません。」と書かれています。LINEでできるのは、買取の相談や申し込み、買取方法の診断です（2026年12月24日確認）。金額を知りたいときは、出張・宅配・店舗のいずれかで査定を受けてください。
               </div>
             </details>
 
@@ -673,7 +673,7 @@ export default function FukuchanReviewPage() {
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. 福ちゃんの出張買取は全国対応しています。北海道から沖縄まで出張費無料で対応しており、宅配買取も全国どこからでも送料無料で利用可能です。
+                A. 公式サイトは、出張・宅配・店舗の3つの方法で全国各地からの申し込みに対応し、訪問料は無料と案内しています。離島など訪問できる範囲や日程は、申し込みのときに確認してください（2026年12月24日確認）。
               </div>
             </details>
 
@@ -683,7 +683,7 @@ export default function FukuchanReviewPage() {
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. 本人確認書類（運転免許証、マイナンバーカード、パスポートなど）が必要です。着物の証紙や落款がある場合は一緒に提示すると査定額アップの可能性があります。
+                A. 本人確認書類が必要です。公式サイトは、運転免許証・在留カード・特別永住者証明書・資格確認書・マイナンバーカードのうち、いずれか一つを用意するよう案内しています。出張買取では、書類に記載された住所でのみ買い取るとも書かれています（2026年12月24日確認）。着物の証紙があれば一緒に出してください。
               </div>
             </details>
           </div>
@@ -696,13 +696,13 @@ export default function FukuchanReviewPage() {
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              福ちゃんは、着物専門の査定員が在籍し、作家物や高級織物の買取を案内している買取サービスです。LINE・WEB査定による事前確認、シミ・汚れがある着物の買取対応、女性スタッフが対応するレディースプラン（女性限定・地域限定）があります。
+              福ちゃんは、作家物や高級織物の買取を案内している総合買取サービスです。シミ・汚れがある着物の相談や、女性スタッフが対応するレディースプラン（女性限定・地域限定）があります。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              一方で、出張買取の予約が取りにくい時期がある点や、宅配買取の査定に時間がかかる場合がある点は留意が必要です。急ぎの場合は、申し込みのときに最短の訪問日を確認してください。
+              注意したいのは、宅配買取で品物を返してもらうときの返送料が利用者負担になる点です。金額を見て断る可能性があるなら、出張買取か店舗買取のほうが費用はかかりません。急ぎの場合は、申し込みのときに最短の訪問日を確認してください。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed">
-              「作家物や高級着物を適正に評価してほしい」「事前に査定額の目安を知りたい」「シミがある着物も売りたい」という方には、福ちゃんは最適な選択肢の一つです。
+              福ちゃんを運営する株式会社REGATEは、バイセルを運営する株式会社BuySell Technologiesのグループ会社です。相見積もりを取るときは、この2社だけでなく、別のグループの業者も入れて比べてください。
             </p>
           </div>
         </section>
@@ -712,7 +712,7 @@ export default function FukuchanReviewPage() {
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-xs text-gray-500 font-bold mb-2">PR</p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              福ちゃんの出張買取は公式サイトから申し込めます。査定料・出張料・送料・キャンセル料はすべて無料で、
+              福ちゃんの出張買取は公式サイトから申し込めます。査定料・出張料・キャンセル料は無料で、
               査定額に納得できなければ無料で断れます（公式サイトで確認した内容です）。
               対応エリアや実施中のキャンペーンは変わりますので、申し込みの前に公式サイトで最新の内容をご確認ください。
             </p>

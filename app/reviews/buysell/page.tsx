@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "バイセルの着物買取サービスを検証。累計買取実績3,700万点超の実力と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-24",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -51,7 +51,7 @@ const faqStructuredData = {
       name: "バイセルの着物買取は本当に無料ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、バイセルでは査定料・出張料・送料・キャンセル料すべて無料です。査定だけの利用も可能で、金額に納得できなければ無料でお断りできます。",
+        text: "出張買取は査定料・出張料・キャンセル料が無料です。宅配買取も送料・査定料は無料ですが、金額に納得できず返送を希望する場合は着払い（利用者負担）と案内されています（公式サイト・2026年12月24日確認）。",
       },
     },
     {
@@ -83,7 +83,7 @@ const faqStructuredData = {
       name: "バイセルと福ちゃんはどちらが高く買い取ってくれますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "買取額は着物の種類・状態・時期によって異なるため一概には言えません。バイセルは出張買取のスピードと実績、福ちゃんは着物専門の査定力に定評があります。最も高く売るには両社に査定を依頼して比較することをおすすめします。",
+        text: "買取額は着物の種類・状態・時期によって異なるため一概には言えません。バイセルと福ちゃんは同じグループの会社です（福ちゃんの運営会社は、バイセルを運営する株式会社BuySell Technologiesのグループ会社。福ちゃん公式の会社概要・2026年12月24日確認）。金額を比べるときは、別のグループの業者にも査定を依頼してください。",
       },
     },
   ],
@@ -287,7 +287,7 @@ export default function BuysellReviewPage() {
                     手数料
                   </th>
                   <td className="px-4 py-3">
-                    査定料・出張料・送料・キャンセル料すべて無料
+                    査定料・出張料・キャンセル料は無料。宅配で返送を希望する場合は着払い（利用者負担・2026年12月24日確認）
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
@@ -442,7 +442,7 @@ export default function BuysellReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    査定料・出張料・キャンセル料すべて無料
+                    出張買取は査定料・出張料・キャンセル料が無料
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -559,7 +559,7 @@ export default function BuysellReviewPage() {
                     初めて着物を売る方
                   </span>
                   <p className="mt-1 text-gray-600">
-                    手数料完全無料でリスクなし。フォローコールもあるので初めてでも安心です。
+                    出張買取は査定料・キャンセル料が無料で、成約後のフォローコールも案内されています。
                   </p>
                 </div>
               </li>
@@ -696,15 +696,9 @@ export default function BuysellReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">手数料</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                   <td className="px-3 py-3 text-center">完全無料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-3 py-3 font-medium">着物専門性</td>
-                  <td className="px-3 py-3 text-center">中〜高</td>
-                  <td className="px-3 py-3 text-center">高</td>
-                  <td className="px-3 py-3 text-center">中</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">フォロー体制</td>
@@ -734,7 +728,7 @@ export default function BuysellReviewPage() {
                 </span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. はい、バイセルでは査定料・出張料・送料・キャンセル料すべて無料です。査定だけの利用も可能で、金額に納得できなければ無料でお断りできます。追加費用が発生することは一切ありません。
+                A. 出張買取は査定料・出張料・キャンセル料が無料です。宅配買取も送料・査定料は無料ですが、金額に納得できず返送を希望する場合は着払い（利用者負担）と案内されています（公式サイト・2026年12月24日確認）。
               </div>
             </details>
 
@@ -790,7 +784,7 @@ export default function BuysellReviewPage() {
                 </span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. 買取額は着物の種類・状態・時期によって異なるため一概には言えません。バイセルは出張買取のスピードと販路の広さ、福ちゃんは着物専門の査定力に定評があります。最も高く売るには両社に査定を依頼して比較することをおすすめします。
+                A. 買取額は着物の種類・状態・時期によって異なるため一概には言えません。バイセルと福ちゃんは同じグループの会社です（福ちゃんの運営会社は、バイセルを運営する株式会社BuySell Technologiesのグループ会社。福ちゃん公式の会社概要・2026年12月24日確認）。金額を比べるときは、別のグループの業者にも査定を依頼してください。
               </div>
             </details>
           </div>

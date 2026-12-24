@@ -206,7 +206,7 @@ export default function MangakuyaReviewPage() {
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>関西以外のエリアでは出張対応が遅い場合がある</span></li>
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>大手と比べると知名度・規模で劣る</span></li>
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>宅配買取の査定に時間がかかる場合がある</span></li>
-                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>買取額が大手業者よりやや低い場合がある</span></li>
+                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>買取額を他社と比べられる公開データは確認できていない</span></li>
               </ul>
             </div>
           </div>
@@ -266,7 +266,7 @@ export default function MangakuyaReviewPage() {
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：まんがく屋は関西エリアや丁寧な対応を求める方に最適</h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">まんがく屋は着物買取に注力した中堅の買取業者で、一点からでも出張買取に対応する柔軟さと丁寧な査定対応が特徴です。特に関西エリアにお住まいの方には出張対応が早く、使い勝手が良いサービスです。</p>
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、関西以外のエリアでは出張対応に時間がかかる場合があり、買取額も大手業者と比べるとやや低い傾向があります。高額買取を目指す場合は、バイセルや福ちゃんとの相見積もりをおすすめします。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、関西以外のエリアでは出張対応に時間がかかる場合があり、買取額が他社より高いか低いかを示す公開データは確認できていません。別の業者にも査定を依頼して、金額を比べてください。</p>
             <p className="text-gray-700 text-sm leading-relaxed">「関西在住」「少量でも出張に来てほしい」「丁寧な対応を重視」という方には、まんがく屋は良い選択肢です。</p>
           </div>
         </section>

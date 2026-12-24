@@ -41,7 +41,7 @@ const faqStructuredData = {
     { "@type": "Question", name: "おたからやの着物買取の手数料はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "おたからやでは基本的に査定料・出張料は無料です。ただし、フランチャイズ店のため、店舗によって条件が異なる場合があります。事前に確認することをおすすめします。" } },
     { "@type": "Question", name: "おたからやはフランチャイズですが査定の質は大丈夫ですか？", acceptedAnswer: { "@type": "Answer", text: "おたからやは本部が研修制度を設けていますが、フランチャイズ展開のため店舗オーナーの経験や知識レベルによって査定の質にばらつきがあるのが実状です。特に着物は専門知識が必要なジャンルのため、着物に詳しいスタッフがいる店舗を選ぶことが重要です。" } },
     { "@type": "Question", name: "おたからやの出張買取は全国どこでも対応していますか？", acceptedAnswer: { "@type": "Answer", text: "おたからやは世界約1,880店舗以上を展開しており、多くの地域で出張買取に対応しています。ただし、出張対応は各フランチャイズ店の判断となるため、最寄り店舗に直接問い合わせて確認する必要があります。" } },
-    { "@type": "Question", name: "おたからやと買取大吉の違いは何ですか？", acceptedAnswer: { "@type": "Answer", text: "どちらもフランチャイズ展開の買取チェーンです。買取大吉は全国2,500店舗以上、おたからやは世界約1,880店舗以上と、いずれも大規模なチェーンです。着物買取においては、どちらも総合買取店のため着物専門の査定力では専門店に劣る面があります。複数社で査定を比較することをおすすめします。" } },
+    { "@type": "Question", name: "おたからやと買取大吉の違いは何ですか？", acceptedAnswer: { "@type": "Answer", text: "どちらもフランチャイズ展開の買取チェーンです。買取大吉は全国2,500店舗以上、おたからやは世界約1,880店舗以上と、いずれも大規模なチェーンです。どちらも総合買取店で、着物の査定力を他社と比べられる公開データは確認できていません。複数社で査定を比較することをおすすめします。" } },
   ],
 };
 
@@ -202,7 +202,7 @@ export default function OtakarayaReviewPage() {
               <ul className="space-y-3 text-sm text-gray-700">
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>店舗によって査定額や対応の質にばらつきが大きい</span></li>
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>着物の専門知識がないスタッフの店舗がある</span></li>
-                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>着物専門店と比べると査定額がやや低い傾向</span></li>
+                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>着物の査定額を他社と比べられる公開データは確認できていない</span></li>
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>宅配買取に対応していない店舗が多い</span></li>
               </ul>
             </div>
@@ -263,7 +263,7 @@ export default function OtakarayaReviewPage() {
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：おたからやは近所の店舗で気軽に売りたい方向け</h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">おたからやは世界約1,880店超のネットワークを持つFC買取チェーンで、国内でも近くの店舗で気軽に着物を売れる利便性が魅力です。貴金属やブランド品と一緒にまとめて査定できるのも便利なポイントです。</p>
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、FC運営のため店舗ごとの査定額や対応の質にばらつきが大きい点は注意が必要です。着物だけを高く売りたい場合は、着物専門の査定力を持つバイセルや福ちゃんとの併用をおすすめします。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、FC運営のため店舗ごとの査定額や対応の質にばらつきが大きい点は注意が必要です。着物だけを高く売りたい場合は、着物の出張買取を行うほかの業者にも査定を依頼して、金額を比べてください。</p>
             <p className="text-gray-700 text-sm leading-relaxed">着物の相見積もりの一つとして利用するか、貴金属と着物をまとめて売りたい場合に検討するのが賢い使い方です。</p>
           </div>
         </section>

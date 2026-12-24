@@ -257,7 +257,7 @@ export default function TheGoldReviewPage() {
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-gray-900 mb-2">2. 着物専門の査定力</h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                ザ・ゴールドは着物買取にも力を入れており、着物の産地・技法・作家に精通した査定員が在籍しています。証紙や落款の確認はもちろん、仕立ての状態や生地の質まで細かく確認する丁寧な査定が特徴です。特に正絹の着物や作家物の評価に定評があります。
+                ザ・ゴールドは着物買取にも力を入れており、着物の産地・技法・作家に精通した査定員が在籍しています。証紙や落款の確認はもちろん、仕立ての状態や生地の質まで細かく確認する丁寧な査定が特徴です。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
@@ -371,7 +371,7 @@ export default function TheGoldReviewPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
-                  <span>買取額が他社と比べてやや控えめな場合がある</span>
+                  <span>買取額を他社と比べられる公開データは確認できていない</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5 shrink-0">&#10007;</span>
@@ -580,7 +580,7 @@ export default function TheGoldReviewPage() {
               ザ・ゴールドは、60年以上の歴史を持つ老舗企業が運営する、全店直営の買取専門店です。統一された査定基準による安定した品質、値段がつかない着物の無料引き取りサービス、地域密着の丁寧な接客は他社にない大きな強みです。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              一方で、店舗が東日本に偏っている点や、買取額がやや控えめな場合がある点は留意が必要です。高額買取を重視する場合は、バイセルや福ちゃんとの比較検討をおすすめします。
+              一方で、店舗が東日本に偏っている点は留意が必要です。買取額は業者によって変わるため、別の業者にも査定を依頼して比べてください。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed">
               「直営店の安心感」「着物の処分も含めて一度に片付けたい」「丁寧な接客を重視する」という方には、ザ・ゴールドは最適な選択肢です。
