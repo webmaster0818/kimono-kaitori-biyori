@@ -261,11 +261,11 @@ export default function KomehyoReviewPage() {
             <table className="w-full border-collapse text-sm">
               <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-3 py-3 text-left">項目</th><th className="px-3 py-3 text-center">コメ兵</th><th className="px-3 py-3 text-center">バイセル</th><th className="px-3 py-3 text-center">福ちゃん</th></tr></thead>
               <tbody>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">運営形態</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">非上場</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">運営形態</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">バイセルと同じグループ会社（株式会社REGATE）</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">出張買取</td><td className="px-3 py-3 text-center">なし</td><td className="px-3 py-3 text-center">全国対応</td><td className="px-3 py-3 text-center">全国対応</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">着物専門性</td><td className="px-3 py-3 text-center">中（店舗による）</td><td className="px-3 py-3 text-center">中〜高</td><td className="px-3 py-3 text-center">高</td></tr>
+                
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">ブランド品同時査定</td><td className="px-3 py-3 text-center">得意</td><td className="px-3 py-3 text-center">対応</td><td className="px-3 py-3 text-center">対応</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">査定無料</td><td className="px-3 py-3 text-center">完全無料</td><td className="px-3 py-3 text-center">完全無料</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">査定無料</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td></tr>
               </tbody>
             </table>
           </div>

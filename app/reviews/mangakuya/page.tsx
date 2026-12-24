@@ -244,8 +244,8 @@ export default function MangakuyaReviewPage() {
                 <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">規模</td><td className="px-3 py-3 text-center">中堅</td><td className="px-3 py-3 text-center">大手・上場</td><td className="px-3 py-3 text-center">大手</td></tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">出張エリア</td><td className="px-3 py-3 text-center">全国（関西に強い）</td><td className="px-3 py-3 text-center">全国47都道府県</td><td className="px-3 py-3 text-center">全国</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">最低出張点数</td><td className="px-3 py-3 text-center">1点から</td><td className="px-3 py-3 text-center">1点から</td><td className="px-3 py-3 text-center">1点から</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">完全無料</td><td className="px-3 py-3 text-center">完全無料</td><td className="px-3 py-3 text-center">完全無料</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">着物専門性</td><td className="px-3 py-3 text-center">高い</td><td className="px-3 py-3 text-center">中〜高</td><td className="px-3 py-3 text-center">高い</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">完全無料</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td></tr>
+                
               </tbody>
             </table>
           </div>

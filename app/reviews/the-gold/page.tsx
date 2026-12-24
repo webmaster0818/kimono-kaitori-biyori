@@ -497,31 +497,31 @@ export default function TheGoldReviewPage() {
                   <td className="px-3 py-3 font-medium">運営形態</td>
                   <td className="px-3 py-3 text-center">全店直営</td>
                   <td className="px-3 py-3 text-center">上場企業直営</td>
-                  <td className="px-3 py-3 text-center">直営</td>
+                  <td className="px-3 py-3 text-center">バイセルと同じグループ会社（株式会社REGATE）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">店舗数</td>
                   <td className="px-3 py-3 text-center">70店以上</td>
-                  <td className="px-3 py-3 text-center">少数</td>
-                  <td className="px-3 py-3 text-center">少数</td>
+                  <td className="px-3 py-3 text-center">全国150店舗（公式・2026年12月24日確認）</td>
+                  <td className="px-3 py-3 text-center">直営店舗あり（一部は来店予約が必要）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">無料引き取り</td>
                   <td className="px-3 py-3 text-center">あり</td>
                   <td className="px-3 py-3 text-center">なし</td>
-                  <td className="px-3 py-3 text-center">なし</td>
+                  <td className="px-3 py-3 text-center">店舗では引き取り不可</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
                   <td className="px-3 py-3 font-medium">出張スピード</td>
                   <td className="px-3 py-3 text-center">要予約</td>
-                  <td className="px-3 py-3 text-center">最短即日</td>
-                  <td className="px-3 py-3 text-center">数日〜</td>
+                  <td className="px-3 py-3 text-center">24時間受付（即日訪問の記載は未確認）</td>
+                  <td className="px-3 py-3 text-center">即日出張の案内あり（混雑時は希望日に添えない場合あり）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">手数料</td>
                   <td className="px-3 py-3 text-center">完全無料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                 </tr>
               </tbody>
             </table>
