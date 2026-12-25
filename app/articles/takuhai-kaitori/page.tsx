@@ -178,7 +178,7 @@ export default function TakuhaiKaitoriPage() {
               買取方法ガイド
             </span>
             <time dateTime="2026-12-20" className="text-xs text-gray-500">
-              2026年12月20日更新
+              2026年12月25日更新
             </time>
           </div>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
