@@ -18,7 +18,7 @@ const faqs = [
   { question: "反物と仕立て済みの着物ではどちらが高く売れますか？", answer: "一般的に反物（未仕立て）の方が高く売れます。反物は購入者のサイズに合わせて仕立てられるため、需要が幅広いからです。特に大島紬や結城紬の反物は高額査定が期待できます。" },
 ];
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物を売る前に知っておきたい用語集", description: "着物買取で使われる専門用語を解説。査定時に知っておくと役立つ用語集。", datePublished: "2026-04-26", dateModified: "2026-04-26", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/glossary/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物を売る前に知っておきたい用語集", description: "着物買取で使われる専門用語を解説。査定時に知っておくと役立つ用語集。", datePublished: "2026-04-26", dateModified: "2026-12-25", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/glossary/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "着物用語集", item: "https://kimonokaitori-biyori.com/articles/glossary/" } ] };
 
@@ -54,7 +54,7 @@ const glossaryCategories = [
   { title: "伝統・産地に関する用語", terms: [
     { term: "伝統的工芸品", def: "経済産業大臣が指定する伝統工芸品。「伝統マーク」入りの証紙で識別可能。大島紬・結城紬・加賀友禅・西陣織・博多織など多数が指定されている。" },
     { term: "重要無形文化財", def: "文化財保護法に基づき国が指定する無形の文化財。結城紬・久米島紬・越後上布・宮古上布・久留米絣・芭蕉布などが指定されており、極めて高い価値がある。" },
-    { term: "人間国宝", def: "重要無形文化財の保持者として認定された個人。友禅では木村雨山、羽田登喜男など。人間国宝の作品は美術品としての価値も高く、数十万円〜100万円以上の買取実績がある。" },
+    { term: "人間国宝", def: "重要無形文化財の保持者として認定された個人。友禅では木村雨山、羽田登喜男など。作品の価格は作家・品目・状態で大きく違い、木村雨山の落札例では88,000円の黒留袖が最高だった（過去約180日・2026年12月24日取得）。" },
     { term: "西陣織（にしじんおり）", def: "京都西陣地区で織られる高級織物。主に帯に使われる。龍村美術織物・川島織物などの老舗が有名。買取相場：3,000円〜15万円。" },
     { term: "博多織（はかたおり）", def: "福岡県博多で織られる伝統的織物。献上柄の博多帯が代表的。金印・銀印で品質が区分される。買取相場：5,000円〜30万円以上。" },
   ]},

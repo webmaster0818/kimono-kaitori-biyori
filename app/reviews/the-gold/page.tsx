@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "ザ・ゴールドの着物買取サービスを検証。直営店展開と着物専門査定の実力を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -51,7 +51,7 @@ const faqStructuredData = {
       name: "ザ・ゴールドの着物買取は無料ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、ザ・ゴールドでは査定料・出張料・キャンセル料すべて無料です。査定だけの利用も可能で、買取額に納得できなければ無料でお断りできます。",
+        text: "出張買取は出張料・査定料・キャンセル料とも無料です。宅配買取は送料・宅配キットが無料ですが、査定後にキャンセルした場合の返送料は利用者の負担です（公式サイトで2026年12月25日確認）。",
       },
     },
     {
@@ -226,7 +226,7 @@ export default function TheGoldReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">手数料</th>
-                  <td className="px-4 py-3">査定料・出張料・キャンセル料すべて無料</td>
+                  <td className="px-4 py-3">査定料・出張料・キャンセル料は無料。宅配買取をキャンセルした場合の返送料は利用者負担（2026年12月25日確認）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">入金方法</th>
@@ -355,7 +355,7 @@ export default function TheGoldReviewPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
-                  <span>査定料・出張料・キャンセル料すべて無料</span>
+                  <span>出張買取は査定料・出張料・キャンセル料が無料</span>
                 </li>
               </ul>
             </div>
@@ -519,7 +519,7 @@ export default function TheGoldReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">手数料</td>
-                  <td className="px-3 py-3 text-center">完全無料</td>
+                  <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                   <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                   <td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td>
                 </tr>
@@ -538,7 +538,7 @@ export default function TheGoldReviewPage() {
                 <span className="font-medium text-gray-900 text-sm pr-4">Q. ザ・ゴールドの着物買取は無料ですか？</span>
                 <span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span>
               </summary>
-              <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. はい、査定料・出張料・キャンセル料すべて無料です。</div>
+              <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 出張買取は出張料・査定料・キャンセル料とも無料です。宅配買取は送料・宅配キットが無料ですが、査定後にキャンセルした場合の返送料は利用者の負担です（公式サイトで2026年12月25日確認）。</div>
             </details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden">
               <summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors">

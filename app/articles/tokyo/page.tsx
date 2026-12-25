@@ -276,7 +276,7 @@ export default function TokyoPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,500店舗以上（公式の表記・2026年12月7日確認）の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。東京都内の店舗の場所と出張買取の対応範囲は、公式サイトの店舗一覧でご確認ください。
+                全国2,700店舗以上（公式の表記・2026年12月25日確認）の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。東京都内の店舗の場所と出張買取の対応範囲は、公式サイトの店舗一覧でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

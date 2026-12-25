@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "ティファナの着物買取｜総合リサイクル店の実力を検証",
   description:
-    "ティファナの着物買取サービスを検証。総合リサイクルショップならではの幅広い対応力、出張・店頭の買取（宅配は一時停止中）、ノーブランドからハイブランドまで対応する実力を口コミとともにレビュー。",
+    "ティファナの着物買取サービスを検証。総合リサイクルショップならではの幅広い対応力、出張・店頭・宅配の買取方法、ノーブランドからハイブランドまで対応する実力を口コミとともにレビュー。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/tifana/",
   },
@@ -28,7 +28,7 @@ const articleStructuredData = {
   description:
     "ティファナの着物買取サービスを検証。総合リサイクルショップの実力を口コミとともにレビュー。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-08",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -236,7 +236,7 @@ export default function TifanaReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     買取方法
                   </th>
-                  <td className="px-4 py-3">出張買取・店頭買取（宅配買取は公式で「システムリニューアルのため一時停止」と案内・2026年12月8日確認）</td>
+                  <td className="px-4 py-3">出張買取・店頭買取・宅配買取（宅配は一時停止から受付を再開・2026年12月25日確認。宅配の取扱アイテム一覧に着物の記載はなし）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -333,7 +333,7 @@ export default function TifanaReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    出張・店頭から選べる（宅配は2026年12月8日時点で一時停止中）
+                    出張・店頭から選べる（宅配も受付を再開。着物が対象になるかは要確認）
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -509,7 +509,7 @@ export default function TifanaReviewPage() {
           <h3 className="text-lg font-bold text-gray-900 mb-4">
             宅配買取の場合
           </h3>
-          <p className="text-sm text-[#8a4b2b] bg-[#fdf2f2] rounded-lg p-3 mb-4">※ティファナの宅配買取は、公式サイトで「宅配買取のサービス・ECサイトをシステムリニューアルのため一時停止しております。」と案内されています（2026年12月8日確認）。再開までは下記の流れで申し込めません。</p>
+          <p className="text-sm text-[#8a4b2b] bg-[#fdf2f2] rounded-lg p-3 mb-4">※一時停止していた宅配買取は、申込みの受付が再開しています（2026年12月25日確認）。着物の買取ページにも宅配の申込みボタンがありますが、宅配の取扱アイテム一覧に着物の記載はなく、「取扱対象外のお品物の場合、返送はお客様送料負担でお戻しさせていただきます。」と案内されています。着物を送れるかを確認してから申し込んでください。</p>
           <div className="space-y-6">
             <div className="flex gap-4">
               <div className="flex flex-col items-center">
@@ -652,7 +652,7 @@ export default function TifanaReviewPage() {
                 はい、ティファナの出張買取は査定料・出張料ともに無料です。
                 ただし、出張対応エリアは東京都内を中心とした近郊エリアに限られます。
                 具体的な対応エリアは店舗によって異なるため、事前に電話で確認することをおすすめします。
-                対応エリア外の場合は宅配買取を利用することもできます。
+                対応エリア外の場合は、着物を宅配で送れるかを公式へ確認してください。
               </div>
             </details>
 

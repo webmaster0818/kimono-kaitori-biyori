@@ -8,14 +8,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "バイセルの着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "バイセル（BUYSELL）の着物買取サービスを検証。累計買取実績3,700万点超、月間20,000件の出張買取対応、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・小物の買取を検討中の方必見。",
+    "バイセル（BUYSELL）の着物買取サービスを検証。累計買取数4,800万点以上（2015〜2025年・自社調べ）、全国の出張買取対応、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・小物の買取を検討中の方必見。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/buysell/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "バイセルの着物買取｜口コミ・評判・買取実績を検証",
     description:
-      "バイセルの着物買取サービスを検証。累計買取実績3,700万点超の実力と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
+      "バイセルの着物買取サービスを検証。累計買取数4,800万点以上の実力と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
     url: "https://kimonokaitori-biyori.com/reviews/buysell/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,9 +27,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "バイセルの着物買取｜口コミ・評判・買取実績を検証",
   description:
-    "バイセルの着物買取サービスを検証。累計買取実績3,700万点超の実力と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
+    "バイセルの着物買取サービスを検証。累計買取数4,800万点以上の実力と口コミ・評判を公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-24",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -67,7 +67,7 @@ const faqStructuredData = {
       name: "バイセルの出張買取は最短でいつ来てもらえますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "バイセルの出張買取は最短で当日の対応が可能です。地域や予約状況によりますが、電話申し込みの場合は即日〜翌日の訪問が可能なケースが多く見られます。",
+        text: "訪問日は申込みのあと電話で調整します。公式サイトの出張買取・着物買取のページで、申込み当日の訪問ができるという記載は確認できませんでした（2026年12月25日確認）。急ぐ場合は、希望日を電話で相談してください。",
       },
     },
     {
@@ -118,7 +118,7 @@ const localBusinessStructuredData = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "バイセル",
-  "description": "バイセル（BUYSELL）は累計買取実績3,700万点超、月間20,000件の出張買取に対応する着物買取サービスです。",
+  "description": "バイセル（BUYSELL）は累計買取数4,800万点以上（2015〜2025年・自社調べ）の着物買取サービスです。",
 };
 
 export default function BuysellReviewPage() {
@@ -175,7 +175,7 @@ export default function BuysellReviewPage() {
           </h1>
           <p className="text-gray-600 leading-relaxed">
             バイセル（BUYSELL）は、東証グロース上場企業の株式会社BuySell
-            Technologiesが運営する大手買取サービスです。累計買取実績3,700万点を超え、着物買取においても業界トップクラスのシェアを誇ります。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、バイセルの着物買取サービスを検証します。
+            Technologiesが運営する大手買取サービスです。累計買取数は4,800万点以上（2015〜2025年・自社調べ）、着物も買取の対象です。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、バイセルの着物買取サービスを検証します。
           </p>
         </header>
 
@@ -268,7 +268,7 @@ export default function BuysellReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     累計買取実績
                   </th>
-                  <td className="px-4 py-3">3,700万点以上</td>
+                  <td className="px-4 py-3">4,800万点以上（2015〜2025年の合計・自社調べ。公式サイトで2026年12月25日確認）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -302,11 +302,11 @@ export default function BuysellReviewPage() {
             </table>
           </div>
           <p className="mt-4 text-xs text-gray-500 bg-[#faf8f5] border border-[#e8ddd0] rounded-md px-4 py-3 leading-relaxed">
-            ※本ページに記載のサービス情報（買取方法・対応エリア・査定料／出張料／送料／キャンセル料・クーリングオフ）は、公式サイト（buysell-kaitori.com）で2026年7月に確認しています。最新の内容は公式サイトをご確認ください。
+            ※本ページに記載のサービス情報（買取方法・対応エリア・査定料／出張料／送料／キャンセル料・クーリングオフ）は、公式サイト（buysell-kaitori.com）で2026年7月に確認し、手数料・訪問日程・買取数は12月25日に再確認しています。最新の内容は公式サイトをご確認ください。
           </p>
           <p className="mt-4 text-gray-600 leading-relaxed">
             バイセルは、2001年に設立された株式会社BuySell
-            Technologiesが運営する総合買取サービスです。2019年に東証マザーズ（現グロース）に上場し、現在は着物・ブランド品・貴金属・切手・古銭など幅広いジャンルの買取を行っています。特に出張買取に強みを持ち、月間20,000件以上の出張買取実績を誇ります。上場企業が運営する安心感と、全国47都道府県をカバーする出張買取ネットワークが最大の特徴です。
+            Technologiesが運営する総合買取サービスです。2019年に東証マザーズ（現グロース）に上場し、現在は着物・ブランド品・貴金属・切手・古銭など幅広いジャンルの買取を行っています。自宅まで査定士が訪問する出張買取を全国で行っていて、予約不要で利用できる店舗も案内しています。
           </p>
         </section>
 
@@ -318,10 +318,10 @@ export default function BuysellReviewPage() {
           <div className="space-y-6">
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
               <h3 className="font-bold text-gray-900 mb-2">
-                1. 出張買取のスピード対応
+                1. 全国対応の出張買取
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                バイセル最大の強みは出張買取のスピードです。電話申し込みから最短即日での訪問が可能で、全国47都道府県に対応。月間20,000件以上の出張買取を行っており、北海道から沖縄まで幅広くカバーしています。予約状況によっては翌日の訪問も可能です。
+                全国の自宅まで査定士が訪問する出張買取が中心です。申込みは24時間365日受け付けていて、電話で内容を確認したうえで訪問の日時を決めます。申込み当日の訪問ができるかは、公式サイトに記載を確認できませんでした（2026年12月25日確認）。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
@@ -430,13 +430,13 @@ export default function BuysellReviewPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    出張買取は最短即日・全国47都道府県対応のスピード感
+                    出張買取は全国対応・申込みは24時間365日受付
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    累計3,700万点超の圧倒的な買取実績と豊富な販路
+                    累計4,800万点以上の買取実績と豊富な販路
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -504,10 +504,10 @@ export default function BuysellReviewPage() {
                 </span>
                 <div>
                   <span className="font-bold text-gray-900">
-                    できるだけ早く出張査定に来てほしい方
+                    自宅で査定を受けたい方
                   </span>
                   <p className="mt-1 text-gray-600">
-                    最短即日の出張買取対応。急いで着物を現金化したい方に最適です。
+                    全国対応の出張買取。電話で訪問の日時を相談できます。
                   </p>
                 </div>
               </li>
@@ -690,8 +690,8 @@ export default function BuysellReviewPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-3 py-3 font-medium">出張スピード</td>
-                  <td className="px-3 py-3 text-center">最短即日</td>
-                  <td className="px-3 py-3 text-center">最短即日</td>
+                  <td className="px-3 py-3 text-center">日時は電話で調整（即日訪問の記載は未確認）</td>
+                  <td className="px-3 py-3 text-center">即日出張の案内あり（混雑時は希望日に添えない場合あり）</td>
                   <td className="px-3 py-3 text-center">要予約</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]">
@@ -756,7 +756,7 @@ export default function BuysellReviewPage() {
                 </span>
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
-                A. バイセルの出張買取は最短で当日の対応が可能です。地域や予約状況によりますが、電話申し込みの場合は即日〜翌日の訪問が可能なケースが多く見られます。Webフォームからの申し込みの場合は翌営業日以降となります。
+                A. 訪問日は申込みのあと電話で調整します。公式サイトの出張買取・着物買取のページで、申込み当日の訪問ができるという記載は確認できませんでした（2026年12月25日確認）。急ぐ場合は、希望日を電話で相談してください。
               </div>
             </details>
 
@@ -797,13 +797,13 @@ export default function BuysellReviewPage() {
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              バイセルは、東証グロース上場企業が運営する信頼性の高い買取サービスです。最短即日の出張買取対応、全国47都道府県をカバーするネットワーク、累計3,700万点超の買取実績など、業界トップクラスの規模を誇ります。特に出張買取のスピードと手軽さは他社の追随を許しません。
+              バイセルは、東証グロース上場企業が運営する信頼性の高い買取サービスです。全国対応の出張買取、累計4,800万点以上の買取実績が特徴です。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               一方で、総合買取店であるため着物の専門性では着物専門店にやや劣る面もあります。高額な作家物や希少な着物をお持ちの場合は、バイセルに加えて着物専門店にも査定を依頼し、比較検討することをおすすめします。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed">
-              「すぐに出張査定に来てほしい」「上場企業の安心感で取引したい」「着物以外もまとめて売りたい」という方には、バイセルは最適な選択肢です。
+              「自宅で査定を受けたい」「上場企業の安心感で取引したい」「着物以外もまとめて売りたい」という方には、バイセルは最適な選択肢です。
             </p>
           </div>
         </section>

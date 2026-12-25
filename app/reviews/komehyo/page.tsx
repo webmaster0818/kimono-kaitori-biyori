@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "コメ兵の着物買取を検証。創業75年超の老舗リユース企業の着物買取の実力と口コミを公開情報と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-16",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com" },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/reviews/komehyo/" },
@@ -40,7 +40,7 @@ const faqStructuredData = {
   "@type": "FAQPage",
   mainEntity: [
     { "@type": "Question", name: "コメ兵で着物の買取は可能ですか？", acceptedAnswer: { "@type": "Answer", text: "はい、コメ兵では着物の買取に対応しています。正絹の着物・帯・和装小物が主な買取対象です。ただし、着物の取扱いは一部店舗に限られるため、事前に対応店舗を確認することをおすすめします。" } },
-    { "@type": "Question", name: "コメ兵の着物買取の手数料はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "コメ兵では査定料は無料です。店頭買取の場合は費用はかかりません。宅配買取（KOMEHYOオンラインストア経由）の場合も送料は無料ですが、買取不成立時の返送料は自己負担となる場合があります。" } },
+    { "@type": "Question", name: "コメ兵の着物買取の手数料はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "コメ兵では査定料は無料です。店頭買取の場合は費用はかかりません。宅配買取・出張買取も手数料はかからず、宅配は送料もキャンセル時の返送料も無料です（公式サイトで2026年12月25日確認）。" } },
     { "@type": "Question", name: "コメ兵の着物買取はどの店舗で対応していますか？", acceptedAnswer: { "@type": "Answer", text: "コメ兵の着物買取は全店舗で対応しているわけではなく、主に名古屋本店（KOMEHYO名古屋本店きもの館）をはじめとする一部の大型店舗で取り扱っています。事前に電話で対応可否を確認することをおすすめします。" } },
     { "@type": "Question", name: "コメ兵はブランド品買取と着物買取、どちらが得意ですか？", acceptedAnswer: { "@type": "Answer", text: "コメ兵はブランド品・時計・宝石の買取に特に強みを持つ企業です。着物買取も行っていますが、査定力を他社と比べられる公開データは確認できていません。ブランド品と着物をまとめて売りたい場合に便利です。" } },
     { "@type": "Question", name: "コメ兵の宅配買取で着物を売ることはできますか？", acceptedAnswer: { "@type": "Answer", text: "はい、KOMEHYOオンラインストアを通じて宅配買取で着物を売ることが可能です。ただし、宅配買取の場合は実物を見るまで正確な査定ができないため、店頭持ち込みの方がスムーズに取引できます。" } },
@@ -122,9 +122,9 @@ export default function KomehyoReviewPage() {
                 <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">創業</th><td className="px-4 py-3">1947年（昭和22年）</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">本社所在地</th><td className="px-4 py-3">愛知県名古屋市中区大須3-25-31</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">店舗数</th><td className="px-4 py-3">全国約30店舗以上（着物対応は一部店舗）</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">買取方法</th><td className="px-4 py-3">店頭買取・宅配買取</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">対応エリア</th><td className="px-4 py-3">店頭は店舗所在地、宅配は全国対応</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">手数料</th><td className="px-4 py-3">査定料無料</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">買取方法</th><td className="px-4 py-3">店頭買取・宅配買取・出張買取（2026年12月25日確認）</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">対応エリア</th><td className="px-4 py-3">店頭は店舗所在地、宅配は全国対応、出張は東京・神奈川・愛知・大阪・兵庫・福岡など20都府県を掲載（記載のない地域も相談可と案内）</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">手数料</th><td className="px-4 py-3">査定料・宅配の送料・キャンセル時の返送料・出張料とも無料</td></tr>
                 <tr className="border-b border-[#e8ddd0]"><th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">入金方法</th><td className="px-4 py-3">店頭は現金またはコメ兵ポイント、宅配は銀行振込</td></tr>
               </tbody>
             </table>
@@ -224,9 +224,9 @@ export default function KomehyoReviewPage() {
               <h3 className="text-lg font-bold text-red-600 mb-4 flex items-center gap-2"><span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-red-600 text-white text-sm">x</span>デメリット</h3>
               <ul className="space-y-3 text-sm text-gray-700">
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>着物取扱い店舗が限定的（全店舗対応ではない）</span></li>
-                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>出張買取に対応していない</span></li>
+                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>出張買取の案内ページの対象アイテムに着物の記載がない（着物を頼めるかは要確認）</span></li>
                 <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>着物の査定力を他社と比べられる公開データは確認できていない</span></li>
-                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>宅配買取不成立時の返送料が自己負担の場合がある</span></li>
+                <li className="flex items-start gap-2"><span className="text-red-500 mt-0.5 shrink-0">&#10007;</span><span>喪服・ウール素材のきもの、カビや汚れが全体にあるものは買取していない（公式のよくある質問）</span></li>
               </ul>
             </div>
           </div>
@@ -262,10 +262,10 @@ export default function KomehyoReviewPage() {
               <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-3 py-3 text-left">項目</th><th className="px-3 py-3 text-center">コメ兵</th><th className="px-3 py-3 text-center">バイセル</th><th className="px-3 py-3 text-center">福ちゃん</th></tr></thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">運営形態</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">上場企業</td><td className="px-3 py-3 text-center">バイセルと同じグループ会社（株式会社REGATE）</td></tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">出張買取</td><td className="px-3 py-3 text-center">なし</td><td className="px-3 py-3 text-center">全国対応</td><td className="px-3 py-3 text-center">全国対応</td></tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">出張買取</td><td className="px-3 py-3 text-center">あり（着物の可否は要確認）</td><td className="px-3 py-3 text-center">全国対応</td><td className="px-3 py-3 text-center">全国対応</td></tr>
                 
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5]"><td className="px-3 py-3 font-medium">ブランド品同時査定</td><td className="px-3 py-3 text-center">得意</td><td className="px-3 py-3 text-center">対応</td><td className="px-3 py-3 text-center">対応</td></tr>
-                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">査定無料</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td></tr>
+                <tr className="border-b border-[#e8ddd0]"><td className="px-3 py-3 font-medium">手数料</td><td className="px-3 py-3 text-center">無料（宅配の返送も無料）</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td><td className="px-3 py-3 text-center">無料（宅配の返送は利用者負担）</td></tr>
               </tbody>
             </table>
           </div>
@@ -275,7 +275,7 @@ export default function KomehyoReviewPage() {
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">よくある質問（FAQ）</h2>
           <div className="space-y-3">
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. コメ兵で着物の買取は可能ですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. はい、正絹の着物・帯・和装小物が主な買取対象です。ただし、着物の取扱いは一部店舗に限られます。</div></details>
-            <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 手数料はかかりますか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 査定料は無料です。宅配買取の送料も無料ですが、買取不成立時の返送料は自己負担となる場合があります。</div></details>
+            <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 手数料はかかりますか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 査定料は無料です。宅配買取・出張買取も手数料はかからず、宅配は送料もキャンセル時の返送料も無料です（公式サイトで2026年12月25日確認）。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. どの店舗で着物買取に対応していますか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. 名古屋本店（きもの館）をはじめとする一部大型店舗で取り扱っています。事前に電話で確認することをおすすめします。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. ブランド品と着物、どちらが得意ですか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. コメ兵はブランド品・時計・宝石の買取が本業です。着物も買取可能ですが、査定力を他社と比べられる公開データは確認できていません。</div></details>
             <details className="group border border-[#e8ddd0] rounded-lg overflow-hidden"><summary className="flex items-center justify-between cursor-pointer px-5 py-4 bg-[#faf8f5] hover:bg-[#f5f0eb] transition-colors"><span className="font-medium text-gray-900 text-sm pr-4">Q. 宅配買取で着物を売れますか？</span><span className="text-[#6b4c8a] group-open:rotate-180 transition-transform text-lg shrink-0">&#9662;</span></summary><div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">A. はい、KOMEHYOオンラインストアを通じて宅配買取が可能です。店頭持ち込みの方がスムーズですが、遠方の方には便利です。</div></details>
@@ -286,7 +286,7 @@ export default function KomehyoReviewPage() {
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">まとめ：コメ兵は名古屋近郊やブランド品も売りたい方に最適</h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">コメ兵は75年以上の歴史を持つ老舗リユース企業で、上場企業の信頼性と自社販売チャネルによる適正な査定が魅力です。特に名古屋本店のきもの館は着物専門の査定を受けられる貴重な拠点です。</p>
-            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、出張買取に対応していない点や着物取扱い店舗が限定的な点は、利便性の面でマイナスです。着物だけを売りたい場合は、出張買取に対応しているバイセルや福ちゃんとの併用をご検討ください。</p>
+            <p className="text-gray-700 text-sm leading-relaxed mb-4">一方で、着物の取扱い店舗が限られ、出張買取の対象アイテムに着物の記載がない点は、利便性の面でマイナスです。着物を自宅で見てもらいたい場合は、着物の出張買取を案内しているバイセルや福ちゃんとの併用をご検討ください。</p>
             <p className="text-gray-700 text-sm leading-relaxed">「名古屋近郊にお住まいの方」「ブランド品と着物をまとめて売りたい方」「上場企業の安心感を求める方」にはコメ兵がおすすめです。</p>
           </div>
         </section>

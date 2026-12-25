@@ -5,7 +5,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "着物の宅配買取の流れと選び方｜3社の受付状況と確認点【2026年12月】",
   description:
-    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月20日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ6ステップ、梱包のコツ、トラブル回避法まで詳しく解説します。",
+    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月25日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ6ステップ、梱包のコツ、トラブル回避法まで詳しく解説します。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/takuhai-kaitori/",
@@ -25,9 +25,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物の宅配買取の流れと選び方｜3社の受付状況と確認点",
   description:
-    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月20日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ、梱包のコツまで詳しく解説します。",
+    "着物の宅配買取の流れと、RECLO・ティファナ・ヒカカクの受付状況（2026年12月25日確認）を整理。自宅から送るだけで買取が完了する宅配買取のメリット・デメリット、利用の流れ、梱包のコツまで詳しく解説します。",
   datePublished: "2026-04-16",
-  dateModified: "2026-12-20",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -219,7 +219,7 @@ export default function TakuhaiKaitoriPage() {
             </li>
             <li>
               <a href="#recommend" className="hover:underline">
-                4. 宅配買取3社の受付状況【2026年12月20日確認】
+                4. 宅配買取3社の受付状況【2026年12月25日確認】
               </a>
             </li>
             <li>
@@ -471,12 +471,12 @@ export default function TakuhaiKaitoriPage() {
         {/* おすすめ業者3選 */}
         <section id="recommend" className="mb-12">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#6b4c8a]">
-            <span className="text-[#c9a76c]">4.</span> 宅配買取3社の受付状況【2026年12月20日確認】
+            <span className="text-[#c9a76c]">4.</span> 宅配買取3社の受付状況【2026年12月25日確認】
           </h2>
 
           <p className="text-sm text-gray-600 leading-relaxed mb-6">
             当サイトでレビューしている業者のうち、宅配買取を案内していた3社の現在の状況です。
-            2026年12月20日の時点で、RECLOは着物の受付を公式で確認できず、ティファナは宅配買取を一時停止しています。
+            2026年12月25日の時点で、RECLOは着物の受付を公式で確認できません。ティファナは一時停止していた宅配買取の受付を再開していますが、宅配の取扱アイテム一覧に着物の記載はありません。
             宅配で売る場合は、申込みの前に受付状況と送料・返送料の条件を公式でご確認ください。
           </p>
 
@@ -504,11 +504,11 @@ export default function TakuhaiKaitoriPage() {
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">ティファナ</td>
-                  <td className="px-4 py-3 text-gray-600">停止中</td>
-                  <td className="px-4 py-3 text-gray-600">停止中</td>
-                  <td className="px-4 py-3 text-gray-600">停止中</td>
-                  <td className="px-4 py-3 text-gray-600">停止中</td>
-                  <td className="px-4 py-3 text-gray-600">宅配は一時停止中（出張・店頭は受付）</td>
+                  <td className="px-4 py-3 text-gray-600">無料</td>
+                  <td className="px-4 py-3 text-gray-600">無料（段ボール）</td>
+                  <td className="px-4 py-3 text-gray-600">入金まで最短3日</td>
+                  <td className="px-4 py-3 text-gray-600">無料（取扱対象外の品は利用者負担）</td>
+                  <td className="px-4 py-3 text-gray-600">着物を送れるかは申込み前に要確認</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">ヒカカク</td>
@@ -533,7 +533,7 @@ export default function TakuhaiKaitoriPage() {
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               RECLOはブランド品（バッグ・衣料・時計・ジュエリー）のリユースを中心とする買取サービスです。
               当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。
-              2026年12月20日時点でも買取サイトには接続できません。
+              2026年12月20日時点では買取サイトに接続できませんでした。
               着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
             </p>
           </div>
@@ -542,15 +542,16 @@ export default function TakuhaiKaitoriPage() {
           <div className="border border-[#e8ddd0] rounded-lg p-6 mb-6">
             <div className="flex items-center gap-3 mb-4">
               <span className="inline-block bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">
-                宅配は停止中
+                宅配の受付再開
               </span>
               <h3 className="text-lg font-bold text-gray-900">ティファナ</h3>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
               ティファナは着物からブランド品、家電、家具まで幅広く取り扱う
               総合リユース業者です。
-              宅配買取はシステムリニューアルのため一時停止しています（2026年12月20日に公式の宅配買取ページで確認）。
-              いま利用できるのは出張買取と店頭買取です。
+              システムリニューアルで一時停止していた宅配買取は、申込みの受付が再開しています（2026年12月25日に公式の宅配買取ページで確認）。
+              送料・段ボールは無料で、査定後の返却も公式の負担です。ただし、取扱対象外の品の返送料は利用者負担と案内されています。
+              着物の買取ページにも宅配の申込みボタンがありますが、宅配の取扱アイテム一覧に着物の記載はありません。着物を送る前に、対象になるかを公式へ確認してください。
               店舗は東京都・埼玉県の17店舗です（2026年11月29日確認）。
             </p>
             <div className="grid md:grid-cols-2 gap-4">
@@ -1173,7 +1174,7 @@ export default function TakuhaiKaitoriPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>
-                  宅配の受付状況は業者ごとに公式でご確認ください（RECLOは買取サイトがメンテナンス中、ティファナは宅配買取を一時停止中）
+                  宅配の受付状況は業者ごとに公式でご確認ください（RECLOは着物の受付を確認できず、ティファナは着物が宅配の対象になるか要確認）
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] font-bold">&#10003;</span>

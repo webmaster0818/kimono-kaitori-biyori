@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "横浜・神奈川で着物を高く売るためのおすすめ買取業者5選。出張買取対応も充実。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-09",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -239,7 +239,7 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,500店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。横浜市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
+                全国2,700店舗以上を展開する買取専門店です。当サイトのレビューで公式確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。横浜市内の店舗の場所と出張の対応エリアは、公式サイトの店舗検索でご確認ください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -323,7 +323,7 @@ export default function YokohamaPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ティファナ</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                東京を中心に展開するリユース企業です。店舗は東京・埼玉にあり、公式サイトに記載されている出張の対応エリアは「東京都内中心、近郊エリア」です。神奈川県が対象になるかは公式サイトでご確認ください。宅配買取はシステムリニューアルのため一時停止中です（公式サイト 2026年12月6日確認）。
+                東京を中心に展開するリユース企業です。店舗は東京・埼玉にあり、公式サイトに記載されている出張の対応エリアは「東京都内中心、近郊エリア」です。神奈川県が対象になるかは公式サイトでご確認ください。一時停止していた宅配買取は、申込みの受付が再開しています（公式サイト 2026年12月25日確認）。ただし、宅配の取扱アイテム一覧に着物の記載はないため、送れるかを申込み前に公式へ確認してください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -340,7 +340,7 @@ export default function YokohamaPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">特徴</p>
-                  <p className="font-semibold">宅配は一時停止中</p>
+                  <p className="font-semibold">宅配は着物の可否を要確認</p>
                 </div>
               </div>
             </div>
@@ -421,7 +421,7 @@ export default function YokohamaPage() {
                   <td className="px-4 py-3 text-gray-400">-</td>
                   <td className="px-4 py-3 text-green-600 font-bold">&#10003;</td>
                   <td className="px-4 py-3 text-gray-400">-</td>
-                  <td className="px-4 py-3 text-gray-700">出張は東京都内中心・近郊（宅配は一時停止中）</td>
+                  <td className="px-4 py-3 text-gray-700">出張は東京都内中心・近郊（宅配は着物の可否を要確認）</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">ヒカカク</td>

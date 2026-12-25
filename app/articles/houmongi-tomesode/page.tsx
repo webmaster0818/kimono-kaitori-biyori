@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "加賀友禅の訪問着はいくらで売れますか？",
     answer:
-      "加賀友禅の訪問着は、一般的な作品で3万円〜8万円、有名作家（初代・二代目由水十久、木村雨山など人間国宝作品）のものは10万円〜50万円以上の買取価格が期待できます。加賀友禅落款が確認でき、証紙がある場合はさらに高額になります。加賀友禅は色彩の美しさと写実的な花鳥画が特徴で、中古市場でも安定した人気があります。",
+      "加賀友禅の訪問着は、一般的な作品で3万円〜8万円、作家物は作品によって差が大きく、過去約180日の落札例では、初代由水十久の訪問着が660,000円、木村雨山の黒留袖が88,000円でした（Yahoo!オークションの落札相場・2026年12月24日取得）。加賀友禅落款が確認でき、証紙がある場合はさらに高額になります。加賀友禅は色彩の美しさと写実的な花鳥画が特徴で、中古市場でも安定した人気があります。",
   },
   {
     question: "古い留袖でも買い取ってもらえますか？",
@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "訪問着・色留袖・黒留袖の買取相場と、加賀友禅・京友禅など高く売れる条件を解説。",
   datePublished: "2026-04-15",
-  dateModified: "2026-04-15",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -272,7 +272,7 @@ export default function HoumongiTomesodePage() {
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有名作家の訪問着</td>
                   <td className="px-4 py-3">5万円〜30万円以上</td>
-                  <td className="px-4 py-3 text-gray-600">人間国宝作品は最高額</td>
+                  <td className="px-4 py-3 text-gray-600">作品ごとの差が大きい</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">総絞り訪問着</td>
@@ -483,7 +483,7 @@ export default function HoumongiTomesodePage() {
                   <tbody>
                     <tr className="border-b border-[#e8ddd0]">
                       <td className="px-2 py-2">木村雨山（人間国宝）</td>
-                      <td className="px-2 py-2">30万円〜100万円以上</td>
+                      <td className="px-2 py-2">落札例 88,000円（黒留袖・2026年9月）</td>
                     </tr>
                     <tr className="border-b border-[#e8ddd0]">
                       <td className="px-2 py-2">由水十久</td>

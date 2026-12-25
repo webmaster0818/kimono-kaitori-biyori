@@ -268,7 +268,7 @@ export default function ShiboriPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上（公式表記）。店舗買取・出張買取・催事買取のいずれも査定後にその場で現金を受け取れます。宅配買取には対応していません。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,700店舗以上（公式表記）。店舗買取・出張買取・催事買取のいずれも査定後にその場で現金を受け取れます。宅配買取には対応していません。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

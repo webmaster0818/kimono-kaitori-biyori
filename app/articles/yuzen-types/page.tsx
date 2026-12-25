@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "友禅の種類と買取相場｜加賀友禅・京友禅・東京友禅の違い",
   description: "友禅染めの種類と買取相場を解説。加賀友禅・京友禅・東京友禅の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-04-26",
+  datePublished: "2026-04-26", dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/yuzen-types/" },
@@ -272,7 +272,7 @@ export default function YuzenTypesPage() {
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅（人間国宝）</td>
                   <td className="px-4 py-3 text-gray-700">木村雨山など</td>
-                  <td className="px-4 py-3 font-medium">30万円〜100万円以上</td>
+                  <td className="px-4 py-3 font-medium">落札例 88,000円（木村雨山の黒留袖・2026年9月）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅（手描き）</td>
@@ -341,7 +341,7 @@ export default function YuzenTypesPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm leading-relaxed text-gray-700">全国2,500店舗以上（公式表記）。店舗買取・出張買取・催事買取のいずれも査定後にその場で現金を受け取れます。宅配買取には対応していません。</p>
+              <p className="text-sm leading-relaxed text-gray-700">全国2,700店舗以上（公式表記）。店舗買取・出張買取・催事買取のいずれも査定後にその場で現金を受け取れます。宅配買取には対応していません。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

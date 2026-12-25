@@ -55,7 +55,7 @@ const articleStructuredData = {
   description:
     "高齢者が安心して着物買取を利用するための業者選びと注意点。出張買取・女性査定員対応も解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-20",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -324,7 +324,7 @@ export default function ElderlyGuidePage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,500店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。宅配買取には対応していません（店舗・出張・催事）。
+                全国2,700店舗以上を展開する大手買取専門店。店舗が多いため「近くの店舗に息子・娘に連れて行ってもらう」という利用法も可能。出張買取は全国対応で、事前に電話で相談できます。宅配買取には対応していません（店舗・出張・催事）。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -396,7 +396,7 @@ export default function ElderlyGuidePage() {
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">出張・持込（宅配は一時停止中）</p>
+                  <p className="font-semibold">出張・持込（宅配は着物の可否を要確認）</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">強み</p>

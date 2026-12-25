@@ -250,7 +250,7 @@ export default function FreeAppraisalPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">3. 持ち込み査定</h3>
-              <p className="text-sm leading-relaxed text-gray-700">買取店舗に着物を持ち込んで査定。その場で結果がわかり即日買取も可能。買取大吉は全国2,500店舗以上、ティファナは東京都・埼玉県に17店舗を展開。</p>
+              <p className="text-sm leading-relaxed text-gray-700">買取店舗に着物を持ち込んで査定。その場で結果がわかり即日買取も可能。買取大吉は全国2,700店舗以上、ティファナは東京都・埼玉県に17店舗を展開。</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">精度：高</span>
                 <span className="text-xs bg-[#faf8f5] border border-[#e8ddd0] rounded-full px-3 py-1">即日対応</span>
@@ -285,7 +285,7 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,500店舗以上を展開。出張査定・持ち込み査定に対応し、査定は無料です（宅配買取は非対応）。査定だけでもOKで、キャンセル料もかかりません。着物専門の査定員が正確な価値を鑑定します。
+                全国2,700店舗以上を展開。出張査定・持ち込み査定に対応し、査定は無料です（宅配買取は非対応）。査定だけでもOKで、キャンセル料もかかりません。着物専門の査定員が正確な価値を鑑定します。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -302,7 +302,7 @@ export default function FreeAppraisalPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">全国店舗数</p>
-                  <p className="font-semibold">2,500店舗以上</p>
+                  <p className="font-semibold">2,700店舗以上</p>
                 </div>
               </div>
             </div>

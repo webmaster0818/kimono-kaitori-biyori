@@ -47,7 +47,7 @@ const faqs = [
   {
     question: "査定料やキャンセル料はかかりますか？",
     answer:
-      "今回紹介している5社はいずれも査定料・出張料は無料です。キャンセル料も基本的にかかりません。宅配買取の場合、返送料は業者によって対応が異なりますので、事前に確認しておくことをおすすめします。買取大吉とウリエルはキャンセル時の返送料も無料です。",
+      "今回紹介している5社はいずれも査定料・出張料は無料です。キャンセル料も基本的にかかりません。宅配買取の場合、返送料は業者によって対応が異なりますので、事前に確認しておくことをおすすめします。買取大吉とウリエルは公式に宅配買取の案内がなく、出張買取のキャンセル料は無料です（2026年12月25日確認）。",
   },
   {
     question: "着物の買取にはどのくらい時間がかかりますか？",
@@ -84,7 +84,7 @@ const articleStructuredData = {
   description:
     "着物買取はどこがいい？買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの5社を6つの基準で比較。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -412,14 +412,14 @@ export default function RankingPage() {
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-[#c9a76c] text-center">1位</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・店頭・催事（宅配なし）</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,500店舗以上）</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店舗数No.1、着物専門査定員</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,700店舗以上）</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店舗数が多く、近くで探しやすい</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">すべて無料</td>
                 </tr>
                 <tr className="hover:bg-[#faf8f5]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-[#c9a76c] text-center">2位</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・宅配</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張・催事・店頭（川崎）</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">関東〜関西・岡山</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張買取が中心（店頭は川崎の1店舗）</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">すべて無料</td>
@@ -458,12 +458,12 @@ export default function RankingPage() {
               <span className="inline-flex items-center justify-center w-10 h-10 bg-[#c9a76c] rounded-full text-sm font-bold">1位</span>
               <div>
                 <h3 className="text-lg font-bold">買取大吉</h3>
-                <p className="text-xs text-white/80">全国2,500店舗以上の圧倒的ネットワーク</p>
+                <p className="text-xs text-white/80">全国2,700店舗以上の圧倒的ネットワーク</p>
               </div>
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                買取大吉は、全国に2,500店舗以上を展開する業界最大級の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。着物・帯・和装小物すべてに対応し、着物専門の査定員が在籍しているため、適正な価格での査定が期待できます。
+                買取大吉は、全国に2,700店舗以上を展開する業界最大級の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。着物・帯・和装小物すべてに対応し、着物専門の査定員が在籍しているため、適正な価格での査定が期待できます。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -472,7 +472,7 @@ export default function RankingPage() {
                   <ul className="space-y-1.5 text-sm text-gray-700">
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
-                      全国2,500店舗以上で業界最大級の店舗数
+                      全国2,700店舗以上で業界最大級の店舗数
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
@@ -700,7 +700,7 @@ export default function RankingPage() {
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                ティファナは、東京都・埼玉県に17店舗（公式の店舗一覧・2026年11月29日確認）を展開する総合リサイクルショップです。着物・帯はもちろん、家電・家具・ブランド品・古着など幅広いジャンルの買取に対応しています。ノーブランドの着物からハイブランドの着物まで幅広く受け付けているのが特徴で、出張・宅配・店頭の買取方法がありますが、宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年12月8日確認）。他社で断られた着物でも査定してもらえる可能性があります。
+                ティファナは、東京都・埼玉県に17店舗（公式の店舗一覧・2026年11月29日確認）を展開する総合リサイクルショップです。着物・帯はもちろん、家電・家具・ブランド品・古着など幅広いジャンルの買取に対応しています。ノーブランドの着物からハイブランドの着物まで幅広く受け付けているのが特徴で、出張・宅配・店頭の買取方法があります。一時停止していた宅配買取は受付を再開していますが、宅配の取扱アイテム一覧に着物の記載はないため、送れるかは申込み前に公式へ確認してください（2026年12月25日確認）。他社で断られた着物でも査定してもらえる可能性があります。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -713,7 +713,7 @@ export default function RankingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#5b8a6b] shrink-0">&#9679;</span>
-                      出張・店頭に対応（宅配は2026年12月8日時点で一時停止中）
+                      出張・店頭に対応（宅配は着物が対象になるか要確認）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#5b8a6b] shrink-0">&#9679;</span>
@@ -887,7 +887,7 @@ export default function RankingPage() {
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-red-400">&times;</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,500店舗以上）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（2,700店舗以上）</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
@@ -1012,7 +1012,7 @@ export default function RankingPage() {
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-gray-400">宅配の案内なし</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
@@ -1026,7 +1026,7 @@ export default function RankingPage() {
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料（取扱対象外の品は利用者負担）</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ヒカカク！</td>
@@ -1036,7 +1036,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              手数料面で最も安心なのは<strong>買取大吉</strong>と<strong>ウリエル</strong>です。査定料・出張料・キャンセル料が無料です（買取大吉は宅配買取がないため返送料はかかりません）。ティファナも同様にすべて無料です。RECLOは2026年12月10日時点で買取サイトがメンテナンス中のため、手数料の条件を確認できません。利用前に公式サイトでご確認ください。ヒカカク！はプラットフォームとしての利用料は無料ですが、実際の買取業者の手数料は各社に確認が必要です。
+              手数料面で最も安心なのは<strong>買取大吉</strong>と<strong>ウリエル</strong>です。査定料・出張料・キャンセル料が無料です（どちらも公式に宅配買取の案内がないため、返送料の比較対象にはなりません）。ティファナは宅配の返却も無料ですが、取扱対象外の品は返送料が利用者負担と案内されています（2026年12月25日確認）。RECLOは2026年12月10日時点で買取サイトがメンテナンス中のため、手数料の条件を確認できません。利用前に公式サイトでご確認ください。ヒカカク！はプラットフォームとしての利用料は無料ですが、実際の買取業者の手数料は各社に確認が必要です。
             </p>
           </div>
 
@@ -1212,7 +1212,7 @@ export default function RankingPage() {
               <ul className="space-y-1.5 text-sm text-gray-700 mb-3">
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] shrink-0">&#10003;</span>
-                  全国2,500店舗以上で自宅から近い店舗が見つかりやすい
+                  全国2,700店舗以上で自宅から近い店舗が見つかりやすい
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#6b4c8a] shrink-0">&#10003;</span>
@@ -1462,7 +1462,7 @@ export default function RankingPage() {
                 <span className="inline-flex items-center justify-center w-8 h-8 bg-[#e8a0b6] text-white rounded-full text-sm font-bold shrink-0">1</span>
                 <div>
                   <p className="text-sm font-bold text-gray-900 mb-1">店舗に着物を持参</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の店舗に着物を持ち込みます。予約不要で受け付けている店舗も多いですが、混雑を避けるために事前に電話で確認しておくとスムーズです。買取大吉は全国2,500店舗以上なので、最寄りの店舗が見つかりやすい傾向があります。</p>
+                  <p className="text-sm text-gray-700 leading-relaxed">買取業者の店舗に着物を持ち込みます。予約不要で受け付けている店舗も多いですが、混雑を避けるために事前に電話で確認しておくとスムーズです。買取大吉は全国2,700店舗以上なので、最寄りの店舗が見つかりやすい傾向があります。</p>
                 </div>
               </div>
               <div className="flex gap-4 items-start">

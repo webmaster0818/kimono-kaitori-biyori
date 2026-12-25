@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const companies = [
   {
     name: "買取大吉",
-    tagline: "全国2,500店舗以上の圧倒的ネットワーク",
+    tagline: "全国2,700店舗以上の圧倒的ネットワーク",
     points: [
       "店頭・出張・催事で買取（宅配買取は非対応）",
       "着物専門の査定士が在籍",
