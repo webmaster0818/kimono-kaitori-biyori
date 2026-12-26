@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "出張買取と宅配買取、どちらがおすすめですか？",
     answer:
-      "点数が多い場合や重い着物を運ぶのが難しい場合は出張買取がおすすめです。ウリエルは出張買取に特化しており、丁寧な対応で評判です。一方、自分のペースで進めたい方や対面でのやり取りが苦手な方は宅配買取が便利です。RECLOは宅配買取のサービスですが、着物の受付は公式サイトで確認できていません。",
+      "点数が多い場合や重い着物を運ぶのが難しい場合は出張買取がおすすめです。ウリエルは出張買取が中心で、着物買取の対応エリアは17都府県です。一方、自分のペースで進めたい方や対面でのやり取りが苦手な方は宅配買取が便利です。ただし、着物の宅配を受け付けない業者もあるため、申込み前に公式サイトで確認してください。",
   },
   {
     question: "着物を高く売るコツはありますか？",
@@ -72,7 +72,7 @@ const faqs = [
   {
     question: "買取業者を選ぶときに最も重要なポイントは何ですか？",
     answer:
-      "最も重要なのは「着物に詳しい査定員がいるかどうか」です。着物の価値は素材・技法・産地・作家・状態など多くの要素で決まるため、専門知識がないと適正な査定ができません。買取大吉は着物専門の査定員を配置しています（RECLOについては、着物の査定体制を公式サイトで確認できていません）。次に重要なのが複数業者での比較です。ヒカカク！を使えば簡単に複数社の査定額を比較できます。",
+      "最も重要なのは「着物に詳しい査定員がいるかどうか」です。着物の価値は素材・技法・産地・作家・状態など多くの要素で決まるため、専門知識がないと適正な査定ができません。着物の査定を誰が担当するかは公式サイトに書かれていないことが多いため、予約のときに確認してください。次に重要なのが複数業者での比較です。ヒカカク！を使えば簡単に複数社の査定額を比較できます。",
   },
 ];
 
@@ -84,7 +84,7 @@ const articleStructuredData = {
   description:
     "着物買取はどこがいい？買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの5社を6つの基準で比較。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -166,7 +166,7 @@ export default function RankingPage() {
             itemListElement: [
               { "@type": "ListItem", position: 1, item: { "@type": "Service", name: "買取大吉", url: "https://kimonokaitori-biyori.com/reviews/daikichi/", serviceType: "着物買取（店舗・出張・催事）" } },
               { "@type": "ListItem", position: 2, item: { "@type": "Service", name: "ウリエル", url: "https://kimonokaitori-biyori.com/reviews/uriel/", serviceType: "着物買取（出張特化）" } },
-              { "@type": "ListItem", position: 3, item: { "@type": "Service", name: "RECLO（リクロ）", url: "https://kimonokaitori-biyori.com/reviews/reclo/", serviceType: "着物買取（宅配特化）" } },
+              { "@type": "ListItem", position: 3, item: { "@type": "Service", name: "RECLO（リクロ）", url: "https://kimonokaitori-biyori.com/reviews/reclo/", serviceType: "ブランド品買取（宅配）" } },
               { "@type": "ListItem", position: 4, item: { "@type": "Service", name: "ティファナ", url: "https://kimonokaitori-biyori.com/reviews/tifana/", serviceType: "着物買取" } },
               { "@type": "ListItem", position: 5, item: { "@type": "Service", name: "ヒカカク！", url: "https://kimonokaitori-biyori.com/reviews/hikakaku/", serviceType: "一括査定（着物）" } },
             ],
@@ -427,10 +427,10 @@ export default function RankingPage() {
                 <tr className="hover:bg-[#faf8f5]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-[#c9a76c] text-center">3位</td>
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO（リクロ）</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">宅配</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（宅配のみ）</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高級品特化、オンライン完結</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">査定料無料・返送料は条件あり</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">宅配（停止中）</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">着物は要確認</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">ブランド品が中心</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">要確認</td>
                 </tr>
                 <tr className="hover:bg-[#faf8f5]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-[#c9a76c] text-center">4位</td>
@@ -616,12 +616,12 @@ export default function RankingPage() {
               <span className="inline-flex items-center justify-center w-10 h-10 bg-white/20 rounded-full text-sm font-bold">3位</span>
               <div>
                 <h3 className="text-lg font-bold">RECLO（リクロ）</h3>
-                <p className="text-xs text-white/80">宅配買取特化・高級着物やブランド品に強み</p>
+                <p className="text-xs text-white/80">宅配買取・ブランド品が中心（着物の受付は公式で確認できず）</p>
               </div>
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                RECLO（リクロ）は宅配買取のサービスです。公式の買取サービスはブランドバッグ・衣料・時計・ジュエリーなどのブランド品が中心で、当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で、内容を確認できません。着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
+                RECLO（リクロ）は宅配買取のサービスです。公式の買取サービスはブランドバッグ・衣料・時計・ジュエリーなどのブランド品が中心で、当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月26日時点でも買取サイトはメンテナンス中で、内容を確認できません。宅配買取は、同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。着物を宅配で売る場合は、着物の受付を公式サイトで確認できる業者を選んでください。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -630,23 +630,23 @@ export default function RankingPage() {
                   <ul className="space-y-1.5 text-sm text-gray-700">
                     <li className="flex items-start gap-2">
                       <span className="text-[#e8a0b6] shrink-0">&#9679;</span>
-                      宅配買取に完全特化
+                      宅配買取のサービス（買取サイトはメンテナンス中）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#e8a0b6] shrink-0">&#9679;</span>
-                      高級品・ブランド品の査定に強い
+                      ブランドバッグ・衣料・時計・ジュエリーが中心
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#e8a0b6] shrink-0">&#9679;</span>
-                      着物・骨董品・ジュエリーカテゴリ対応
+                      着物買取の受付ページは確認できず（2026年7月）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#e8a0b6] shrink-0">&#9679;</span>
-                      LINEやメールで事前に簡易査定可能
+                      事前査定の受付は再開後に要確認
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#e8a0b6] shrink-0">&#9679;</span>
-                      全国対応（宅配のみ）
+                      店頭・出張の案内なし
                     </li>
                   </ul>
                 </div>
@@ -654,16 +654,16 @@ export default function RankingPage() {
                   <div className="bg-[#edf7f0] rounded-xl p-4 mb-3">
                     <p className="text-sm font-bold text-green-700 mb-2">メリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
-                      <li>&#9675; オンライン完結で手軽</li>
-                      <li>&#9675; 事前査定で安心して発送できる</li>
-                      <li>&#9675; ブランド品と一緒にまとめて査定可能</li>
+                      <li>&#9675; 申込みから入金まで来店が不要（通常時）</li>
+                      <li>&#9675; ブランド品の買取は公式サイトに記載がある</li>
+                      <li>&#9675; 停止中は同じ会社のBRAND OFFで申し込める</li>
                     </ul>
                   </div>
                   <div className="bg-[#fdf2f2] rounded-xl p-4">
                     <p className="text-sm font-bold text-red-700 mb-2">デメリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
                       <li>&#9651; 宅配のみで出張・店頭持ち込みは不可</li>
-                      <li>&#9651; 普段着用の着物や状態の悪い着物は買取不可の場合あり</li>
+                      <li>&#9651; 着物を受け付けるか公式サイトで確認できない</li>
                       <li>&#9651; キャンセル時の返送料がかかる場合がある</li>
                     </ul>
                   </div>
@@ -673,7 +673,7 @@ export default function RankingPage() {
               <div className="bg-[#faf8f5] rounded-xl p-4 mb-4">
                 <p className="text-sm font-bold text-[#c9a76c] mb-1">こんな人におすすめ</p>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  大島紬・加賀友禅・人間国宝の作品など、価値の高い着物を売りたい方。ブランド品や骨董品も一緒に売りたい方にも最適です。宅配のみの対応ですが、全国どこからでも利用できます。
+                  ブランドバッグや時計、ジュエリーを宅配で売りたい方に向いています。着物だけを売りたい方は、着物の受付を公式サイトで確認できる業者を選んでください。
                 </p>
               </div>
 
@@ -899,9 +899,9 @@ export default function RankingPage() {
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-red-400">&times;</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">停止中（着物は要確認）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-red-400">&times;</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">全国（宅配のみ）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">買取サイトがメンテナンス中</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
@@ -919,7 +919,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              <strong>買取大吉</strong>は宅配買取に対応していません（店舗・出張・催事）。出張買取を重視するなら<strong>ウリエル</strong>、宅配買取のみで良いなら<strong>RECLO</strong>も選択肢に入ります。<strong>ヒカカク！</strong>は比較サイトなので、登録業者の対応方法によって異なります。
+              <strong>買取大吉</strong>は宅配買取に対応していません（店舗・出張・催事）。出張買取を重視するなら<strong>ウリエル</strong>、宅配で送りたい場合は、着物の宅配を受け付けている業者を<Link href="/articles/takuhai-kaitori/" className="text-[#6b4c8a] hover:underline">宅配買取ガイド</Link>で確認してください。<strong>ヒカカク！</strong>は比較サイトなので、登録業者の対応方法によって異なります。
             </p>
           </div>
 
@@ -956,9 +956,9 @@ export default function RankingPage() {
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高（高級品専門）</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">着物・骨董品・ジュエリー</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高級着物・ブランド品</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">確認できず</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">ブランド品（着物は要確認）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">ブランドバッグ・衣料・時計・ジュエリー</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
@@ -976,7 +976,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              着物の専門性が最も高いのは<strong>買取大吉</strong>です。買取大吉は着物専門の査定員が在籍しており、幅広い種類の着物に対応しています。RECLOは、作家物や産地物を含む着物の査定について公式サイトで確認できる記載がありません。ウリエルも着物の査定に力を入れていますが、総合的な品目を扱うため着物に特化した専門性では一歩譲ります。ティファナは総合リサイクルショップとしての幅広さが強みで、着物の専門性はやや控えめです。
+              着物の専門性は、公式サイトの記載だけでは順位を付けられません。<strong>買取大吉</strong>は作家物から無名のものまで着物を買い取ると案内し、正絹・作家物・状態の良い訪問着や振袖は1枚でも高価買取の対象としています（2026年12月26日確認）。<strong>ウリエル</strong>は着物買取の専用ページがあります。<strong>ティファナ</strong>は洋服や雑貨も扱う総合リサイクルショップです。<strong>RECLO</strong>は、着物の受付を公式サイトで確認できません。
             </p>
           </div>
 
@@ -1016,10 +1016,10 @@ export default function RankingPage() {
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">要確認</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-gray-400">-</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">無料</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-[#c9a76c] font-bold">条件あり</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">要確認</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-center text-[#c9a76c] font-bold">要確認</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
@@ -1083,9 +1083,9 @@ export default function RankingPage() {
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高（高級品限定）</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">人間国宝・有名作家・ブランド</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">普段着は買取対象外の場合あり</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">確認できず</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">公式に記載なし</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">着物の受付を公式で確認できず</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
@@ -1163,8 +1163,8 @@ export default function RankingPage() {
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">到着後1〜3日</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">承諾後3〜5営業日で振込</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">確認できず（メンテナンス中）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">確認できず</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-red-400">&times;</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
@@ -1273,7 +1273,7 @@ export default function RankingPage() {
             </h3>
             <div className="bg-[#fdf2f6] rounded-xl p-5">
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
-                「大島紬や人間国宝の作品など、価値の高い着物を適正価格で売りたい」という場合、<strong>RECLO</strong>は公式サイトで着物買取の受付を確認できません（当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月10日時点では買取サイトがメンテナンス中で内容を確認できません）。価値の高い着物は、着物の取扱を公式サイトで確認できる業者に相談してください。
+                「大島紬や人間国宝の作品など、価値の高い着物を適正価格で売りたい」という場合、<strong>RECLO</strong>は公式サイトで着物買取の受付を確認できません（当サイトが2026年7月に確認した時点では、公式サイトに着物買取の受付ページがありませんでした。2026年12月26日時点でも買取サイトはメンテナンス中で内容を確認できません）。価値の高い着物は、着物の取扱を公式サイトで確認できる業者に相談してください。
               </p>
               <ul className="space-y-1.5 text-sm text-gray-700 mb-3">
                 <li className="flex items-start gap-2">
@@ -1294,7 +1294,7 @@ export default function RankingPage() {
                 </li>
               </ul>
               <p className="text-xs text-gray-500">
-                普段着用の着物や状態の悪い着物は買取対象外になる場合があります。事前にLINE査定で確認するのがおすすめです。
+                普段着用の着物や状態の悪い着物は買取対象外になる場合があります。事前に電話などで確認してください。
               </p>
             </div>
           </div>
@@ -1425,7 +1425,7 @@ export default function RankingPage() {
                 <span className="inline-flex items-center justify-center w-8 h-8 bg-[#c9a76c] text-white rounded-full text-sm font-bold shrink-0">1</span>
                 <div>
                   <p className="text-sm font-bold text-gray-900 mb-1">Webまたは電話で申し込み・梱包キット到着</p>
-                  <p className="text-sm text-gray-700 leading-relaxed">公式サイトまたは電話で宅配買取を申し込みます。多くの業者では無料の梱包キット（段ボール・緩衝材・伝票など）を送ってくれます。RECLOの場合はLINEで事前に簡易査定を受けることもできます。</p>
+                  <p className="text-sm text-gray-700 leading-relaxed">公式サイトまたは電話で宅配買取を申し込みます。多くの業者では無料の梱包キット（段ボール・緩衝材・伝票など）を送ってくれます。たんす屋のように、送る前にLINEで簡易査定を受けられる業者もあります。</p>
                 </div>
               </div>
               <div className="flex gap-4 items-start">
@@ -1615,7 +1615,7 @@ export default function RankingPage() {
                 </tr>
                 <tr className="hover:bg-[#faf8f5]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">RECLO</td>
-                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高級着物・作家物を適正価格で売りたい</td>
+                  <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">着物以外のブランド品を売りたい（着物の受付は要確認）</td>
                 </tr>
                 <tr className="hover:bg-[#faf8f5]">
                   <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
@@ -1634,7 +1634,7 @@ export default function RankingPage() {
               着物買取で最も大切なのは、<strong>複数の業者に査定を依頼して比較すること</strong>です。同じ着物でも業者によって査定額が数千円〜数万円変わることは珍しくありません。
             </p>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-              迷ったら、まずは<strong>買取大吉</strong>で着物専門の査定員に見てもらい、並行して<strong>ヒカカク！</strong>で複数社の査定額を比較するのがおすすめです。高級着物であれば<strong>RECLO</strong>にも査定を依頼してみてください。
+              迷ったら、店舗数が多い<strong>買取大吉</strong>で見てもらい、並行して<strong>ヒカカク！</strong>で複数社の査定額を比べてください。作家物や証紙付きの着物は、着物の取扱を公式サイトで確認できる業者を2社以上選ぶと比べやすくなります。
             </p>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed">
               いずれの業者も査定は無料です。大切な着物を納得のいく価格で手放すために、ぜひ複数社の査定を活用してください。

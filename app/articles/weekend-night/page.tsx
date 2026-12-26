@@ -29,7 +29,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 夜間・土日対応の業者まとめ｜平日忙しい方向け",
   description: "土日・夜間に着物買取を利用したい方向け。各社の営業時間・休日対応を比較。",
-  datePublished: "2026-05-17", dateModified: "2026-12-13",
+  datePublished: "2026-05-17", dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/weekend-night/" },
@@ -59,7 +59,7 @@ export default function WeekendNightPage() {
           <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
             「平日は仕事で着物買取を利用できない」という方に向けて、土日・祝日・夜間に対応した着物買取業者をまとめました。ライフスタイルに合わせた最適な売却方法をご提案します。
           </p>
-          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月13日</p>
+          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月26日</p>
         </div></div>
       </section>
 
@@ -218,7 +218,7 @@ export default function WeekendNightPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">LINE査定（一部業者）</h3>
-              <p className="text-sm leading-relaxed text-gray-700">ウリエルや買取大吉は、LINEで写真を送るだけの事前査定にも対応しています。<Link href="/articles/line-appraisal/" className="text-[#6b4c8a] hover:underline">LINE査定の詳しいガイド</Link>も参考にしてください。</p>
+              <p className="text-sm leading-relaxed text-gray-700">写真を送って概算を聞けるLINE査定は、たんす屋が着物を対象に、おたからやが品物の種類を限定せずに案内しています（2026年12月26日に公式サイトで確認）。おたからやは夜間も受け付け、19時以降の分は翌日9時以降に返信します。<Link href="/articles/line-appraisal/" className="text-[#6b4c8a] hover:underline">LINE査定の詳しいガイド</Link>も参考にしてください。</p>
             </div>
           </div>
         </div>
@@ -286,7 +286,7 @@ export default function WeekendNightPage() {
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">子育て中で時間が取れない方</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 <strong>おすすめ：</strong>出張買取（自宅査定）+ LINE査定で事前確認<br />
-                子どもがいても自宅で査定を受けられる出張買取が便利。事前にLINE査定で相場を確認しておけば、出張時の査定がスムーズに進みます。ウリエルの女性査定員なら、お子さんがいても安心です。
+                子どもがいても自宅で査定を受けられる出張買取が便利。LINE査定に対応している業者なら、訪問の前に金額の目安を聞けます。女性の査定員を希望する場合は、指名できるかを予約時に確認してください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

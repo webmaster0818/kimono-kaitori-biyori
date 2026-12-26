@@ -571,7 +571,7 @@ export default function BulkAppraisalPage() {
               <p className="text-xs text-gray-600">買取大吉・ウリエルなどおすすめ5社を比較。</p>
             </Link>
             <Link href="/articles/line-appraisal/" className="card hover:border-[#6b4c8a] transition-colors group block">
-              <h3 className="font-bold text-[#6b4c8a] group-hover:text-[#5a3d75] mb-2 text-sm">LINE査定おすすめ業者</h3>
+              <h3 className="font-bold text-[#6b4c8a] group-hover:text-[#5a3d75] mb-2 text-sm">LINE査定ができる業者</h3>
               <p className="text-xs text-gray-600">スマホで簡単に着物の価値がわかるLINE査定を紹介。</p>
             </Link>
             <Link href="/articles/sell-high-tips/" className="card hover:border-[#6b4c8a] transition-colors group block">

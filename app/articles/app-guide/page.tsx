@@ -18,18 +18,18 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "着物をスマホアプリだけで売ることは可能ですか？", answer: "はい、可能です。メルカリやラクマなどのフリマアプリを使えば、スマホで写真を撮影・出品・購入者とのやり取り・発送手続きまですべて完結できます。また、RECLOのオンライン査定もスマホで写真を送るだけで概算査定額がわかるため、宅配買取の申し込みまでスマホで完結します。" },
+  { question: "着物をスマホアプリだけで売ることは可能ですか？", answer: "はい、可能です。メルカリやラクマなどのフリマアプリを使えば、スマホで写真を撮影・出品・購入者とのやり取り・発送手続きまですべて完結できます。買取業者に売る場合は、着物の写真をLINEで送ると簡易査定を受けられる業者があります（たんす屋。2026年12月26日に公式サイトで確認）。" },
   { question: "着物の出品に最適なフリマアプリはどれですか？", answer: "カジュアルな着物や普段着はメルカリがおすすめです。ユーザー数が多く、若い世代を中心に着物を気軽に楽しみたい方からの需要があります。高級着物や作家物はヤフオクの方が高値がつきやすい傾向があります。オークション形式でコレクター同士が競り合うため、価格が上がりやすい傾向にあります。" },
   { question: "フリマアプリで着物を売る際の手数料はいくらですか？", answer: "メルカリは販売価格の10%、ヤフオクは落札価格の10%（Yahoo!プレミアム会員は8.8%）、ラクマは販売価格の6%が手数料として差し引かれます。これに加えて送料（出品者負担の場合）もかかります。着物1枚の場合、送料は700円〜1,200円程度です。" },
   { question: "買取業者のアプリやオンライン査定と、フリマアプリはどちらがお得ですか？", answer: "フリマアプリは買取業者より高く売れる可能性がありますが、手数料・送料・手間を考慮する必要があります。例えば5,000円で売れた着物は、手数料500円+送料1,000円で実質受取額は3,500円。一方、買取業者なら手数料・送料無料で3,000円〜4,000円の査定額がつく場合もあります。高額着物ほどフリマアプリが有利、安価な着物ほど買取業者が効率的です。" },
-  { question: "着物買取で使えるLINE査定はどの業者が対応していますか？", answer: "ウリエルや買取大吉がLINE査定に対応しています。LINEで着物の写真を送るだけで概算査定額を教えてもらえるため、出品前の参考価格を知るのに便利です。LINE査定は無料で、査定後に買取を断ることも自由です。詳しくは当サイトのLINE査定ガイドもご覧ください。" },
+  { question: "着物買取で使えるLINE査定はどの業者が対応していますか？", answer: "たんす屋が、着物の写真による簡易査定を公式サイトで案内しています。おたからやは、品物の種類を限定せずLINE査定を受け付けています（いずれも2026年12月26日確認）。買取大吉の公式サイトにはLINE査定の案内がなく、ウリエルは店舗買取のページにだけ案内があります。詳しくは当サイトのLINE査定ガイドをご覧ください。" },
 ];
 
 const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取アプリおすすめ比較｜スマホで完結する売り方ガイド",
   description: "スマホで着物を売る方法をガイド。フリマアプリと買取業者アプリの比較も。",
-  datePublished: "2026-05-17", dateModified: "2026-12-18",
+  datePublished: "2026-05-17", dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/app-guide/" },
@@ -59,7 +59,7 @@ export default function AppGuidePage() {
           <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
             「スマホだけで着物を売りたい」という方に向けて、フリマアプリ（メルカリ・ヤフオク・ラクマ）と買取業者のオンライン査定を比較。それぞれのメリット・デメリット、手数料、使い方のコツを解説します。
           </p>
-          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月18日</p>
+          <p className="mt-3 text-xs text-gray-400">最終更新：2026年12月26日</p>
         </div></div>
       </section>
 
@@ -139,8 +139,8 @@ export default function AppGuidePage() {
               <p className="text-sm leading-relaxed text-gray-700">ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中です（2026年12月18日確認）。着物の写真査定に使う前に、公式で受付の有無をご確認ください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル・買取大吉：LINE査定</h3>
-              <p className="text-sm leading-relaxed text-gray-700">LINEの公式アカウントに着物の写真を送ると、査定員が概算査定額を返信してくれます。普段使い慣れたLINEアプリで手軽に利用でき、追加の写真リクエストや質問のやり取りもスムーズです。<Link href="/articles/line-appraisal/" className="text-[#6b4c8a] hover:underline">LINE査定ガイド</Link>も参考に。</p>
+              <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">たんす屋・おたからや：LINE査定</h3>
+              <p className="text-sm leading-relaxed text-gray-700">公式サイトでLINE査定を案内しています（2026年12月26日確認）。写真を送ると概算の金額が分かり、最終の金額は実物を見て決まります。対応していない業者もあるため、<Link href="/articles/line-appraisal/" className="text-[#6b4c8a] hover:underline">LINE査定ガイド</Link>で確認してください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ヒカカク：一括Web査定</h3>
@@ -183,9 +183,9 @@ export default function AppGuidePage() {
 
           <div className="space-y-4">
             {[
-              { rank: "第1位", name: "買取大吉", color: "#c9a76c", desc: "LINE査定対応。全国2,700店舗以上で持ち込み・出張に対応（宅配買取は非対応）。スマホで相場を確認してから来店もOK。", app: "LINE査定・Web申込" },
-              { rank: "第2位", name: "ウリエル", color: "#6b4c8a", desc: "LINE査定対応。着物専門の査定員がLINEで丁寧に査定。出張買取も全国対応で、スマホ査定→出張買取の流れがスムーズ。", app: "LINE査定・Web申込" },
-              { rank: "第3位", name: "RECLO（リクロ）", color: "#6b4c8a", desc: "ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。", app: "写真査定・Web申込（24時間）" },
+              { rank: "第1位", name: "買取大吉", color: "#c9a76c", desc: "全国2,700店舗以上で持ち込み・出張に対応（宅配買取は非対応）。LINE査定の案内は公式サイトで確認できませんでした（2026年12月26日確認）。", app: "Web・電話で申込" },
+              { rank: "第2位", name: "ウリエル", color: "#6b4c8a", desc: "出張買取が中心で、着物買取の対応エリアは17都府県。着物買取のページにLINE査定の案内はなく、店舗買取のページにだけボタンがあります（2026年12月26日確認）。", app: "Web・電話で申込" },
+              { rank: "第3位", name: "RECLO（リクロ）", color: "#6b4c8a", desc: "ブランド品の買取が中心で、着物の受付は公式で確認できていません（2026年7月確認時点で着物買取の受付ページなし）。買取サイトはメンテナンス中で（2026年12月11日確認）、宅配買取は同じ運営会社のBRAND OFF買取サイトでの申込みが案内されています。", app: "着物の受付を公式で確認できず" },
               { rank: "第4位", name: "ティファナ", color: "#6b4c8a", desc: "Web申込対応。スマホからの出張買取・宅配買取申し込みが可能。着物以外もまとめて対応。", app: "Web申込" },
               { rank: "第5位", name: "ヒカカク", color: "#6b4c8a", desc: "スマホブラウザで一括査定。アプリ不要で複数業者の見積もりを一度に取得可能。相場把握に最適。", app: "Web一括査定（24時間）" },
             ].map((item, i) => (

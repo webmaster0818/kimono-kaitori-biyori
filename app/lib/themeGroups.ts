@@ -137,7 +137,7 @@ export const themeGroups: { name: string; items: ThemeItem[] }[] = [
       },
       {
         "href": "/articles/line-appraisal/",
-        "title": "着物のLINE査定おすすめ業者3選 スマホで簡単に価値がわかる"
+        "title": "着物のLINE査定ができる業者 公式で確認した受付時間"
       },
       {
         "href": "/articles/photo-appraisal/",
