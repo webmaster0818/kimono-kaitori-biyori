@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "電話1本で着物の概算買取額がわかる。電話査定対応業者3社と利用の流れを解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -277,7 +277,7 @@ export default function PhoneAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,700店舗以上を展開する大手買取専門店。電話での概算査定に対応しており、着物の種類・状態・証紙の有無を伝えるだけで大まかな買取金額を教えてもらえます。着物専門の査定員が電話対応するため、伝統工芸品や作家物についても的確な回答が期待できます。電話査定後に出張買取を依頼する場合、最短当日の訪問も可能です。電話受付時間は10:00〜19:00で、土日祝日も対応しています。
+                全国2,700店舗以上を展開する大手買取専門店。電話での概算査定に対応しており、着物の種類・状態・証紙の有無を伝えるだけで大まかな買取金額を教えてもらえます。公式サイトは「まずはお電話で無料査定」と案内しています（2026年12月27日確認）。誰が電話で査定するか、出張の最短日は公式の着物のページに記載がないため、電話で確認してください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -286,7 +286,7 @@ export default function PhoneAppraisalPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">受付時間</p>
-                  <p className="font-semibold">10:00〜19:00</p>
+                  <p className="font-semibold">24時間（年末年始除く）</p>
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">通話料</p>
@@ -294,7 +294,7 @@ export default function PhoneAppraisalPage() {
                 </div>
                 <div className="bg-[#faf8f5] rounded-lg p-3">
                   <p className="text-gray-500 mb-1">買取方法</p>
-                  <p className="font-semibold">持込・出張・宅配</p>
+                  <p className="font-semibold">持込・出張・催事</p>
                 </div>
               </div>
             </div>

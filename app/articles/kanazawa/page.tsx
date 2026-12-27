@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "金沢・石川県で着物を高く売るためのおすすめ買取業者5選。加賀友禅の買取相場も解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -568,7 +568,7 @@ export default function KanazawaPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：着物専門の査定員に依頼する</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                加賀友禅や牛首紬の価値を正しく評価できるのは着物専門の査定員だけです。総合リサイクルショップでは伝統工芸品の価値が見逃されることが多いため、買取大吉やウリエルなど専門知識を持つ業者に依頼することをおすすめします。
+                加賀友禅や牛首紬は、作家や織元によって価値が大きく変わります。総合リサイクルショップでは伝統工芸品の価値が見逃されることが多いため、着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

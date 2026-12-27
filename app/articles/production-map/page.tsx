@@ -11,14 +11,14 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "着物の産地はどうやって見分けますか？", answer: "最も確実な方法は証紙を確認することです。産地の組合が発行する証紙には産地名・製法・素材が記載されています。証紙がない場合でも、買取大吉やウリエルなど着物専門の査定員なら生地の質感や織り方から産地を判断できることがあります。" },
+  { question: "着物の産地はどうやって見分けますか？", answer: "最も確実な方法は証紙を確認することです。産地の組合が発行する証紙には産地名・製法・素材が記載されています。証紙がない場合でも、着物に詳しい査定員なら、生地の質感や織り方から産地を判断できることがあります。" },
   { question: "産地によって買取額はどのくらい違いますか？", answer: "産地によって買取額は大きく異なります。例えば同じ紬でも、大島紬（1万円〜15万円）と十日町紬（1,000円〜5,000円）では10倍以上の差があります。重要無形文化財に指定された産地の着物は特に高額になります。" },
   { question: "伝統的工芸品の着物は高く売れますか？", answer: "はい、経済産業大臣が指定する伝統的工芸品の着物は高い価値があります。伝統マーク（伝の字を丸で囲んだマーク）入りの証紙があると、産地と品質が保証され、高額査定が期待できます。" },
   { question: "沖縄の着物は高く売れますか？", answer: "はい、沖縄の着物は非常に高い価値を持つものが多く見られます。宮古上布・久米島紬は重要無形文化財に指定されており、芭蕉布や琉球紅型も高額買取が期待できます。沖縄の伝統織物は生産量が少ないため希少性が高い傾向があります。" },
-  { question: "産地証紙がない場合はどうすればよいですか？", answer: "証紙がなくても買取は可能です。ただし証紙がある場合と比べて査定額は2〜5割程度下がる傾向があります。たとう紙の中やタンスの引き出しに証紙が紛れていないかご確認ください。見つからない場合は、買取大吉やウリエルなど着物専門の業者に査定を依頼することをおすすめします。" },
+  { question: "産地証紙がない場合はどうすればよいですか？", answer: "証紙がなくても買取は可能です。ただし証紙がある場合と比べて査定額は2〜5割程度下がる傾向があります。たとう紙の中やタンスの引き出しに証紙が紛れていないかご確認ください。見つからない場合は、着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。" },
 ];
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物の産地一覧マップ｜全国の有名産地と特徴", description: "全国の着物産地を一覧で解説。有名産地の特徴と買取相場をまとめました。", datePublished: "2026-04-26", dateModified: "2026-04-26", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/production-map/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物の産地一覧マップ｜全国の有名産地と特徴", description: "全国の着物産地を一覧で解説。有名産地の特徴と買取相場をまとめました。", datePublished: "2026-04-26", dateModified: "2026-12-27", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/production-map/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "着物の産地一覧マップ", item: "https://kimonokaitori-biyori.com/articles/production-map/" } ] };
 

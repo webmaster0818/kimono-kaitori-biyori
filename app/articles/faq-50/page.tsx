@@ -47,7 +47,7 @@ const faqCategories = [
     { q: "たとう紙はつけたまま査定に出すべきですか？", a: "はい、たとう紙（畳紙）は着物を保護している証拠でもあります。きれいなたとう紙に入っている着物は保管状態が良いと判断され、プラス評価になることがあります。" },
   ]},
   { category: "その他の疑問", faqs: [
-    { q: "遺品整理で出てきた着物はどうすればよいですか？", a: "まずは買取大吉やウリエルの無料査定に出してください。価値のわからない着物でも、着物専門の査定員が1枚1枚丁寧に鑑定してくれます。枚数が多い場合は出張買取が便利です。" },
+    { q: "遺品整理で出てきた着物はどうすればよいですか？", a: "まずは買取大吉やウリエルの無料査定に出してください。価値のわからない着物でも、そのまま見てもらえます。枚数が多い場合は出張買取が便利です。" },
     { q: "男性の着物も買取してもらえますか？", a: "はい、男性の着物も買取対象です。特に大島紬や結城紬のアンサンブル（着物と羽織のセット）は需要があります。" },
     { q: "着物を寄付する方法はありますか？", a: "はい、NPO法人や着付け教室、国際支援団体などに着物を寄付できます。ただし寄付の前に無料査定で買取額を確認するのがおすすめです。" },
     { q: "着物リメイクと買取、どちらがお得ですか？", a: "高額な着物（大島紬・加賀友禅など）は売却がお得です。値段がつかない着物（シミあり・化繊など）はリメイクで活用するのがおすすめです。まず無料査定でご確認ください。" },
@@ -63,7 +63,7 @@ const faqCategories = [
 const allFaqs = faqCategories.flatMap(c => c.faqs);
 const schemaFaqs = allFaqs.slice(0, 5);
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物買取のよくある質問50選｜総合FAQ", description: "着物買取に関するよくある質問50選。買取相場・査定方法・業者選びの疑問にお答え。", datePublished: "2026-04-26", dateModified: "2026-12-19", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/faq-50/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物買取のよくある質問50選｜総合FAQ", description: "着物買取に関するよくある質問50選。買取相場・査定方法・業者選びの疑問にお答え。", datePublished: "2026-04-26", dateModified: "2026-12-27", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/faq-50/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: schemaFaqs.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "よくある質問50選", item: "https://kimonokaitori-biyori.com/articles/faq-50/" } ] };
 

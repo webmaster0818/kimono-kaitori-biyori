@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "札幌・北海道で着物を高く売るためのおすすめ買取業者4選。宅配・出張買取の対応も充実。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -517,7 +517,7 @@ export default function SapporoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：着物専門の業者を選ぶ</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは着物の価値を見落とされることがあります。買取大吉など着物専門の査定員がいる業者を選ぶことをおすすめします。</p>
+              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは着物の価値を見落とされることがあります。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：複数社で見積もりを比較</h3>

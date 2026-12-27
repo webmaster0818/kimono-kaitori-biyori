@@ -59,7 +59,7 @@ const articleStructuredData = {
   description:
     "結城紬の亀甲別買取相場と高く売るコツを解説。200亀甲以上の希少品は超高額査定も。",
   datePublished: "2026-04-16",
-  dateModified: "2026-11-11",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -1055,7 +1055,7 @@ export default function YukiTsumugiPage() {
                 </h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-2">
-                全国に2,700店舗以上を展開する大手買取チェーン。着物専門の査定員が在籍しており、結城紬の亀甲数や証紙の評価に精通しています。出張買取・宅配買取に対応しており、査定料・キャンセル料が無料です。
+                全国に2,700店舗以上を展開する大手買取チェーン。店舗・出張・催事で着物を買い取っており、査定料・出張料・キャンセル料は無料です（公式に宅配買取の案内はありません）。結城紬は、証紙を添えて査定に出してください。
               </p>
               <ul className="text-sm text-gray-600 space-y-1">
                 <li className="flex items-start gap-2">

@@ -29,7 +29,7 @@ const articleStructuredData = {
   description:
     "買取大吉の着物買取サービスを検証。全国2,700店舗以上の実績、査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。",
   datePublished: "2026-04-15",
-  dateModified: "2026-10-21",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -174,7 +174,7 @@ export default function DaikichiReviewPage() {
             を検証
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            全国2,700店舗以上（公式サイトの表記・2026年12月25日確認）を展開する買取大吉。着物買取においても専門査定員が在籍し、振袖・訪問着・帯・和装小物まで幅広く対応しています。
+            全国2,700店舗以上（公式サイトの表記・2026年12月25日確認）を展開する買取大吉。公式の着物のページでは「作家物から無名のものまで各種着物を買取致します」と案内しています（2026年12月27日確認）。
             本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとに、買取大吉の着物買取サービスを検証します。
           </p>
         </header>
@@ -254,7 +254,7 @@ export default function DaikichiReviewPage() {
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
                     査定員
                   </th>
-                  <td className="px-4 py-3">着物専門の査定員が在籍</td>
+                  <td className="px-4 py-3">「知識豊富なプロの鑑定士が多数在籍」（公式の表記。着物専門かどうかの記載はなし）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0]">
                   <th className="bg-[#faf8f5] text-left px-4 py-3 font-medium text-gray-700">
@@ -287,8 +287,8 @@ export default function DaikichiReviewPage() {
           <p className="mt-4 text-gray-600 leading-relaxed">
             買取大吉は、株式会社エンパワーが運営する大手買取チェーンです。フランチャイズ展開により全国2,700店舗以上を有し、
             着物をはじめ、ブランド品・貴金属・切手・骨董品など幅広いジャンルの買取を行っています。
-            着物買取では専門の査定員が在籍しており、証紙や落款の確認、生地の状態チェックなど
-            専門的な視点で適正な査定を行ってくれる点が特徴です。
+            公式の着物のページは「知識豊富なプロの鑑定士が多数在籍」と案内していますが、着物専門の査定員がいるという記載は見つかりませんでした（2026年12月27日確認）。
+            作家物や産地物は、来店前に電話で相談してください。
           </p>
         </section>
 
@@ -427,7 +427,7 @@ export default function DaikichiReviewPage() {
                   査定
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  専門の査定員が着物の状態、産地、技法、証紙の有無などを確認し、
+                  査定員が着物の状態や証紙の有無などを確認し、
                   一点一点丁寧に査定します。査定にかかる時間は点数にもよりますが、
                   5〜10点で30分〜1時間程度が目安です。
                 </p>
@@ -713,7 +713,7 @@ export default function DaikichiReviewPage() {
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               買取大吉は、全国2,700店舗以上の圧倒的なネットワークと、店舗・出張・催事の3つの買取方法に対応する
-              総合力の高い買取業者です。着物専門の査定員が在籍しており、振袖・訪問着・帯・和装小物まで幅広く対応。
+              総合力の高い買取業者です。着物は、作家物から無名のものまで買い取ると公式に案内しています。
               手数料がすべて無料なので、初めて着物を売る方でも安心して利用できます。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">

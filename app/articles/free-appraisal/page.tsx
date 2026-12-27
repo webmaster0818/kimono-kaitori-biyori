@@ -55,7 +55,7 @@ const articleStructuredData = {
   description:
     "着物の無料査定ができるおすすめ業者5選。査定だけでもOK・キャンセル無料の業者を厳選。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-20",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -285,7 +285,7 @@ export default function FreeAppraisalPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                全国2,700店舗以上を展開。出張査定・持ち込み査定に対応し、査定は無料です（宅配買取は非対応）。査定だけでもOKで、キャンセル料もかかりません。着物専門の査定員が正確な価値を鑑定します。
+                全国2,700店舗以上を展開。出張査定・持ち込み査定に対応し、査定は無料です（宅配買取は非対応）。査定だけでもOKで、キャンセル料もかかりません。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">

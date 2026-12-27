@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "紬の着物は高く売れますか？", answer: "はい、紬は着物の中でも特に人気が高く、高額買取が期待できるジャンルです。特に大島紬・結城紬は需要が安定しており、証紙付きであれば数万円〜数十万円の買取が可能です。買取大吉やウリエルなど着物専門の査定員に見てもらってください。" },
+  { question: "紬の着物は高く売れますか？", answer: "はい、紬は着物の中でも特に人気が高く、高額買取が期待できるジャンルです。特に大島紬・結城紬は需要が安定しており、証紙付きであれば数万円〜数十万円の買取が可能です。着物に詳しい人が査定するかを、申し込む前に業者へ確認してください。" },
   { question: "大島紬と結城紬、どちらが高く売れますか？", answer: "一般的に、重要無形文化財に指定されている本場結城紬の方が希少性が高く、買取相場も高めです。ただし大島紬でも12マルキ以上の細かい絣模様のものは非常に高額になります。いずれも証紙の有無が査定額を大きく左右します。" },
   { question: "紬の証紙がない場合、査定額は下がりますか？", answer: "はい、証紙がないと産地や製法の証明が難しくなるため、査定額は2〜5割程度下がる傾向があります。ただし、経験豊富な査定員なら生地の質感や織り方から産地を判断できる場合もあります。買取大吉やウリエルなど専門業者に査定を依頼することをおすすめします。" },
   { question: "機械織りの紬でも売れますか？", answer: "はい、機械織りでも売れます。ただし手織りに比べると買取額は低くなります。大島紬の場合、手織りは「手織り」の証紙、機械織りは「織機」の証紙で区別されます。機械織りでも正絹で状態が良ければ数千円〜数万円の値がつきます。" },
@@ -29,7 +29,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "紬の種類と買取相場まとめ｜大島紬・結城紬・塩沢紬・牛首紬",
   description: "紬の種類と買取相場を解説。大島紬・結城紬・塩沢紬・牛首紬の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-12-17",
+  datePublished: "2026-04-26", dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/tsumugi-types/" },
@@ -252,7 +252,7 @@ export default function TsumugiTypesPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ2：着物専門の業者に依頼する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">紬は種類によって価値が大きく異なります。買取大吉やウリエルなど着物専門の査定員がいる業者なら、マルキ数や織り方の違いを正確に評価してくれます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">紬は種類によって価値が大きく異なります。マルキ数や織り方の違いは査定額に影響するため、証紙を添えて、着物に詳しい人が査定するかを申し込む前に確認してください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：複数社で比較する</h3>

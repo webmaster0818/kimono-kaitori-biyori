@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "東京都内で着物を高く売るためのおすすめ買取業者5選。持ち込み・出張・宅配の対応状況を比較。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -654,7 +654,7 @@ export default function TokyoPage() {
                 コツ2：着物専門の査定員がいる業者を選ぶ
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                総合リサイクルショップよりも、着物の専門知識を持つ査定員がいる業者の方が適正価格で買い取ってくれます。買取大吉やウリエルは着物専門の査定員が対応するため、作家物やブランド品の価値を見逃しません。
+                総合リサイクルショップよりも、着物の専門知識を持つ査定員がいる業者の方が適正価格で買い取ってくれます。ウリエルは公式サイトで「着物の専門知識をもつ査定士が在籍しております」と案内しています（2026年12月27日確認）。ほかの業者は、申し込む前に確認してください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

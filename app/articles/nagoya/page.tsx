@@ -32,7 +32,7 @@ const faqs = [
   {
     question: "有松絞りの着物は名古屋で高く売れますか？",
     answer:
-      "有松絞り（有松鳴海絞り）は名古屋の伝統工芸品であり、地元の買取業者は価値をよく理解しています。本藍染めの有松絞りであれば3万円〜15万円程度の買取相場が見込めます。証紙（伝統工芸品証紙）があればさらに高額査定が期待できます。買取大吉やウリエルなど着物専門の査定員がいる業者に依頼することをおすすめします。",
+      "有松絞り（有松鳴海絞り）は名古屋の伝統工芸品であり、地元の買取業者は価値をよく理解しています。本藍染めの有松絞りであれば3万円〜15万円程度の買取相場が見込めます。証紙（伝統工芸品証紙）があればさらに高額査定が期待できます。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。",
   },
   {
     question: "名古屋帯の買取相場はどのくらいですか？",
@@ -58,7 +58,7 @@ const articleStructuredData = {
   description:
     "名古屋・愛知県で着物を高く売るためのおすすめ買取業者5選。有松絞り・名古屋帯の買取相場も。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -546,7 +546,7 @@ export default function NagoyaPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の業者を選ぶ</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは有松絞りや名古屋帯の価値を見落とされることがあります。買取大吉やウリエルなど、着物専門の査定員がいる業者を選ぶことをおすすめします。</p>
+              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップでは有松絞りや名古屋帯の価値を見落とされることがあります。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：複数社で見積もりを比較</h3>

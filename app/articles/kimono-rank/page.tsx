@@ -18,7 +18,7 @@ const faqs = [
   { question: "江戸小紋は他の小紋より格が高いですか？", answer: "はい、江戸小紋は小紋の中で特別な位置にあります。特に「三役」と呼ばれる鮫・角通し・行儀の柄は一つ紋を入れることで準礼装としても着用可能。一般的な小紋がカジュアルなのに対し、江戸小紋はセミフォーマルにも対応できます。" },
 ];
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物の格付け一覧｜留袖→訪問着→付け下げ→小紋→紬の順位", description: "着物の格付けを一覧で解説。各着物の特徴と買取相場をまとめました。", datePublished: "2026-04-26", dateModified: "2026-04-26", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/kimono-rank/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "着物の格付け一覧｜留袖→訪問着→付け下げ→小紋→紬の順位", description: "着物の格付けを一覧で解説。各着物の特徴と買取相場をまとめました。", datePublished: "2026-04-26", dateModified: "2026-12-27", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/kimono-rank/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "着物の格付け一覧", item: "https://kimonokaitori-biyori.com/articles/kimono-rank/" } ] };
 
@@ -112,7 +112,7 @@ export default function KimonoRankPage() {
         <div className="space-y-4 text-sm md:text-base leading-relaxed">
           <p>意外に思われるかもしれませんが、<strong>着物の格の高さと買取額は必ずしも一致しません</strong>。最も格の高い黒留袖の買取相場は3,000円〜3万円と控えめです。これは黒留袖の着用機会が限られ、中古市場での需要が少ないためです。</p>
           <p>一方、格はカジュアルな紬でも、大島紬（1万円〜15万円）や結城紬（3万円〜20万円以上）は非常に高額。産地・作家・技法による希少性が買取額を左右します。</p>
-          <p>訪問着や振袖はフォーマルシーンでの需要が安定しており、比較的高い買取額が期待できます。買取大吉やウリエルなど着物専門の査定員なら、格だけでなく総合的に着物の価値を正しく評価してくれます。</p>
+          <p>訪問着や振袖はフォーマルシーンでの需要が安定しており、比較的高い買取額が期待できます。格だけで決まるわけではなく、素材・状態・作家なども見られます。</p>
         </div>
       </div></section>
 

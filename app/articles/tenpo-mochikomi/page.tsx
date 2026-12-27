@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取の店舗持ち込みガイド｜おすすめ業者5選とやり方・当日の流れ【2026年】",
   description: "着物の店舗持ち込み買取の総合ガイド。おすすめ業者5選と持ち込みのやり方・当日の流れ・必要な持ち物も解説。",
-  datePublished: "2026-05-17", dateModified: "2026-07-19",
+  datePublished: "2026-05-17", dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/tenpo-mochikomi/" },
@@ -144,7 +144,7 @@ export default function TenpoMochikomiPage() {
                 <span className="bg-[#c9a76c] text-white text-xs font-bold px-3 py-1 rounded-full">第1位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">買取大吉</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国2,700店舗以上を展開し、持ち込み買取に最も強い業者です。予約不要で持ち込みでき、混雑状況にもよりますが最短30分で査定・現金受け取りまで完了します。新宿・池袋・銀座・大阪梅田・名古屋栄・博多など主要エリアの駅近くに店舗があり、アクセスも良好。着物専門の査定員が在籍しており、伝統工芸品や作家物も適正価格で査定してくれます。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">全国2,700店舗以上を展開し、持ち込み買取に最も強い業者です。予約不要で持ち込みでき、混雑状況にもよりますが最短30分で査定・現金受け取りまで完了します。新宿・池袋・銀座・大阪梅田・名古屋栄・博多など主要エリアの駅近くに店舗があり、アクセスも良好。公式の着物のページは、作家物から無名のものまで買い取ると案内しています。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">予約</p><p className="font-semibold text-green-600">不要</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">全国店舗数</p><p className="font-semibold">2,700店舗以上</p></div>
@@ -312,7 +312,7 @@ export default function TenpoMochikomiPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の査定員がいる店舗を選ぶ</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総合リサイクルショップより着物専門店の方が適正価格がつきます。買取大吉には着物専門の査定員がいます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">着物に詳しい人が査定するかどうかで、金額が変わることがあります。持ち込む前に電話で確認してください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：帯・小物もセットで持ち込む</h3>

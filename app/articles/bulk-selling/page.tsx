@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "遺品整理で出てきた着物の価値がわからないのですが？",
     answer:
-      "価値がわからなくても問題ありません。着物専門の査定員が1枚1枚鑑定してくれます。買取大吉やウリエルは遺品整理にも対応しており、着物以外の和装小物や帯もまとめて査定可能です。",
+      "価値がわからなくても問題ありません。査定では1枚ずつ状態や種類を見てもらえます。買取大吉やウリエルは遺品整理にも対応しており、着物以外の和装小物や帯もまとめて査定可能です。",
   },
   {
     question: "値段がつかない着物が混ざっていても大丈夫ですか？",
@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "着物を大量にまとめて売りたい方向けガイド。高額査定のポイントとおすすめ業者を紹介。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/bulk-selling/" },

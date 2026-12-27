@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "着物を最高額で売るための一括査定サービスの活用法を解説。複数業者の比較で損をしない売り方。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -461,7 +461,7 @@ export default function BulkAppraisalPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：着物専門業者を必ず含める</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総合買取店だけでなく、買取大吉やウリエルのような着物専門の査定員がいる業者を必ず比較対象に含めてください。専門業者の方が着物の価値を正しく評価できます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">総合買取店だけでなく、着物に詳しい人が査定する業者も比較に入れてください。誰が査定するかは、申し込む前に確認できます。</p>
             </div>
           </div>
         </div>

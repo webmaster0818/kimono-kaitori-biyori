@@ -21,14 +21,14 @@ const faqs = [
   { question: "加賀友禅と京友禅の違いは何ですか？", answer: "加賀友禅は「加賀五彩」と呼ばれる藍・臙脂・草・黄土・古代紫の5色を基調とし、写実的な草花模様と「虫食い」表現が特徴です。京友禅は華やかで多彩な色使いと金銀箔・刺繍を組み合わせた豪華な仕上がりが特徴。加賀友禅は「ぼかし」、京友禅は「はんなり」と表現されます。" },
   { question: "手描き友禅と型友禅はどう見分けますか？", answer: "手描き友禅は裏面にも色が染みており、線が微妙に不均一で温かみがあります。型友禅は裏面の色が薄く、柄のリピート（繰り返し）が見られます。また、手描きには作家の落款（サイン）が入っていることが多く見られます。" },
   { question: "友禅の落款はどこにありますか？", answer: "友禅の落款（作家のサイン）は一般的に着物の裾裏（おくみ下部）や衿裏に入っています。小さな朱印のような形状が多く見られます。落款があると作家が特定でき、高額査定につながります。" },
-  { question: "友禅の着物を高く売るコツは？", answer: "証紙・落款を必ず確認して一緒に査定に出す、手描きか型友禅かを把握する、買取大吉やウリエルなど着物専門の業者に依頼する、複数社で比較する、の4つが重要です。" },
+  { question: "友禅の着物を高く売るコツは？", answer: "証紙・落款を必ず確認して一緒に査定に出す、手描きか型友禅かを把握する、着物に詳しい人が査定する業者に依頼する、複数社で比較する、の4つが重要です。" },
 ];
 
 const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "友禅の種類と買取相場｜加賀友禅・京友禅・東京友禅の違い",
   description: "友禅染めの種類と買取相場を解説。加賀友禅・京友禅・東京友禅の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-12-25",
+  datePublished: "2026-04-26", dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/yuzen-types/" },
@@ -318,7 +318,7 @@ export default function YuzenTypesPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の業者に依頼する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">友禅は種類によって価値が大きく異なります。買取大吉やウリエルなど着物専門の査定員がいる業者なら、手描きか型友禅かの判別も正確に行ってくれます。</p>
+              <p className="text-sm leading-relaxed text-gray-700">友禅は種類によって価値が大きく異なります。手描きか型友禅かは査定額に影響するため、落款や証紙を添えて、着物に詳しい人が査定するかを申し込む前に確認してください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：複数社で見積もりを比較</h3>

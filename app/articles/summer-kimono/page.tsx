@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const faqs = [
   { question: "夏着物の売り時はいつですか？", answer: "夏着物の売り時は春先（3〜5月）がベストです。買取業者は夏に向けて在庫を確保するため、春先に査定額が高くなる傾向があります。シーズンオフ（秋〜冬）に売ると査定額が下がる可能性がありますが、買取大吉やウリエルは年間を通じて適正価格で買取しています。" },
   { question: "絽と紗の違いは何ですか？", answer: "絽（ろ）は等間隔に横に透け目が入った織物で、フォーマルからカジュアルまで幅広く使えます。紗（しゃ）はより透け感が強い織物で、主にカジュアル〜セミフォーマルに使います。絽の方がフォーマル度が高く、買取相場もやや高めです。" },
-  { question: "宮古上布はどのくらいで売れますか？", answer: "宮古上布は重要無形文化財に指定されている沖縄の最高級麻織物です。証紙付きの宮古上布であれば5万円〜30万円以上の買取が期待できます。非常に希少な織物のため、買取大吉やウリエルなど着物専門の査定員に見てもらうことをおすすめします。" },
+  { question: "宮古上布はどのくらいで売れますか？", answer: "宮古上布は重要無形文化財に指定されている沖縄の最高級麻織物です。証紙付きの宮古上布であれば5万円〜30万円以上の買取が期待できます。非常に希少な織物のため、着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。" },
   { question: "麻の着物は買取してもらえますか？", answer: "はい、麻の着物も買取対象です。一般的な麻着物で1,000円〜5,000円、越後上布・宮古上布などの高級麻着物は数万円〜数十万円の買取が可能です。素材と産地によって買取額が大きく異なります。" },
   { question: "浴衣は買取してもらえますか？", answer: "はい、浴衣も買取対象です。一般的な浴衣は数百円〜3,000円程度ですが、有松絞りや注染（ちゅうせん）の浴衣は3,000円〜3万円の買取が期待できます。ブランド浴衣やデザイナーズ浴衣も需要があります。" },
 ];
@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "夏着物（絽・紗・麻）の買取相場｜シーズンと売り時",
   description: "夏着物の種類と買取相場を解説。絽・紗・麻の特徴と売り時のベストシーズンを紹介。",
-  datePublished: "2026-04-26", dateModified: "2026-04-26",
+  datePublished: "2026-04-26", dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/summer-kimono/" },
@@ -282,7 +282,7 @@ export default function SummerKimonoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の業者に依頼する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">夏着物は種類が多く、素材の判別が難しい分野です。買取大吉やウリエルなど着物専門の査定員に見てもらってください。総合リサイクルショップでは上布の価値を見落とされるリスクがあります。</p>
+              <p className="text-sm leading-relaxed text-gray-700">夏着物は種類が多く、素材の判別が難しい分野です。着物に詳しい人が査定するかを、申し込む前に業者へ確認してください。総合リサイクルショップでは上布の価値を見落とされるリスクがあります。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：夏帯も一緒に出す</h3>

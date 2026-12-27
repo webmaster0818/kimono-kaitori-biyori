@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "絞り染め着物の買取相場｜有松絞り・京鹿の子絞りの価値",
   description: "絞り染め着物の種類と買取相場を解説。有松絞り・京鹿の子絞り・辻が花の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-04-26",
+  datePublished: "2026-04-26", dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/shibori/" },
@@ -246,7 +246,7 @@ export default function ShiboriPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の業者に依頼する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">総絞りや辻が花は非常に高価な着物ですが、専門知識のない業者では適正な評価が難しくなります。買取大吉やウリエルなど着物専門の査定員に依頼することをおすすめします。</p>
+              <p className="text-sm leading-relaxed text-gray-700">総絞りや辻が花は非常に高価な着物ですが、専門知識のない業者では適正な評価が難しくなります。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：複数社で比較する</h3>

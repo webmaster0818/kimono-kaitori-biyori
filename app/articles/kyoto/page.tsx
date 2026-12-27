@@ -45,7 +45,7 @@ const faqs = [
   {
     question: "京都で古い着物や骨董的価値のある着物も売れますか？",
     answer:
-      "はい、京都は骨董市（弘法市・天神市など）も盛んで、アンティーク着物の需要が高い地域です。大正〜昭和初期の着物でも状態が良ければ高値がつく場合があります。買取大吉やウリエルなど着物専門の査定員に見てもらってください。",
+      "はい、京都は骨董市（弘法市・天神市など）も盛んで、アンティーク着物の需要が高い地域です。大正〜昭和初期の着物でも状態が良ければ高値がつく場合があります。着物に詳しい人が査定するかを、申し込む前に業者へ確認してください。",
   },
 ];
 
@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "京都で着物を高く売るためのおすすめ買取業者5選。西陣織・京友禅の買取相場も解説。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -549,7 +549,7 @@ export default function KyotoPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ3：着物専門の業者に依頼する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">京都は着物の質が高い分、専門知識のない業者では適正価格での買取が難しくなります。買取大吉やウリエルなど着物専門の査定員がいる業者を選ぶことをおすすめします。</p>
+              <p className="text-sm leading-relaxed text-gray-700">京都は着物の質が高い分、専門知識のない業者では適正価格での買取が難しくなります。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：高額品は複数社で比較する</h3>

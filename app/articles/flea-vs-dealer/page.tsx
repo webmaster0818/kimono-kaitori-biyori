@@ -49,7 +49,7 @@ const articleStructuredData = {
   headline: "着物はフリマと買取業者どっちが高く売れる？メリット・デメリット比較",
   description: "フリマアプリと買取業者の着物売却方法を比較。手数料、手間、売れやすさの違いを解説。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/flea-vs-dealer/" },
@@ -385,7 +385,7 @@ export default function FleaVsDealerPage() {
           <div className="space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">買取大吉</h3>
-              <p className="text-sm text-gray-700">全国2,700店舗以上。持ち込み・出張・宅配に対応。着物専門の査定員が適正価格を提示。</p>
+              <p className="text-sm text-gray-700">全国2,700店舗以上。持ち込み・出張・催事で買取（公式に宅配買取の案内はありません）。査定料・出張料・キャンセル料は無料。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>

@@ -52,7 +52,7 @@ const faqs = [
   {
     question: "着物の買取にはどのくらい時間がかかりますか？",
     answer:
-      "買取方法によって異なります。店頭持ち込みなら最短30分〜1時間程度で査定が完了し、その場で現金を受け取れます。出張買取は訪問日の調整を含めて2〜3日、査定自体は30分〜1時間程度です。宅配買取は発送から査定完了まで3〜7日程度が目安です。ティファナは最短即日対応が可能です。",
+      "買取方法によって異なります。店頭持ち込みなら最短30分〜1時間程度で査定が完了し、その場で現金を受け取れます。出張買取は訪問日の調整を含めて2〜3日、査定自体は30分〜1時間程度です。宅配買取は発送から査定完了まで3〜7日程度が目安です。ティファナは公式の出張買取ページで「最短30分でご自宅へ」と案内しています（2026年12月27日確認）。",
   },
   {
     question: "帯や和装小物だけでも買い取ってもらえますか？",
@@ -84,7 +84,7 @@ const articleStructuredData = {
   description:
     "着物買取はどこがいい？買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの5社を6つの基準で比較。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -338,7 +338,7 @@ export default function RankingPage() {
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-xl p-5 mb-4">
               <p className="text-sm font-bold text-[#6b4c8a] mb-2">ポイント</p>
               <p className="text-sm text-gray-700 leading-relaxed">
-                今回紹介する5社のうち、特に着物の専門性が高いのは<strong>買取大吉</strong>（着物専門査定員在籍）です（RECLOは着物の受付を公式で確認できていません）。「この着物は価値がありそう」と感じたら、まずこちらに相談してみてください。
+                今回紹介する5社のうち、着物に詳しい査定士がいると公式に書いているのは<strong>ウリエル</strong>です（「着物の専門知識をもつ査定士が在籍しております」）。買取大吉は「知識豊富なプロの鑑定士が多数在籍」とあり、着物専門かどうかの記載はありません（いずれも2026年12月27日確認）。RECLOは着物の受付を公式で確認できていません。
               </p>
             </div>
           </div>
@@ -463,7 +463,7 @@ export default function RankingPage() {
             </div>
             <div className="p-6">
               <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-5">
-                買取大吉は、全国に2,700店舗以上を展開する業界最大級の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。着物・帯・和装小物すべてに対応し、着物専門の査定員が在籍しているため、適正な価格での査定が期待できます。
+                買取大吉は、全国に2,700店舗以上を展開する業界最大級の買取専門店です。当サイトのレビューで公式に確認した買取方法は店舗・出張・催事で、宅配買取には対応していません。公式の着物のページでは、作家物から無名のものまで買い取ると案内しています。着物専門の査定員がいるという記載は見つかりませんでした（2026年12月27日確認）。
               </p>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
@@ -480,7 +480,7 @@ export default function RankingPage() {
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
-                      着物専門の査定員が在籍
+                      「知識豊富なプロの鑑定士が多数在籍」と案内（公式の表記）
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-[#6b4c8a] shrink-0">&#9679;</span>
@@ -497,7 +497,7 @@ export default function RankingPage() {
                     <p className="text-sm font-bold text-green-700 mb-2">メリット</p>
                     <ul className="space-y-1 text-sm text-gray-700">
                       <li>&#9675; 店舗数が多く、近くに店舗が見つかりやすい</li>
-                      <li>&#9675; 着物の専門知識があるため適正査定が期待できる</li>
+                      <li>&#9675; 作家物から無名の着物まで買取の対象</li>
                       <li>&#9675; 3つの買取方法から選べる柔軟さ</li>
                       <li>&#9675; 手数料がすべて無料で安心</li>
                     </ul>
@@ -515,7 +515,7 @@ export default function RankingPage() {
               <div className="bg-[#faf8f5] rounded-xl p-4 mb-4">
                 <p className="text-sm font-bold text-[#c9a76c] mb-1">こんな人におすすめ</p>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  店舗に直接持ち込んで、査定員と相談しながら売りたい方。全国どこにお住まいでも利用しやすく、初めて着物を売る方にも安心です。出張・宅配にも対応しているので、どの買取方法がいいか迷っている方にもおすすめです。
+                  店舗に直接持ち込んで、査定員と相談しながら売りたい方。全国どこにお住まいでも利用しやすく、初めて着物を売る方にも安心です。出張買取と催事買取もあります（宅配買取はありません）。
                 </p>
               </div>
 
@@ -944,9 +944,9 @@ export default function RankingPage() {
                 <tbody>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">高（専門査定員在籍）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">公式に着物専門の記載なし（「プロの鑑定士が多数在籍」）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">着物・帯・和装小物全般</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">産地物・作家物・アンティーク</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店舗が多く持ち込みやすい</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
@@ -1151,14 +1151,14 @@ export default function RankingPage() {
                 <tbody>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">買取大吉</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭:即日 / 出張:2〜3日で訪問</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭は予約不要。出張は予約制で日数の記載なし</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭・出張:即日（宅配買取なし）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ウリエル</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張:最短翌日訪問</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張:即日 / 宅配:3〜5日</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">公式に日数の記載なし</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張：その場で現金（宅配買取なし）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-[#c9a76c] font-bold">&#9651;</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
@@ -1169,8 +1169,8 @@ export default function RankingPage() {
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
                     <td className="border border-[#e8ddd0] px-4 py-3 font-bold text-gray-900">ティファナ</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">最短即日対応</td>
-                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">店頭・出張:即日 / 宅配:2〜4日</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張は「最短30分でご自宅へ」（公式）</td>
+                    <td className="border border-[#e8ddd0] px-4 py-3 text-gray-700">出張：その場で現金 / 宅配：「最短3日でご入金」（公式）</td>
                     <td className="border border-[#e8ddd0] px-4 py-3 text-center text-green-600 font-bold">&#9675;</td>
                   </tr>
                   <tr className="hover:bg-[#faf8f5]">
@@ -1183,7 +1183,7 @@ export default function RankingPage() {
               </table>
             </div>
             <p className="text-sm text-gray-700 leading-relaxed">
-              対応スピードが最も速いのは<strong>ティファナ</strong>と<strong>買取大吉</strong>です。特にティファナは最短即日で出張査定から現金化まで対応可能です。買取大吉も店頭持ち込みなら即日で現金化できます。急ぎでない場合は、ヒカカク！の一括査定でじっくり比較するのがおすすめです。
+              急いで現金にしたい場合は、店舗への持ち込みか出張買取が向いています。<strong>買取大吉</strong>は予約なしで持ち込めて、その場で現金を受け取れます。<strong>ティファナ</strong>は公式に「最短30分でご自宅へ」と案内しており、査定に納得すればその場で現金払いです（対応は東京都・埼玉県・神奈川県・千葉県の一部）。いずれも2026年12月27日に公式サイトで確認しました。急ぎでない場合は、ヒカカク！の一括査定でじっくり比較するのがおすすめです。
             </p>
           </div>
         </section>
