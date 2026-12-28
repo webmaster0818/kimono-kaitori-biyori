@@ -389,7 +389,7 @@ export default function FleaVsDealerPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">ウリエル</h3>
-              <p className="text-sm text-gray-700">出張買取に強い着物専門業者。大量の着物も一括査定OK。女性スタッフの対応を希望できる。</p>
+              <p className="text-sm text-gray-700">着物・骨董品・食器などを扱う買取専門店。出張買取では当日の追加査定に対応し、女性スタッフの対応を事前に希望できると公式で案内（2026年12月28日確認）。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">RECLO（リクロ）</h3>

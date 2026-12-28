@@ -8,14 +8,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "ザ・ゴールドの着物買取｜口コミ・評判を検証",
   description:
-    "ザ・ゴールドの着物買取サービスを検証。全国70店舗以上の直営店展開、着物専門査定員の質、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・作家物の買取を検討中の方必見。",
+    "ザ・ゴールドの着物買取サービスを検証。全国70店舗以上の直営店展開、公式が案内する査定の体制、買取価格の相場、Googleクチコミの実査結果と公開情報、実売データにもとづいてレビュー。振袖・訪問着・帯・作家物の買取を検討中の方必見。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/reviews/the-gold/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "ザ・ゴールドの着物買取｜口コミ・評判を検証",
     description:
-      "ザ・ゴールドの着物買取サービスを検証。直営店展開と着物専門査定の実力を公開情報と実売データにもとづいてレビュー。",
+      "ザ・ゴールドの着物買取サービスを検証。直営店展開と査定の体制を公式サイトの記載と実売データにもとづいてレビュー。",
     url: "https://kimonokaitori-biyori.com/reviews/the-gold/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,7 +27,7 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "ザ・ゴールドの着物買取｜口コミ・評判を検証",
   description:
-    "ザ・ゴールドの着物買取サービスを検証。直営店展開と着物専門査定の実力を公開情報と実売データにもとづいてレビュー。",
+    "ザ・ゴールドの着物買取サービスを検証。直営店展開と査定の体制を公式サイトの記載と実売データにもとづいてレビュー。",
   datePublished: "2026-05-17",
   dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
@@ -118,7 +118,7 @@ const localBusinessStructuredData = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "ザ・ゴールド",
-  "description": "ザ・ゴールドは全国70店舗以上の直営店を展開し、着物専門査定員が在籍する着物買取サービスです。",
+  "description": "ザ・ゴールドは全国70店舗以上の直営店を展開し、着物の出張買取にも対応する買取専門店です。",
 };
 
 export default function TheGoldReviewPage() {
@@ -173,7 +173,7 @@ export default function TheGoldReviewPage() {
             を検証
           </h1>
           <p className="text-gray-600 leading-relaxed">
-            ザ・ゴールドは、株式会社マックスガイが運営する買取専門店で、全国70店舗以上をすべて直営で展開しています。着物買取にも力を入れており、着物の知識を持つ査定員が在籍。テレビCMでも知名度が高く、着物買取業界で確固たるポジションを築いています。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとにザ・ゴールドを検証します。
+            ザ・ゴールドは、株式会社マックスガイが運営する買取専門店で、全国70店舗以上をすべて直営で展開しています。着物は店舗・出張・宅配で受け付け、値段が付かなかった着物・帯も希望があれば無償で引き取ると公式で案内しています。本記事では、公式サイトで確認したサービス内容と、Googleクチコミの評価・件数（確認日つき）をもとにザ・ゴールドを検証します。
           </p>
         </header>
 
@@ -239,7 +239,7 @@ export default function TheGoldReviewPage() {
             ※本ページに記載のサービス情報（買取方法・対応エリア・査定料／出張料／キャンセル料・クーリングオフ）は、公式サイト（the-gold.jp）で2026年7月に確認しています。最新の内容は公式サイトをご確認ください。
           </p>
           <p className="mt-4 text-gray-600 leading-relaxed">
-            ザ・ゴールドは、1962年創業の老舗企業・株式会社マックスガイが運営する買取専門店です。60年以上の歴史を持ち、全国70店舗以上をすべて直営で展開しているのが最大の特徴です。フランチャイズ展開ではないため、全店舗で統一されたサービス品質と査定基準を維持しています。着物買取にも注力しており、着物の知識を持つ専門査定員が各店舗に配置されています。
+            ザ・ゴールドは、1962年創業の老舗企業・株式会社マックスガイが運営する買取専門店です。60年以上の歴史を持ち、全国70店舗以上をすべて直営で展開しているのが最大の特徴です。着物は店舗のほか出張買取でも受け付けています（公式の店舗一覧には「出張買取専門のため持込査定はお受けできません」と書かれた拠点もあるため、持ち込む場合は事前に店舗ごとの対応を確認してください）。
           </p>
         </section>
 
@@ -255,9 +255,9 @@ export default function TheGoldReviewPage() {
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
-              <h3 className="font-bold text-gray-900 mb-2">2. 着物専門の査定力</h3>
+              <h3 className="font-bold text-gray-900 mb-2">2. 公式が案内する査定の体制</h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                ザ・ゴールドは着物買取にも力を入れており、着物の産地・技法・作家に精通した査定員が在籍しています。証紙や落款の確認はもちろん、仕立ての状態や生地の質まで細かく確認する丁寧な査定が特徴です。
+                公式の着物買取ページ（2026年12月28日確認）では「各ジャンル毎に専門チームがあり、専門査定士がしっかり査定する」と案内しており、出張買取では「作家名・産地・証紙・保存状態など、査定金額の根拠までその場でご説明します」としています。査定士の資格や経験年数など、着物について具体的な基準の記載は確認できませんでした。
               </p>
             </div>
             <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
@@ -453,7 +453,7 @@ export default function TheGoldReviewPage() {
               </div>
               <div className="pb-6">
                 <h3 className="font-bold text-gray-900 mb-2">査定</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">着物に詳しい査定員が一点一点丁寧に査定。産地・技法・証紙の確認、生地の状態チェックを行います。</p>
+                <p className="text-sm text-gray-600 leading-relaxed">公式の案内では、専門のスタッフが1点ずつ査定し、作家名・産地・証紙・保存状態など査定金額の根拠をその場で説明します。</p>
               </div>
             </div>
             <div className="flex gap-4">
@@ -577,7 +577,7 @@ export default function TheGoldReviewPage() {
           </h2>
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
-              ザ・ゴールドは、60年以上の歴史を持つ老舗企業が運営する、全店直営の買取専門店です。統一された査定基準による安定した品質、値段がつかない着物の無料引き取りサービス、地域密着の丁寧な接客は他社にない大きな強みです。
+              ザ・ゴールドは、60年以上の歴史を持つ老舗企業が運営する、全店直営の買取専門店です。値段が付かなかった着物・帯を希望に応じて無償で引き取る（公式の着物買取ページ・2026年12月28日確認）点は、処分に困る着物が多い方にとって確かめておきたい特徴です。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               一方で、店舗が東日本に偏っている点は留意が必要です。買取額は業者によって変わるため、別の業者にも査定を依頼して比べてください。

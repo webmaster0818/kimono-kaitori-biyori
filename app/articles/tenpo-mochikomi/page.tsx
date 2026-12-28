@@ -158,7 +158,7 @@ export default function TenpoMochikomiPage() {
                 <span className="bg-[#6b4c8a] text-white text-xs font-bold px-3 py-1 rounded-full">第2位</span>
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">着物買取に特化した専門業者。出張買取がメインですが、事前予約で持ち込み査定にも対応しています。着物専門の査定員が丁寧に一点ずつ査定してくれるため、作家物やブランド品の適正価格での買取に定評があります。持ち込みが難しい方には出張買取もおすすめです。</p>
+              <p className="text-sm leading-relaxed text-gray-700 mb-4">着物・骨董品・食器などを扱う買取専門店。出張買取のほか、店舗買取（川崎の1店舗）と予約不要の催事買取があると公式で案内しています（2026年12月28日確認）。出張買取はその場で現金での支払いです。持ち込みが難しい方には出張買取が選べます。</p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">予約</p><p className="font-semibold">要予約</p></div>
                 <div className="bg-[#faf8f5] rounded-lg p-3"><p className="text-gray-500 mb-1">強み</p><p className="font-semibold">着物専門査定</p></div>

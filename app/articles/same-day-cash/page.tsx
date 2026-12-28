@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "着物の出張買取で当日中に現金を受け取れますか？",
     answer:
-      "はい、出張買取であれば当日中に現金を受け取ることが可能です。買取大吉やウリエルは出張査定後、その場で現金を支払ってくれます。予約状況によっては当日予約・当日出張も可能ですが、確実に当日対応を希望する場合は前日までに予約しておくことをおすすめします。",
+      "はい、出張買取であれば当日中に現金を受け取ることが可能です。ウリエルは出張買取を「その場で現金買取」と公式で案内しています。当日の予約・出張に対応できるかは公式に記載がないため、急ぐ場合は申し込みのときに確認してください。",
   },
   {
     question: "持ち込み買取なら何分くらいで現金化できますか？",
@@ -218,7 +218,7 @@ export default function SameDayCashPage() {
                 <h3 className="text-lg font-bold text-[#6b4c8a]">ウリエル</h3>
               </div>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                着物買取に特化した専門業者。出張買取でその場で現金支払いに対応しており、当日予約も受け付けています。着物専門の査定員が丁寧に査定するため、急いでいても適正価格での買取が期待できます。大量の着物でも即日対応可能です。
+                着物・骨董品・食器などを扱う買取専門店。出張買取は「その場で現金買取」「その場で追加OK」と公式で案内しています（2026年12月28日確認）。当日予約の可否は公式に記載がないため、申し込みのときに確認してください。
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
                 <div className="bg-[#faf8f5] rounded-lg p-3">
@@ -379,7 +379,7 @@ export default function SameDayCashPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
               <h3 className="font-bold text-[#6b4c8a] mb-4 text-base">出張買取の流れ</h3>
               <ol className="space-y-3 text-sm text-gray-700">
-                <li className="flex gap-2"><span className="font-bold text-[#c9a76c]">1.</span>電話で出張買取を申し込む（当日予約可）</li>
+                <li className="flex gap-2"><span className="font-bold text-[#c9a76c]">1.</span>電話で出張買取を申し込む（当日の訪問に対応できるかは業者ごとに確認）</li>
                 <li className="flex gap-2"><span className="font-bold text-[#c9a76c]">2.</span>査定員が自宅に訪問（最短即日）</li>
                 <li className="flex gap-2"><span className="font-bold text-[#c9a76c]">3.</span>着物を一点ずつ査定（約30分〜1時間）</li>
                 <li className="flex gap-2"><span className="font-bold text-[#c9a76c]">4.</span>査定額に同意すればその場で現金受け取り</li>
