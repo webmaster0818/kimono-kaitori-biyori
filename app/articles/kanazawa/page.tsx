@@ -25,7 +25,7 @@ const faqs = [
   {
     question: "金沢で加賀友禅を高く売れる業者はどこですか？",
     answer:
-      "加賀友禅を高く売るには、着物専門の査定員がいる業者に依頼するのが最善です。着物専門の査定員がいる業者であれば、作家名・証紙の有無・状態を総合的に評価して適正価格をつけてくれます。特に人間国宝や有名作家の作品であれば、数十万円〜百万円以上の買取価格がつくこともあります。",
+      "加賀友禅を高く売るには、着物専門の査定員がいる業者に依頼するのが最善です。着物専門の査定員がいる業者であれば、作家名・証紙の有無・状態を総合的に評価して適正価格をつけてくれます。",
   },
   {
     question: "金沢市内で着物の持ち込み買取はできますか？",
@@ -54,9 +54,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 金沢のおすすめ業者5選｜加賀友禅に強い石川県の業者",
   description:
-    "金沢・石川県で着物を高く売るためのおすすめ買取業者5選。加賀友禅の買取相場も解説。",
+    "金沢・石川県で着物を高く売るためのおすすめ買取業者5選。加賀友禅の落札相場も解説。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -158,7 +158,7 @@ export default function KanazawaPage() {
               金沢・石川県で着物を売りたい方に向けて、加賀友禅・牛首紬などの伝統工芸品に強いおすすめ業者5選を比較。石川県は日本有数の着物産地であり、適正な価値を見極められる専門業者選びが高額買取の鍵です。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年12月9日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -177,9 +177,9 @@ export default function KanazawaPage() {
                 <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 金沢・石川県の着物買取事情</a></li>
                 <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 金沢のおすすめ着物買取業者5選</a></li>
                 <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 5社の買取方法・対応エリア比較</a></li>
-                <li><a href="#kaga-yuzen" className="text-[#6b4c8a] hover:underline">4. 加賀友禅の買取相場と高額査定のポイント</a></li>
+                <li><a href="#kaga-yuzen" className="text-[#6b4c8a] hover:underline">4. 加賀友禅の落札相場と査定のポイント</a></li>
                 <li><a href="#traditional" className="text-[#6b4c8a] hover:underline">5. 石川県のその他の伝統工芸品と買取</a></li>
-                <li><a href="#market" className="text-[#6b4c8a] hover:underline">6. 金沢の着物買取相場一覧</a></li>
+                <li><a href="#market" className="text-[#6b4c8a] hover:underline">6. 着物の種類別の落札相場</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">7. 金沢で着物を高く売る5つのコツ</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">8. よくある質問</a></li>
               </ol>
@@ -213,8 +213,8 @@ export default function KanazawaPage() {
               <p className="text-xs text-gray-600">日本三大友禅の一つ</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
-              <p className="text-2xl font-bold text-[#c9a76c] mb-1">〜100万円+</p>
-              <p className="text-xs text-gray-600">人間国宝作品の買取実績</p>
+              <p className="text-2xl font-bold text-[#c9a76c] mb-1">牛首紬</p>
+              <p className="text-xs text-gray-600">国の伝統的工芸品</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
               <p className="text-2xl font-bold text-[#e8a0b6] mb-1">専門査定</p>
@@ -410,45 +410,37 @@ export default function KanazawaPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            加賀友禅の買取相場と高額査定のポイント
+            加賀友禅の落札相場と査定のポイント
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            加賀友禅は日本三大友禅の一つであり、着物買取市場でも非常に高い人気があります。作家や状態によって買取額が大きく異なるため、以下の相場感を参考にしてください。詳しくは<Link href="/articles/kaga-yuzen/" className="text-[#6b4c8a] hover:underline">加賀友禅の買取相場ガイド</Link>もご覧ください。
+            加賀友禅は日本三大友禅の一つであり、着物買取市場でも非常に高い人気があります。作家や状態によって価格が大きく異なります。種類別・作家別の落札データは<Link href="/articles/kaga-yuzen/" className="text-[#6b4c8a] hover:underline">加賀友禅の買取相場ガイド</Link>をご覧ください。
           </p>
 
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">加賀友禅の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">ポイント</th>
+                <tr className="bg-[#6b4c8a] text-white">
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">人間国宝作品</td>
-                  <td className="px-4 py-3 text-gray-700">50万円〜200万円以上</td>
-                  <td className="px-4 py-3 text-gray-700">木村雨山、由水十久など</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有名作家作品</td>
-                  <td className="px-4 py-3 text-gray-700">10万円〜80万円</td>
-                  <td className="px-4 py-3 text-gray-700">百貫華峰、毎田仁郎など</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">若手作家作品</td>
-                  <td className="px-4 py-3 text-gray-700">3万円〜20万円</td>
-                  <td className="px-4 py-3 text-gray-700">証紙・落款で評価UP</td>
-                </tr>
-                <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">量産品（型友禅）</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">手描きと型染めで大差</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅</td>
+                  <td className="px-4 py-3 text-gray-700">121件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約18,052円</td>
+                  <td className="px-4 py-3 text-gray-700">198,000円（本加賀友禅作家 毎田仁郎の振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月7日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。この記事の後半に掲載している加賀友禅・牛首紬の落札実績とは、集計した時期が異なります。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
+          </p>
 
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
@@ -456,9 +448,6 @@ export default function KanazawaPage() {
               加賀友禅の査定では、(1)作家名と落款、(2)加賀友禅の証紙（石川県染色組合発行）、(3)状態（シミ・色あせの有無）、(4)サイズ（身丈160cm以上は需要が高い）が重視されます。これらの情報を事前に確認しておくと、スムーズに査定が進みます。
             </p>
           </div>
-          <p className="text-xs text-gray-500 mt-3">
-            ※ 相場は状態・サイズ・市場動向により変動します。最新の正確な査定額は各業者への無料査定でご確認ください。
-          </p>
         </div>
       </section>
 
@@ -474,7 +463,7 @@ export default function KanazawaPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">牛首紬（うしくびつむぎ）</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                石川県白山市（旧白峰村）で生産される絹織物で、国の伝統的工芸品に指定されています。玉繭（二頭の蚕が一つの繭を作ったもの）から紡がれた太い糸を使い、釘に引っかけても破れないほどの丈夫さから「釘抜き紬」とも呼ばれます。生産量が少なく希少価値が高いため、状態が良ければ5万円〜30万円以上の買取が期待できます。
+                石川県白山市（旧白峰村）で生産される絹織物で、国の伝統的工芸品に指定されています。玉繭（二頭の蚕が一つの繭を作ったもの）から紡がれた太い糸を使い、釘に引っかけても破れないほどの丈夫さから「釘抜き紬」とも呼ばれます。生産量が少なく、希少価値が高い織物です。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -498,54 +487,78 @@ export default function KanazawaPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            金沢の着物買取相場一覧
+            着物の種類別の落札相場
           </h2>
+          <p className="text-sm md:text-base mb-6 leading-relaxed">
+            着物を売る前の目安として、当サイトが集計した公開オークションの落札データを種類別にまとめました。業者によって査定額には差があるため、複数社で比較することが重要です。
+          </p>
+
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold">ブランド品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">作家物の相場</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅（訪問着）</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700">3万円〜20万円</td>
-                  <td className="px-4 py-3 text-gray-700">20万円〜100万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅</td>
+                  <td className="px-4 py-3 text-gray-700">121件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約18,052円</td>
+                  <td className="px-4 py-3 text-gray-700">198,000円（本加賀友禅作家 毎田仁郎の振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月7日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">牛首紬</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">5万円〜15万円</td>
-                  <td className="px-4 py-3 text-gray-700">15万円〜30万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">16件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約20,725円</td>
+                  <td className="px-4 py-3 text-gray-700">155,000円（栗山吉三郎の紅型染めの夏牛首紬・新品の着物）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月6日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">振袖</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">2万円〜8万円</td>
-                  <td className="px-4 py-3 text-gray-700">8万円〜40万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">2,666件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約6,269円</td>
+                  <td className="px-4 py-3 text-gray-700">275,000円（藤娘きぬたやの総絞り振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月20日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">留袖</td>
-                  <td className="px-4 py-3 text-gray-700">1,000円〜8,000円</td>
-                  <td className="px-4 py-3 text-gray-700">8,000円〜4万円</td>
-                  <td className="px-4 py-3 text-gray-700">4万円〜15万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">訪問着</td>
+                  <td className="px-4 py-3 text-gray-700">2,297件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,820円</td>
+                  <td className="px-4 py-3 text-gray-700">363,000円（加賀友禅・初代 由水十久の未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月19日</td>
                 </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">帯（袋帯）</td>
-                  <td className="px-4 py-3 text-gray-700">500円〜4,000円</td>
-                  <td className="px-4 py-3 text-gray-700">4,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">2万円〜20万円以上</td>
+                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">黒留袖</td>
+                  <td className="px-4 py-3 text-gray-700">1,225件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約2,733円</td>
+                  <td className="px-4 py-3 text-gray-700">154,000円（人間国宝・森口華弘の作品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">色留袖</td>
+                  <td className="px-4 py-3 text-gray-700">295件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,169円</td>
+                  <td className="px-4 py-3 text-gray-700">200,000円（江戸時代のアンティーク）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">袋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">6,842件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,014円</td>
+                  <td className="px-4 py-3 text-gray-700">607,200円（明綴れ・全通柄の袋帯）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月3日</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">
-            ※ 相場は状態・サイズ・市場動向により変動します。最新の正確な査定額は各業者への無料査定でご確認ください。
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札件数が少ない種類の平均は参考値です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
           </p>
         </div>
       </section>

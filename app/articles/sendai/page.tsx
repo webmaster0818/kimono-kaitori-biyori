@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "仙台・宮城エリアで着物を高く売るためのおすすめ買取業者4選。出張・宅配の対応状況を比較。",
   datePublished: "2026-05-17",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function SendaiPage() {
               仙台・宮城県で着物を売りたい方に向けて、宮城県から依頼できるおすすめ業者4選を比較。各社の特徴、対応エリア、買取実績をまとめました。東北地方は伝統工芸品の産地でもあり、適正な価値をつけてくれる業者選びが重要です。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年12月9日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -197,7 +197,7 @@ export default function SendaiPage() {
                 </li>
                 <li>
                   <a href="#market" className="text-[#6b4c8a] hover:underline">
-                    5. 仙台の着物買取相場
+                    5. 着物の種類別の落札相場
                   </a>
                 </li>
                 <li>
@@ -506,58 +506,78 @@ export default function SendaiPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            仙台の着物買取相場
+            着物の種類別の落札相場
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            仙台・宮城県での着物買取相場を種類別にまとめました。大手買取業者は全国統一基準で査定するため、地域差は少なくなっています。ただし、業者によって得意分野が異なるため、複数社で比較することが重要です。
+            着物を売る前の目安として、当サイトが集計した公開オークションの落札データを種類別にまとめました。業者によって査定額には差があるため、複数社で比較することが重要です。
           </p>
 
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold">ブランド品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">作家物の相場</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">振袖</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">2万円〜8万円</td>
-                  <td className="px-4 py-3 text-gray-700">8万円〜40万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">2,666件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約6,269円</td>
+                  <td className="px-4 py-3 text-gray-700">275,000円（藤娘きぬたやの総絞り振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月20日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">訪問着</td>
-                  <td className="px-4 py-3 text-gray-700">2,000円〜1万5千円</td>
-                  <td className="px-4 py-3 text-gray-700">1万5千円〜6万円</td>
-                  <td className="px-4 py-3 text-gray-700">6万円〜25万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">2,297件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,820円</td>
+                  <td className="px-4 py-3 text-gray-700">363,000円（加賀友禅・初代 由水十久の未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月19日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">紬（大島・結城等）</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">2万円〜10万円</td>
-                  <td className="px-4 py-3 text-gray-700">10万円〜40万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約2,684円</td>
+                  <td className="px-4 py-3 text-gray-700">88,000円（本場大島紬の訪問着・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月4日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">留袖</td>
-                  <td className="px-4 py-3 text-gray-700">1,000円〜8,000円</td>
-                  <td className="px-4 py-3 text-gray-700">8,000円〜4万円</td>
-                  <td className="px-4 py-3 text-gray-700">4万円〜15万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">結城紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約8,997円</td>
+                  <td className="px-4 py-3 text-gray-700">79,750円（本場結城紬の袷の着物・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月5日</td>
                 </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">帯（袋帯）</td>
-                  <td className="px-4 py-3 text-gray-700">500円〜4,000円</td>
-                  <td className="px-4 py-3 text-gray-700">4,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">2万円〜15万円以上</td>
+                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">黒留袖</td>
+                  <td className="px-4 py-3 text-gray-700">1,225件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約2,733円</td>
+                  <td className="px-4 py-3 text-gray-700">154,000円（人間国宝・森口華弘の作品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">色留袖</td>
+                  <td className="px-4 py-3 text-gray-700">295件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,169円</td>
+                  <td className="px-4 py-3 text-gray-700">200,000円（江戸時代のアンティーク）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">袋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">6,842件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,014円</td>
+                  <td className="px-4 py-3 text-gray-700">607,200円（明綴れ・全通柄の袋帯）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月3日</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">
-            ※ 相場は状態・サイズ・市場動向により変動します。最新の正確な査定額は各業者への無料査定でご確認ください。
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
           </p>
         </div>
       </section>
@@ -577,7 +597,7 @@ export default function SendaiPage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">仙台平（仙台御召）</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                宮城県仙台市を代表する伝統的工芸品で、国の重要無形文化財にも指定されています。精緻な平織で作られた絹織物で、袴地として最高級とされています。現在は生産者が極めて少なく、希少価値が非常に高いため、状態が良ければ数十万円の買取価格がつくこともあります。
+                宮城県仙台市を代表する伝統的工芸品で、国の重要無形文化財にも指定されています。精緻な平織で作られた絹織物で、袴地として最高級とされています。現在は生産者が極めて少なく、希少価値が非常に高い織物です。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

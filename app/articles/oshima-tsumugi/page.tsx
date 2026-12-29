@@ -7,14 +7,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "大島紬の買取相場と高く売るコツ【2026年最新】",
   description:
-    "大島紬の買取相場を種類別（泥染め・藍大島・白大島・色大島）に解説。作家物は10万円超も。証紙の重要性や高く売るためのポイントを2026年最新情報でまとめました。",
+    "大島紬の買取相場を、公開オークションの落札データ（件数・平均・最高・取得日）で解説。泥染め・藍大島・白大島・色大島の特徴、作家物の評価、証紙の見方、高く売るためのポイントをまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/oshima-tsumugi/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "大島紬の買取相場と高く売るコツ【2026年最新】",
     description:
-      "大島紬の種類別買取相場と高く売るコツを解説。泥染め・藍大島・白大島の価格比較も。",
+      "大島紬の買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
     url: "https://kimonokaitori-biyori.com/articles/oshima-tsumugi/",
     siteName: "着物の買取びより",
     type: "article",
@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "大島紬はどのくらいの価格で買い取ってもらえますか？",
     answer:
-      "大島紬の買取相場は種類や状態によって大きく異なります。一般的な泥染め大島紬で3万円〜5万円、藍大島で2万円〜4万円、白大島で3万円〜8万円程度です。有名作家物や希少な柄の場合は10万円〜30万円以上になることもあります。証紙の有無や状態によっても大きく変動します。",
+      "種類・状態・証紙の有無によって大きく異なります。公開オークションの大島紬の落札は、直近90日で300件、平均落札価格は約2,684円、単品の最高は88,000円（本場大島紬の訪問着・未使用品）でした（2026年11月4日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。有名作家物や希少な柄は、一般品より高い評価を受けます。",
   },
   {
     question: "大島紬の証紙はどこで確認できますか？",
@@ -46,7 +46,7 @@ const faqs = [
   {
     question: "大島紬を高く売るために自分でクリーニングに出すべきですか？",
     answer:
-      "基本的には、買取前にクリーニングに出す必要はありません。着物専門のクリーニングは数千円〜1万円以上かかりますが、クリーニング代に見合うほど査定額がアップするとは限りません。ただし、目立つシミや汚れがある場合は、査定前に業者に相談することをおすすめします。自宅でできる範囲の風通しや軽い手入れ程度で十分です。",
+      "基本的には、買取前にクリーニングに出す必要はありません。着物専門のクリーニングには費用がかかりますが、クリーニング代に見合うほど査定額がアップするとは限りません。ただし、目立つシミや汚れがある場合は、査定前に業者に相談することをおすすめします。自宅でできる範囲の風通しや軽い手入れ程度で十分です。",
   },
 ];
 
@@ -55,9 +55,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "大島紬の買取相場と高く売るコツ【2026年最新】",
   description:
-    "大島紬の種類別買取相場と高く売るコツを解説。泥染め・藍大島・白大島の価格比較も。",
+    "大島紬の買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
   datePublished: "2026-04-15",
-  dateModified: "2026-11-11",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -165,7 +165,7 @@ export default function OshimaTsumugiPage() {
               大島紬は日本三大紬のひとつで、着物の中でも特に高い買取価格が期待できる種類です。泥染め・藍大島・白大島・色大島の種類別相場や、高く売るためのポイントを詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月15日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -175,7 +175,7 @@ export default function OshimaTsumugiPage() {
       <div className="max-w-4xl mx-auto px-4 mt-4">
         <div className="bg-[#faf7f3] border-l-4 border-[#6b4c8a] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
-          <p>大島紬の買取相場は3万〜30万円。泥染めの本場大島紬で証紙付き・未使用に近い状態であれば10万円以上の高額査定も期待できます。証紙の「旗印」マークが本場大島紬の証明です。</p>
+          <p>公開オークションの大島紬の平均落札価格は約2,684円（直近90日300件・2026年11月4日取得）、単品の最高は88,000円（本場大島紬の訪問着・未使用品）です。買取業者の査定額は、落札価格より低くなるのが一般的です。証紙付きで未使用に近い本場大島紬は、一般品より高い評価が期待できます。証紙の「旗印」マークが本場大島紬の証明です。</p>
         </div>
       </div>
 
@@ -201,7 +201,7 @@ export default function OshimaTsumugiPage() {
                 </li>
                 <li>
                   <a href="#artist" className="text-[#6b4c8a] hover:underline">
-                    3. 作家物の大島紬は10万円超え
+                    3. 作家物の大島紬の特徴と評価
                   </a>
                 </li>
                 <li>
@@ -216,7 +216,7 @@ export default function OshimaTsumugiPage() {
                 </li>
                 <li>
                   <a href="#comparison" className="text-[#6b4c8a] hover:underline">
-                    6. 大島紬と他の紬の買取価格比較
+                    6. 大島紬と他の紬の落札価格比較
                   </a>
                 </li>
                 <li>
@@ -284,7 +284,7 @@ export default function OshimaTsumugiPage() {
             【種類別】大島紬の買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            大島紬は染め方や色によっていくつかの種類に分かれ、それぞれ買取相場が異なります。以下に2026年時点の買取相場をまとめました。
+            大島紬は染め方や色によっていくつかの種類に分かれ、それぞれ評価が異なります。以下に種類ごとの特徴と、公開オークションの落札データをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -292,69 +292,81 @@ export default function OshimaTsumugiPage() {
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">種類</th>
                   <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場（一般品）</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場（高級品）</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">泥染め大島紬</td>
                   <td className="px-4 py-3 text-gray-700">テーチ木と泥田で染色。黒褐色の深い色合い</td>
-                  <td className="px-4 py-3 font-medium">3万円〜5万円</td>
-                  <td className="px-4 py-3 font-medium">5万円〜30万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">藍大島</td>
                   <td className="px-4 py-3 text-gray-700">藍染めで仕上げた大島紬。深い藍色が特徴</td>
-                  <td className="px-4 py-3 font-medium">2万円〜4万円</td>
-                  <td className="px-4 py-3 font-medium">4万円〜15万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">白大島</td>
                   <td className="px-4 py-3 text-gray-700">白地に絣模様。華やかで上品な印象</td>
-                  <td className="px-4 py-3 font-medium">3万円〜8万円</td>
-                  <td className="px-4 py-3 font-medium">8万円〜20万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">色大島</td>
                   <td className="px-4 py-3 text-gray-700">化学染料で多彩な色合いを実現</td>
-                  <td className="px-4 py-3 font-medium">1万円〜3万円</td>
-                  <td className="px-4 py-3 font-medium">3万円〜10万円以上</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">泥藍大島</td>
                   <td className="px-4 py-3 text-gray-700">泥染めと藍染めを組み合わせた希少品</td>
-                  <td className="px-4 py-3 font-medium">3万円〜6万円</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">6万円〜25万円以上</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は手織りの本場大島紬の目安です。機械織りは相場が下がります。
+            ※ 機械織りの大島紬は、手織りの本場大島紬より評価が下がります。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約2,684円</td>
+                  <td className="px-4 py-3 font-medium">88,000円（本場大島紬の訪問着・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月4日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">夏大島（夏着物）</td>
+                  <td className="px-4 py-3 text-gray-700">45件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約5,068円</td>
+                  <td className="px-4 py-3 font-medium">59,730円（「越後夏大島」の単衣の着物・正絹・新古品・2026年10月17日落札）。夏大島は透け感のある夏向けの大島で、出品名には本場大島紬と越後夏大島の両方があります。最高値は着物単品から選び、集計期間より前の落札（7月の83,000円など）、反物、コートへのリメイク品を除外しました。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年12月3日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。泥染め・藍大島など染めの種類別の落札データは、このページには掲載していません。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
           </p>
 
           <div className="mt-8 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">泥染め大島紬（3万円〜30万円以上）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">泥染め大島紬</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 大島紬の中でも最も知名度が高く、人気のある種類です。テーチ木（車輪梅）の煮汁に糸を浸けて染め、さらに泥田に浸すことで独特の黒褐色を生み出します。この工程を20〜30回繰り返すことで、深みのある色合いとしなやかな風合いが生まれます。絣の細かさ（マルキ数）が高いほど高額になり、12マルキ以上の精緻な作品は特に高い評価を受けます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">藍大島（2万円〜15万円以上）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">藍大島</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 藍染めで仕上げた大島紬で、深い藍色が美しい着物です。現在は生産量が少なく、昭和後期以前に織られた藍大島はヴィンテージ品として希少価値が高まっています。状態が良い藍大島は、泥大島と同等かそれ以上の価格で取引されることもあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">白大島（3万円〜20万円以上）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">白大島</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 白地に絣模様が映える華やかな大島紬です。白大島は泥染めではなく、絹糸本来の白さを活かして織り上げます。フォーマルな場面でも着用でき、訪問着のような使い方ができるため需要が安定しています。特に結婚式やパーティーなどでの着用に人気があり、買取相場も高めです。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">色大島（1万円〜10万円以上）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">色大島</h3>
               <p className="text-sm leading-relaxed text-gray-700">
                 化学染料を用いてさまざまな色合いに仕上げた大島紬です。泥染めや藍染めと比べると買取相場はやや低めですが、柄の美しさや状態次第では高額になることもあります。特に人気の色合い（淡いピンクや紫系）や、珍しい絣模様のものは評価が高くなります。
               </p>
@@ -508,11 +520,11 @@ export default function OshimaTsumugiPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            作家物の大島紬は10万円超え
+            作家物の大島紬の特徴と評価
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              有名作家が手がけた大島紬は、一般的な大島紬とは別格の買取価格がつきます。特に人間国宝に認定された作家の作品や、受賞歴のある名匠の作品は、10万円〜30万円以上の買取価格が期待できます。
+              有名作家が手がけた大島紬は、一般的な大島紬とは別格の評価を受けます。特に人間国宝に認定された作家の作品や、受賞歴のある名匠の作品は、高額査定が期待できます。
             </p>
           </div>
           <div className="overflow-x-auto mt-6">
@@ -521,34 +533,28 @@ export default function OshimaTsumugiPage() {
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">作家・工房名</th>
                   <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場の目安</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold">都喜ヱ門（藤絹織物）</td>
                   <td className="px-4 py-3 text-gray-700">「大島紬の巨匠」と称される。精緻な絣が特徴</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">10万円〜30万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold">恵大島紬織物</td>
                   <td className="px-4 py-3 text-gray-700">高品質な泥染め大島紬で知られる名門工房</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">5万円〜20万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold">白川貞夫</td>
                   <td className="px-4 py-3 text-gray-700">伝統工芸士。繊細な絣技法の第一人者</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">8万円〜25万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold">前田紬工芸</td>
                   <td className="px-4 py-3 text-gray-700">独創的なデザインの大島紬を手がける</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">5万円〜15万円</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold rounded-bl-lg">南風原綾子</td>
                   <td className="px-4 py-3 text-gray-700">現代的な感性で大島紬をデザイン</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a] rounded-br-lg">5万円〜15万円</td>
                 </tr>
               </tbody>
             </table>
@@ -571,7 +577,7 @@ export default function OshimaTsumugiPage() {
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              大島紬の買取において、<strong>証紙の有無は査定額に決定的な影響</strong>を与えます。証紙があるかないかで、買取価格が2倍以上変わることも珍しくありません。
+              大島紬の買取において、<strong>証紙の有無は査定額に決定的な影響</strong>を与えます。証紙があると、産地や製法を確認できるため、評価が安定します。
             </p>
             <p>
               本場大島紬の証紙は、産地の組合が発行する公的な品質保証書です。この証紙により、手織りか機械織りか、絣の種類、マルキ数（絣の細かさ）などが証明されます。
@@ -629,7 +635,7 @@ export default function OshimaTsumugiPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-600 mt-0.5">&#10003;</span>
-                  <span>買取相場の上限に近い査定が期待できる</span>
+                  <span>安定した査定が期待できる</span>
                 </li>
               </ul>
             </div>
@@ -646,7 +652,7 @@ export default function OshimaTsumugiPage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5">&#10007;</span>
-                  <span>査定額が20〜50%ほど下がる可能性</span>
+                  <span>査定額が下がる可能性</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5">&#10007;</span>
@@ -687,7 +693,7 @@ export default function OshimaTsumugiPage() {
                 ポイント3：複数業者で相見積もり
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                大島紬の査定は業者によって数万円の差が出ることがあります。最低でも3社以上に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。出張買取を利用すれば、自宅にいながら複数業者の査定を受けることができます。
+                大島紬の査定額は業者によって差が出ることがあります。最低でも3社以上に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。出張買取を利用すれば、自宅にいながら複数業者の査定を受けることができます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -715,55 +721,56 @@ export default function OshimaTsumugiPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            大島紬と他の紬の買取価格比較
+            大島紬と他の紬の落札価格比較
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            大島紬の買取相場を他の有名な紬と比較してみてください。産地やブランドによって買取価格は大きく異なります。
+            大島紬と他の有名な紬の落札価格を比較しました。産地によって平均落札価格は異なります。
           </p>
-          <div className="overflow-x-auto">
+          <div className="mt-6 overflow-x-auto">
             <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">紬の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">産地</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">高級品の相場</th>
-                </tr>
-              </thead>
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">紬の種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
               <tbody>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
+                <tr className="border-b border-[#e8ddd0] bg-white">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬</td>
-                  <td className="px-4 py-3 text-gray-700">鹿児島県</td>
-                  <td className="px-4 py-3">1万円〜5万円</td>
-                  <td className="px-4 py-3">5万円〜30万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約2,684円</td>
+                  <td className="px-4 py-3 font-medium">88,000円（本場大島紬の訪問着・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月4日</td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                <tr className="border-b border-[#e8ddd0] bg-white">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">結城紬</td>
-                  <td className="px-4 py-3 text-gray-700">茨城県・栃木県</td>
-                  <td className="px-4 py-3">1万円〜5万円</td>
-                  <td className="px-4 py-3">5万円〜50万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約8,997円</td>
+                  <td className="px-4 py-3 font-medium">79,750円（本場結城紬の袷の着物・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月5日</td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
+                <tr className="border-b border-[#e8ddd0] bg-white">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">牛首紬</td>
-                  <td className="px-4 py-3 text-gray-700">石川県</td>
-                  <td className="px-4 py-3">5,000円〜3万円</td>
-                  <td className="px-4 py-3">3万円〜15万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">16件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約20,725円</td>
+                  <td className="px-4 py-3 font-medium">155,000円（栗山吉三郎の紅型染めの夏牛首紬・新品の着物）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月6日</td>
                 </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                <tr className="border-b border-[#e8ddd0] bg-white">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">塩沢紬</td>
-                  <td className="px-4 py-3 text-gray-700">新潟県</td>
-                  <td className="px-4 py-3">3,000円〜2万円</td>
-                  <td className="px-4 py-3">2万円〜10万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">14件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約3,570円</td>
+                  <td className="px-4 py-3 font-medium">75,000円（初代 林宗平作の本場塩沢紬・出品名に「新品」）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月29日</td>
                 </tr>
-                <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">久米島紬</td>
-                  <td className="px-4 py-3 text-gray-700">沖縄県</td>
-                  <td className="px-4 py-3">3,000円〜2万円</td>
-                  <td className="px-4 py-3 rounded-br-lg">2万円〜10万円以上</td>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久米島紬</td>
+                  <td className="px-4 py-3 text-gray-700">11件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約23,747円</td>
+                  <td className="px-4 py-3 font-medium">165,000円（浦崎キク作の本場久米島紬・色無地・2026年6月18日落札）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月9日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。牛首紬・塩沢紬・久米島紬は落札件数が少なく、平均は参考値です。塩沢紬は直近30日、ほかは直近90日の集計です。
+          </p>
         </div>
       </section>
 

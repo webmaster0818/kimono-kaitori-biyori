@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "小紋・付け下げの買取相場｜江戸小紋の三役は高額査定",
   description:
-    "小紋・付け下げの買取相場を種類別に解説。江戸小紋の三役（鮫・角通し・行儀）は5,000円〜5万円の高額査定も。作家物や伝統工芸品の価格差、高く売るためのポイントをまとめました。",
+    "小紋・付け下げの買取相場を、公開オークションの落札データ（件数・平均・最高・取得日）で解説。江戸小紋の三役（鮫・角通し・行儀）と五役の特徴、作家物の評価、高く売るためのポイントをまとめました。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/komon-tsukesage/",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-default.png"],
     title: "小紋・付け下げの買取相場｜江戸小紋の三役は高額査定",
     description:
-      "小紋・付け下げの種類別買取相場と高く売るコツを解説。江戸小紋の三役は特に高額。",
+      "小紋・付け下げの買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
     url: "https://kimonokaitori-biyori.com/articles/komon-tsukesage/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "小紋はどのくらいの価格で買い取ってもらえますか？",
     answer:
-      "一般的な小紋の買取相場は2,000円〜5,000円程度です。ただし、江戸小紋の三役（鮫・角通し・行儀）は5,000円〜5万円、有名作家物の江戸小紋は5万円以上の査定がつくこともあります。ブランド品や正絹素材、証紙付きの小紋はさらに高額になります。",
+      "公開オークションの小紋の落札は、直近30日で2,908件、平均落札価格は約2,474円でした（2026年10月21日取得）。江戸小紋は直近30日で277件、平均は約3,938円です（2026年11月17日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。江戸小紋の三役（鮫・角通し・行儀）や有名作家物、証紙付きの小紋は、一般的な小紋より高い評価を受けます。",
   },
   {
     question: "付け下げと訪問着の見分け方を教えてください。",
@@ -47,7 +47,7 @@ const faqs = [
   {
     question: "小紋と付け下げはどちらが高く売れますか？",
     answer:
-      "一般的には付け下げのほうが小紋より高く売れる傾向があります。付け下げは準フォーマルとして使えるため需要が高く、特にブランド品や有名染元のものは1万円以上の査定がつくことも。ただし、江戸小紋の三役は一般的な付け下げより高い買取価格になることがあります。",
+      "公開オークションの平均落札価格は、付け下げが約3,871円（直近30日230件）、小紋が約2,474円（直近30日2,908件）で、付け下げのほうが高い結果でした（いずれも2026年10月21日取得）。付け下げは準フォーマルとして使えるため需要があります。ただし、江戸小紋の三役は一般的な付け下げより高い買取価格になることがあります。",
   },
 ];
 
@@ -57,9 +57,9 @@ const articleStructuredData = {
   headline:
     "小紋・付け下げの買取相場｜江戸小紋の三役は高額査定",
   description:
-    "小紋・付け下げの種類別買取相場と高く売るコツを解説。江戸小紋の三役は特に高額。",
+    "小紋・付け下げの買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
   datePublished: "2026-04-16",
-  dateModified: "2026-04-16",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,10 +159,10 @@ export default function KomonTsukesagePage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              小紋と付け下げは着物の中でも所有者が多い種類ですが、種類によって買取価格に大きな差があります。特に江戸小紋の三役（鮫・角通し・行儀）は一般の小紋の10倍以上の買取価格がつくことも。種類別の相場と高く売るコツを詳しく解説します。
+              小紋と付け下げは着物の中でも所有者が多い種類ですが、種類によって買取価格に大きな差があります。特に江戸小紋の三役（鮫・角通し・行儀）は、一般の小紋より高く評価されます。種類別の特徴と落札データ、高く売るコツを詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月16日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -334,13 +334,13 @@ export default function KomonTsukesagePage() {
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">
-                    買取相場
+                    平均落札価格（直近30日）
                   </td>
                   <td className="px-4 py-3 text-gray-700">
-                    2,000円〜5万円
+                    約2,474円（2,908件・2026年10月21日取得）
                   </td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
-                    2,000円〜5万円超
+                    約3,871円（230件・2026年10月21日取得）
                   </td>
                 </tr>
               </tbody>
@@ -357,7 +357,7 @@ export default function KomonTsukesagePage() {
             【種類別】小紋の買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            小紋は種類によって買取相場が大きく異なります。一般的な小紋は数千円程度ですが、江戸小紋や作家物は数万円以上の査定がつくこともあります。
+            小紋は種類によって評価が異なります。種類ごとの特徴と、公開オークションの落札データをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -368,9 +368,6 @@ export default function KomonTsukesagePage() {
                   </th>
                   <th className="px-4 py-3 text-left font-semibold">
                     特徴
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場
                   </th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
                     備考
@@ -385,11 +382,8 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     型染め・プリント染めの小紋
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    2,000円〜5,000円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
-                    正絹でも低めの相場
+                    正絹でも評価は控えめ
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
@@ -398,9 +392,6 @@ export default function KomonTsukesagePage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     伊勢型紙で染めた細かい柄
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    5,000円〜2万円
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     柄と状態による
@@ -413,9 +404,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     鮫・角通し・行儀等の最高格柄
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜5万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     紋付きは更に高額
                   </td>
@@ -426,9 +414,6 @@ export default function KomonTsukesagePage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     有名作家や伝統工芸士の手染め
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    5万円超
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     落款・証紙ありが前提
@@ -441,9 +426,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     京染めや琉球紅型の小紋
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    3,000円〜3万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
                     産地証紙で変動
                   </td>
@@ -452,32 +434,56 @@ export default function KomonTsukesagePage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は正絹・美品の場合の目安です。化繊の小紋は買取不可の場合もあります。
+            ※ 化繊の小紋は買取不可の場合もあります。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">小紋</td>
+                  <td className="px-4 py-3 text-gray-700">2,908件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約2,474円</td>
+                  <td className="px-4 py-3 font-medium">242,000円（浦野理一の型染小紋・未使用）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月21日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">江戸小紋</td>
+                  <td className="px-4 py-3 text-gray-700">277件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約3,938円</td>
+                  <td className="px-4 py-3 font-medium">63,000円（極型江戸小紋の正絹の着物・仕立て上がり・2026年11月9日落札。集計期間の外では165,000円（人間国宝 小宮康孝の江戸小紋の訪問着・2026年9月13日落札・ストア出品）。帯や小物とのセット・フリマ出品は除外）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月17日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。三役・五役などの柄別の落札データは、このページには掲載していません。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
           </p>
 
           <div className="mt-8 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                一般的な小紋（2,000円〜5,000円）
+                一般的な小紋
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                型染めやプリント染めの一般的な小紋は、正絹であっても買取相場は2,000円〜5,000円程度です。小紋は着物の中で最も流通量が多い種類のため、需要と供給のバランスから買取価格は控えめになります。ただし、人気の柄（古典柄・季節の花柄など）や、ブランド呉服店（千總・竺仙など）の小紋は相場を上回ることがあります。
+                型染めやプリント染めの一般的な小紋は、着物の中で最も流通量が多い種類のため、需要と供給のバランスから買取価格は控えめになります。ただし、人気の柄（古典柄・季節の花柄など）や、ブランド呉服店（千總・竺仙など）の小紋は、一般的な小紋より高い評価を受けることがあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                江戸小紋（5,000円〜5万円）
+                江戸小紋
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                江戸小紋は伊勢型紙を使って極めて細かい模様を染める伝統的な染色技法です。武士の裃（かみしも）に由来する格式の高い着物で、一般の小紋とは別格の買取価格がつきます。特に「三役」と呼ばれる鮫・角通し・行儀は最も格が高く、紋を付ければ準礼装として使えることから需要が高く、1万円〜5万円の買取相場です。
+                江戸小紋は伊勢型紙を使って極めて細かい模様を染める伝統的な染色技法です。武士の裃（かみしも）に由来する格式の高い着物で、一般の小紋とは別格の買取価格がつきます。特に「三役」と呼ばれる鮫・角通し・行儀は最も格が高く、紋を付ければ準礼装として使えることから需要があります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                作家物の小紋（5万円超）
+                作家物の小紋
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                人間国宝の小宮康孝（こみや やすたか）や、伝統工芸士による江戸小紋の作品は、5万円以上の高額査定が期待できます。落款や証紙があることが前提ですが、精緻な型彫りと染めの技術が評価され、一般品とは大きく異なる買取価格になります。
+                人間国宝の小宮康孝（こみや やすたか）や、伝統工芸士による江戸小紋の作品は、高額査定が期待できます。落款や証紙があることが前提ですが、精緻な型彫りと染めの技術が評価され、一般品とは大きく異なる買取価格になります。
               </p>
             </div>
           </div>
@@ -492,7 +498,7 @@ export default function KomonTsukesagePage() {
             【種類別】付け下げの買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            付け下げは訪問着に近い格を持つため、小紋よりやや高い買取相場になる傾向があります。特にブランド品や作家物は高額査定が期待できます。
+            付け下げは訪問着に近い格を持つため、小紋より平均落札価格が高い傾向があります。特にブランド品や作家物は高額査定が期待できます。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -503,9 +509,6 @@ export default function KomonTsukesagePage() {
                   </th>
                   <th className="px-4 py-3 text-left font-semibold">
                     特徴
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場
                   </th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
                     備考
@@ -520,9 +523,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     正絹の一般的な付け下げ
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    2,000円〜6,000円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     柄と状態による
                   </td>
@@ -533,9 +533,6 @@ export default function KomonTsukesagePage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     千總・川島織物など有名ブランド
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜5万円
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     ブランドの知名度で変動
@@ -548,9 +545,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     有名作家・伝統工芸士の作品
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    5万円超
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     落款・証紙必須
                   </td>
@@ -561,9 +555,6 @@ export default function KomonTsukesagePage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     加賀友禅の技法で染めた付け下げ
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜10万円超
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     作家による
@@ -576,9 +567,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     付け下げと訪問着の中間的な着物
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    3,000円〜8万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
                     柄の豪華さで変動
                   </td>
@@ -587,7 +575,24 @@ export default function KomonTsukesagePage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は正絹・美品の場合の目安です。シミや汚れがある場合は大幅に下がります。
+            ※ シミや汚れがある場合は査定額が大幅に下がります。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">付け下げ</td>
+                  <td className="px-4 py-3 text-gray-700">230件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約3,871円</td>
+                  <td className="px-4 py-3 font-medium">107,800円（志ま亀の付け下げ）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月21日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。
           </p>
         </div>
       </section>
@@ -619,7 +624,7 @@ export default function KomonTsukesagePage() {
                     1. 鮫（さめ）
                   </h4>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    鮫の皮のような細かい点描で構成される柄です。紀州藩の定め柄として知られ、三役の中でも最も格が高いとされています。点が細かいほど高級品で、「極鮫」と呼ばれる最も細かいものは1寸（約3cm）四方に900個以上の点が打たれます。買取相場は1万円〜5万円程度で、極鮫の人間国宝作品はさらに高額になります。
+                    鮫の皮のような細かい点描で構成される柄です。紀州藩の定め柄として知られ、三役の中でも最も格が高いとされています。点が細かいほど高級品で、「極鮫」と呼ばれる最も細かいものは1寸（約3cm）四方に900個以上の点が打たれます。極鮫の人間国宝作品は特に高く評価されます。
                   </p>
                 </div>
                 <div className="border-l-4 border-[#c9a76c] pl-4">
@@ -627,7 +632,7 @@ export default function KomonTsukesagePage() {
                     2. 角通し（かくとおし）
                   </h4>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    極めて小さな四角（正方形）が縦横に整然と並んだ柄です。四角が縦にも横にも通っている（筋が通っている）ことから「角通し」と名付けられました。武家の礼装にふさわしい端正な印象で、男性の着物にも使われます。買取相場は1万円〜4万円程度です。
+                    極めて小さな四角（正方形）が縦横に整然と並んだ柄です。四角が縦にも横にも通っている（筋が通っている）ことから「角通し」と名付けられました。武家の礼装にふさわしい端正な印象で、男性の着物にも使われます。
                   </p>
                 </div>
                 <div className="border-l-4 border-[#c9a76c] pl-4">
@@ -635,7 +640,7 @@ export default function KomonTsukesagePage() {
                     3. 行儀（ぎょうぎ）
                   </h4>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    小さな点が斜め45度に規則正しく並んだ柄です。「行儀が良い」の語源ともなったこの柄は、お辞儀をした姿を表すとも言われています。上品で落ち着いた印象があり、幅広い場面で着用できます。買取相場は1万円〜4万円程度です。
+                    小さな点が斜め45度に規則正しく並んだ柄です。「行儀が良い」の語源ともなったこの柄は、お辞儀をした姿を表すとも言われています。上品で落ち着いた印象があり、幅広い場面で着用できます。
                   </p>
                 </div>
               </div>
@@ -651,7 +656,7 @@ export default function KomonTsukesagePage() {
                     4. 大小あられ（だいしょうあられ）
                   </h4>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    大小2種類の丸い点が不規則に散りばめられた柄です。雪や氷の粒（霰）をモチーフにしており、変化に富んだ表情が魅力です。三役に準じる格があり、買取相場は8,000円〜3万円程度です。
+                    大小2種類の丸い点が不規則に散りばめられた柄です。雪や氷の粒（霰）をモチーフにしており、変化に富んだ表情が魅力です。三役に準じる格があります。
                   </p>
                 </div>
                 <div className="border-l-4 border-[#e8a0b6] pl-4">
@@ -659,7 +664,7 @@ export default function KomonTsukesagePage() {
                     5. 万筋（まんすじ）
                   </h4>
                   <p className="text-sm leading-relaxed text-gray-700">
-                    極めて細い縞模様が無数に並んだ柄です。「万（よろず）の筋」の名のとおり、肉眼では無地に見えるほど細い筋が密集しています。型彫り師の技量が最も問われる柄のひとつで、買取相場は8,000円〜3万円程度です。
+                    極めて細い縞模様が無数に並んだ柄です。「万（よろず）の筋」の名のとおり、肉眼では無地に見えるほど細い筋が密集しています。型彫り師の技量が最も問われる柄のひとつです。
                   </p>
                 </div>
               </div>
@@ -679,9 +684,6 @@ export default function KomonTsukesagePage() {
                   <th className="px-4 py-3 text-left font-semibold">
                     特徴
                   </th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
-                    買取相場の目安
-                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -693,9 +695,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     鮫皮状の細かい点描
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜5万円
-                  </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
@@ -704,9 +703,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">三役</td>
                   <td className="px-4 py-3 text-gray-700">
                     縦横に並ぶ小さな四角
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜4万円
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
@@ -717,9 +713,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     斜め45度に並ぶ点
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜4万円
-                  </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
@@ -729,9 +722,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">
                     大小の丸い点
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    8,000円〜3万円
-                  </td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">
@@ -740,9 +730,6 @@ export default function KomonTsukesagePage() {
                   <td className="px-4 py-3 text-gray-700">五役</td>
                   <td className="px-4 py-3 text-gray-700">
                     極めて細い縞模様
-                  </td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">
-                    8,000円〜3万円
                   </td>
                 </tr>
               </tbody>
@@ -754,7 +741,7 @@ export default function KomonTsukesagePage() {
               <strong className="text-[#6b4c8a]">
                 江戸小紋の格と買取価格の関係：
               </strong>
-              江戸小紋は、柄が細かいほど格が高く、買取価格も高くなります。三役の中でも特に「極鮫（ごくざめ）」と呼ばれる最も細かい鮫小紋は最高格とされ、人間国宝・小宮康孝の作品は10万円以上の買取価格がつくこともあります。五役以外の柄（菊菱・宝尽くし・松葉など）も人気がありますが、三役・五役と比較すると買取相場はやや低めです。
+              江戸小紋は、柄が細かいほど格が高く、買取価格も高くなります。三役の中でも特に「極鮫（ごくざめ）」と呼ばれる最も細かい鮫小紋は最高格とされ、人間国宝・小宮康孝の江戸小紋の訪問着は、165,000円で落札された例があります（2026年9月13日落札）。五役以外の柄（菊菱・宝尽くし・松葉など）も人気がありますが、三役・五役と比較すると評価はやや低めです。
             </p>
           </div>
         </div>
@@ -789,7 +776,7 @@ export default function KomonTsukesagePage() {
                 ポイント3：着物専門の買取業者に依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                小紋や付け下げはリサイクルショップでは一律数百円で買い叩かれることがあります。江戸小紋の三役と五役の違いや、作家物の価値を正しく評価できる着物専門の買取業者に依頼することをおすすめします。専門業者であれば、柄の希少性や染めの品質まで見極めて適正価格を提示してくれます。
+                小紋や付け下げはリサイクルショップでは一律の価格で査定されることがあります。江戸小紋の三役と五役の違いや、作家物の価値を正しく評価できる着物専門の買取業者に依頼することをおすすめします。専門業者であれば、柄の希少性や染めの品質まで見極めて適正価格を提示してくれます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

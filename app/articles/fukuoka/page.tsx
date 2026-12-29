@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-default.png"],
     title: "着物買取 福岡のおすすめ業者5選｜博多織も高価買取",
     description:
-      "福岡で着物を高く売るためのおすすめ買取業者5選。博多織・久留米絣の買取相場も解説。",
+      "福岡で着物を高く売るためのおすすめ買取業者5選。博多織・久留米絣の落札相場も解説。",
     url: "https://kimonokaitori-biyori.com/articles/fukuoka/",
     siteName: "着物の買取びより",
     type: "article",
@@ -31,12 +31,12 @@ const faqs = [
   {
     question: "博多織の帯は高く売れますか？",
     answer:
-      "博多織は国の伝統的工芸品に指定されており、特に献上柄の博多帯は需要が安定しています。証紙付きの正絹博多帯であれば5,000円〜5万円程度の買取が期待できます。人間国宝・小川善三郎の作品など作家物はさらに高額になります。",
+      "博多織は国の伝統的工芸品に指定されており、特に献上柄の博多帯は需要が安定しています。当サイトが集計した博多織（帯）のオークション落札データでは、直近30日の落札536件で平均落札価格は約5,735円でした（2026年11月26日集計）。買取業者の査定額は、落札価格より低くなるのが普通です。",
   },
   {
     question: "久留米絣の着物はどのくらいで売れますか？",
     answer:
-      "久留米絣は重要無形文化財にも指定される伝統工芸品です。一般的な久留米絣の着物で3,000円〜2万円、手織りの本藍染めや人間国宝の作品であれば5万円〜20万円以上の買取相場があります。証紙の有無で査定額が大きく変わります。",
+      "久留米絣は重要無形文化財にも指定される伝統工芸品です。当サイトが集計した久留米絣のオークション落札データでは、直近90日の落札179件で平均落札価格は約7,468円、最高落札価格は55,000円（反物）でした（2026年11月21日集計）。買取業者の査定額は、落札価格より低くなるのが普通です。証紙の有無で査定額が大きく変わります。",
   },
   {
     question: "福岡市内で着物を持ち込める店舗はありますか？",
@@ -55,9 +55,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 福岡のおすすめ業者5選｜博多織も高価買取",
   description:
-    "福岡で着物を高く売るためのおすすめ買取業者5選。博多織・久留米絣の買取相場も解説。",
+    "福岡で着物を高く売るためのおすすめ買取業者5選。博多織・久留米絣の落札相場も解説。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function FukuokaPage() {
               福岡で着物を売りたい方に向けて、博多織・久留米絣など地元ゆかりの着物も高価買取してくれるおすすめ業者5選を比較。出張買取・持ち込み・宅配対応の情報もまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -178,7 +178,7 @@ export default function FukuokaPage() {
                 <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 福岡の着物買取事情</a></li>
                 <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 福岡のおすすめ着物買取業者5選</a></li>
                 <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 5社の買取方法・対応エリア比較</a></li>
-                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 福岡ゆかりの着物と買取相場</a></li>
+                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 福岡ゆかりの着物と落札相場</a></li>
                 <li><a href="#area" className="text-[#6b4c8a] hover:underline">5. 福岡県の出張買取対応エリア</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">6. 福岡で着物を高く売るコツ</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">7. よくある質問</a></li>
@@ -441,46 +441,40 @@ export default function FukuokaPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            福岡ゆかりの着物と買取相場
+            福岡ゆかりの着物と落札相場
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯</th>
-                  <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                <tr className="bg-[#6b4c8a] text-white">
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織（献上柄）</td>
-                  <td className="px-4 py-3 text-gray-700">最も代表的な博多帯の柄</td>
-                  <td className="px-4 py-3 font-medium">5,000円〜5万円</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織（帯）</td>
+                  <td className="px-4 py-3 text-gray-700">536件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,735円</td>
+                  <td className="px-4 py-3 text-gray-700">128,888円（本場筑前博多織・手織工房 小森久の草木染の袋帯・2026年10月3日落札）。上位は八寸名古屋帯と袋帯で、ストア出品が多くを占めます。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月26日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織（作家物）</td>
-                  <td className="px-4 py-3 text-gray-700">小川善三郎など人間国宝の作品</td>
-                  <td className="px-4 py-3 font-medium">5万円〜30万円以上</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久留米絣（一般品）</td>
-                  <td className="px-4 py-3 text-gray-700">機械織りの絣織物</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜2万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久留米絣（手織り本藍）</td>
-                  <td className="px-4 py-3 text-gray-700">重要無形文化財指定の手織り</td>
-                  <td className="px-4 py-3 font-medium">5万円〜20万円以上</td>
-                </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">小倉織</td>
-                  <td className="px-4 py-3 text-gray-700">北九州発祥の縞織物</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">3,000円〜3万円</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久留米絣</td>
+                  <td className="px-4 py-3 text-gray-700">179件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約7,468円</td>
+                  <td className="px-4 py-3 text-gray-700">55,000円（中尾公子作の久留米絣の反物・着尺・証紙付き・出品名に「未使用」・2026年9月20日落札・ストア出品）。仕立て済みの着物では39,600円（民芸手織の単衣・2026年10月1日落札・ストア出品）。古布のまとめ売り・リメイク品・他素材の着物の出品は除外。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月21日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
+          </p>
         </div>
       </section>
 

@@ -7,14 +7,14 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "振袖の買取相場｜成人式後に売る方法と高価買取のコツ",
   description:
-    "振袖の買取相場を解説。一般品5,000〜3万円、ブランド品3〜10万円、作家物10万円超の価格目安と、成人式後の売り時・保管状態の影響・帯セットで高額になるコツを紹介します。",
+    "振袖の買取相場を解説。公開オークションの落札データ（件数・平均・最高・取得日）と、一般品・ブランド品・作家物の違い、成人式後の売り時、保管状態の影響、帯・小物セットで売るコツを紹介します。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/furisode/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "振袖の買取相場｜成人式後に売る方法と高価買取のコツ",
     description:
-      "振袖の買取相場と成人式後に高く売る方法を解説。ブランド品・作家物の価格目安も。",
+      "振袖の買取相場と成人式後に高く売る方法を、公開オークションの落札データとあわせて解説。",
     url: "https://kimonokaitori-biyori.com/articles/furisode/",
     siteName: "着物の買取びより",
     type: "article",
@@ -26,7 +26,7 @@ const faqs = [
   {
     question: "成人式で1回着ただけの振袖はいくらで売れますか？",
     answer:
-      "成人式で1回着用した振袖の買取相場は、一般的なものであれば5,000円〜3万円程度です。ブランド品であれば3万円〜10万円、有名作家物であれば10万円以上になることもあります。1回着用で状態が良ければ「美品」として高い評価を受けやすく、特にしつけ糸が一部残っているような状態であれば相場の上限に近い査定が期待できます。",
+      "ブランド・作家・状態によって異なります。公開オークションの振袖の落札は、直近30日で2,666件、平均落札価格は約6,269円、単品の最高は275,000円（藤娘きぬたやの総絞り振袖）でした（2026年10月20日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。1回着用で状態が良ければ「美品」として評価されやすく、しつけ糸が一部残っているような状態であれば、より高い査定が期待できます。",
   },
   {
     question: "振袖はいつ売るのが一番高く売れますか？",
@@ -41,7 +41,7 @@ const faqs = [
   {
     question: "振袖の買取で帯や小物もセットにした方がいいですか？",
     answer:
-      "はい、振袖用の帯（袋帯）や小物（帯締め・帯揚げ・草履・バッグ・髪飾りなど）をセットで出すと、トータルの買取額がアップする可能性があります。特にコーディネートが揃った状態で出せば、セットとしての付加価値が認められます。帯単体でも1,000円〜3万円の値がつくことがあるため、処分するくらいなら一緒に査定に出してください。",
+      "はい、振袖用の帯（袋帯）や小物（帯締め・帯揚げ・草履・バッグ・髪飾りなど）をセットで出すと、トータルの買取額がアップする可能性があります。特にコーディネートが揃った状態で出せば、セットとしての付加価値が認められます。帯は単体でも値がつくことがあるため、処分する前に一緒に査定に出してください。",
   },
   {
     question: "母や祖母の振袖でも買い取ってもらえますか？",
@@ -55,9 +55,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "振袖の買取相場｜成人式後に売る方法と高価買取のコツ",
   description:
-    "振袖の買取相場と成人式後に高く売る方法を解説。ブランド品・作家物の価格目安も。",
+    "振袖の買取相場と成人式後に高く売る方法を、公開オークションの落札データとあわせて解説。",
   datePublished: "2026-04-15",
-  dateModified: "2026-04-15",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -174,7 +174,7 @@ export default function FurisodePage() {
               成人式で着た振袖、そのままタンスに眠っていませんか？振袖は着物の中でも需要が高く、状態が良ければ高額買取が期待できます。種類別の買取相場から高く売るコツまで解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月15日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function FurisodePage() {
       <div className="max-w-4xl mx-auto px-4 mt-4">
         <div className="bg-[#faf7f3] border-l-4 border-[#6b4c8a] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
-          <p>振袖の買取相場は一般品5,000〜3万円、ブランド品3〜10万円、作家物は10万円超。成人式後は早めに売るのがおすすめで、保管期間が長いほどシミや色褪せのリスクが高まり査定額が下がります。</p>
+          <p>公開オークションの振袖の平均落札価格は約6,269円（直近30日2,666件・2026年10月20日取得）、単品の最高は275,000円（藤娘きぬたやの総絞り振袖）です。買取業者の査定額は、落札価格より低くなるのが一般的です。成人式後は早めに売るのがおすすめで、保管期間が長いほどシミや色褪せのリスクが高まり査定額が下がります。</p>
         </div>
       </div>
 
@@ -205,7 +205,7 @@ export default function FurisodePage() {
                 </li>
                 <li>
                   <a href="#brand-price" className="text-[#6b4c8a] hover:underline">
-                    2. ブランド・作家別の買取価格
+                    2. ブランド・作家別の特徴と評価
                   </a>
                 </li>
                 <li>
@@ -247,14 +247,13 @@ export default function FurisodePage() {
             振袖の買取相場【ランク別一覧】
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            振袖の買取相場は、ブランド・素材・状態によって大きく3つのランクに分かれます。以下の一覧表で、お手持ちの振袖がどのランクに該当するか確認してみてください。
+            振袖の評価は、ブランド・素材・状態によって大きく3つのランクに分かれます。以下の一覧表で、お手持ちの振袖がどのランクに該当するか確認してみてください。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">ランク</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold">該当する振袖</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">具体例</th>
                 </tr>
@@ -262,19 +261,16 @@ export default function FurisodePage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-bold text-[#c9a76c]">高額ランク</td>
-                  <td className="px-4 py-3 font-semibold">10万円〜50万円以上</td>
                   <td className="px-4 py-3 text-gray-700">人間国宝・有名作家物</td>
                   <td className="px-4 py-3 text-gray-700">久保田一竹、羽田登喜男、千總の手描き友禅</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-bold text-[#6b4c8a]">中額ランク</td>
-                  <td className="px-4 py-3 font-semibold">3万円〜10万円</td>
                   <td className="px-4 py-3 text-gray-700">有名ブランド品・正絹美品</td>
                   <td className="px-4 py-3 text-gray-700">きもの松葉、一蔵、京友禅の振袖</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-bold text-gray-500 rounded-bl-lg">一般ランク</td>
-                  <td className="px-4 py-3 font-semibold">5,000円〜3万円</td>
                   <td className="px-4 py-3 text-gray-700">一般的な正絹振袖</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">量産品、セット購入品など</td>
                 </tr>
@@ -284,24 +280,48 @@ export default function FurisodePage() {
           <p className="text-xs text-gray-500 mt-3">
             ※ 化繊（ポリエステル）の振袖は買取対象外の業者が多く、値がつかないケースがほとんどです。
           </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">振袖</td>
+                  <td className="px-4 py-3 text-gray-700">2,666件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約6,269円</td>
+                  <td className="px-4 py-3 font-medium">275,000円（藤娘きぬたやの総絞り振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月20日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">総絞りの着物</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約5,399円</td>
+                  <td className="px-4 py-3 font-medium">110,000円（藤娘きぬたやの総絞りの振袖・中古・2026年11月29日落札）。総絞りは生地全体を絞り染めで仕上げた着物で、振袖・訪問着の出品が中心です。最高値は着物単品から選び、羽織・浴衣と、集計期間より前の落札（7〜8月の振袖など）を除外しました。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年12月1日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
+          </p>
 
           <div className="mt-8 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">一般品（5,000円〜3万円）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">一般品</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                呉服店やショッピングモールで購入した一般的な正絹の振袖が該当します。購入価格は20万円〜40万円程度のものが多いですが、中古市場では需要と供給のバランスから買取価格は購入時の5〜15%程度になるのが一般的です。ただし、状態が良く、流行りの柄であれば3万円に近い金額が期待できます。
+                呉服店やショッピングモールで購入した一般的な正絹の振袖が該当します。中古市場では需要と供給のバランスから、買取価格は購入時の価格を大きく下回るのが一般的です。状態が良く、流行りの柄であれば、一般品のなかでも高い評価が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">ブランド品（3万円〜10万円）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">ブランド品</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                有名呉服ブランドや老舗の振袖は、ブランド力による付加価値が認められ、一般品より高額で買い取られます。特に京友禅の老舗「千總」「龍村美術織物」の振袖は人気が高く、状態が良ければ10万円に近い査定額がつくこともあります。購入時の価格帯は50万円〜100万円程度のものが中心です。
+                有名呉服ブランドや老舗の振袖は、ブランド力による付加価値が認められ、一般品より高額で買い取られます。特に京友禅の老舗「千總」「龍村美術織物」の振袖は人気が高く、状態が良ければ高額査定が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
-              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">作家物（10万円〜50万円以上）</h3>
+              <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">作家物</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                人間国宝や著名な友禅作家が手がけた振袖は、芸術品としての価値が認められ、数十万円以上の買取価格がつきます。落款（作家のサイン）や証紙があれば、さらに高額査定が期待できます。購入時100万円以上の振袖が対象で、特に手描き友禅や総絞りの振袖は高い評価を受けます。
+                人間国宝や著名な友禅作家が手がけた振袖は、芸術品としての価値が認められ、一般品とは異なる評価を受けます。落款（作家のサイン）や証紙があれば、さらに高額査定が期待できます。特に手描き友禅や総絞りの振袖は高い評価を受けます。
               </p>
             </div>
           </div>
@@ -313,10 +333,10 @@ export default function FurisodePage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            ブランド・作家別の買取価格
+            ブランド・作家別の特徴と評価
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            振袖はブランドや作家によって買取価格が大きく変わります。以下に代表的なブランド・作家の買取価格の目安をまとめました。
+            振袖はブランドや作家によって買取価格が大きく変わります。以下に代表的なブランド・作家の特徴をまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -324,39 +344,32 @@ export default function FurisodePage() {
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">ブランド・作家</th>
                   <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場の目安</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久保田一竹（辻が花）</td>
                   <td className="px-4 py-3 text-gray-700">人間国宝級。辻が花染めの第一人者</td>
-                  <td className="px-4 py-3 font-medium">30万円〜100万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">千總</td>
                   <td className="px-4 py-3 text-gray-700">京友禅の老舗。460年以上の歴史</td>
-                  <td className="px-4 py-3 font-medium">5万円〜20万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">羽田登喜男</td>
                   <td className="px-4 py-3 text-gray-700">人間国宝。鴛鴦の柄で知られる友禅作家</td>
-                  <td className="px-4 py-3 font-medium">20万円〜50万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">藤娘きぬたや</td>
                   <td className="px-4 py-3 text-gray-700">総絞りの名門ブランド</td>
-                  <td className="px-4 py-3 font-medium">10万円〜30万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京都きもの友禅</td>
                   <td className="px-4 py-3 text-gray-700">全国展開する振袖専門チェーン</td>
-                  <td className="px-4 py-3 font-medium">5,000円〜3万円</td>
                 </tr>
                 <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">一般的な呉服店購入品</td>
                   <td className="px-4 py-3 text-gray-700">量産品やセット販売の振袖</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">3,000円〜2万円</td>
                 </tr>
               </tbody>
             </table>
@@ -433,7 +446,7 @@ export default function FurisodePage() {
             保管状態が査定額に与える影響
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            振袖の買取価格は、保管状態によって大きく変動します。同じ振袖でも、状態次第で数万円の差がつくことがあります。
+            振袖の買取価格は、保管状態によって大きく変動します。同じ振袖でも、状態次第で査定額に差がつきます。
           </p>
 
           <div className="overflow-x-auto">
@@ -442,34 +455,28 @@ export default function FurisodePage() {
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">状態</th>
                   <th className="px-4 py-3 text-left font-semibold">査定への影響</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">想定される減額率</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-green-600">未使用・しつけ糸付き</td>
-                  <td className="px-4 py-3 text-gray-700">最高評価。相場の上限に近い価格</td>
-                  <td className="px-4 py-3 font-medium">減額なし</td>
+                  <td className="px-4 py-3 text-gray-700">最高評価。減額の対象になりにくい</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-green-600">着用1〜2回・美品</td>
                   <td className="px-4 py-3 text-gray-700">高評価。シミ・汚れなしが条件</td>
-                  <td className="px-4 py-3 font-medium">5〜10%減額</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#c9a76c]">数回着用・小さなシミあり</td>
                   <td className="px-4 py-3 text-gray-700">中程度の評価。シミの場所と大きさによる</td>
-                  <td className="px-4 py-3 font-medium">20〜40%減額</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-red-500">目立つシミ・汚れあり</td>
                   <td className="px-4 py-3 text-gray-700">大幅減額。クリーニング費用分が差し引かれる</td>
-                  <td className="px-4 py-3 font-medium">40〜70%減額</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-red-500 rounded-bl-lg">カビ・虫食い・色あせ</td>
                   <td className="px-4 py-3 text-gray-700">大幅減額〜買取不可の可能性</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">70〜100%減額</td>
                 </tr>
               </tbody>
             </table>
@@ -540,46 +547,34 @@ export default function FurisodePage() {
               <thead>
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">品目</th>
-                  <th className="px-4 py-3 text-left font-semibold">単体の買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">セットにした場合の効果</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold">袋帯</td>
-                  <td className="px-4 py-3 text-gray-700">1,000円〜3万円</td>
                   <td className="px-4 py-3 text-gray-700">振袖とのコーディネートで付加価値UP</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold">帯締め</td>
-                  <td className="px-4 py-3 text-gray-700">100円〜1,000円</td>
                   <td className="px-4 py-3 text-gray-700">単体では低額だがセットで加算される</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold">帯揚げ</td>
-                  <td className="px-4 py-3 text-gray-700">100円〜500円</td>
                   <td className="px-4 py-3 text-gray-700">単体では低額だがセットで加算される</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold">草履・バッグ</td>
-                  <td className="px-4 py-3 text-gray-700">500円〜3,000円</td>
                   <td className="px-4 py-3 text-gray-700">草履バッグセットは需要あり</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold rounded-bl-lg">重ね衿・半衿</td>
-                  <td className="px-4 py-3 text-gray-700">100円〜300円</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">小物としてまとめて評価される</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
-            <p className="text-sm leading-relaxed">
-              <strong className="text-[#6b4c8a]">具体例：</strong>
-              振袖（一般品）単体で1万円の査定の場合、袋帯（5,000円）＋帯締め（300円）＋帯揚げ（200円）＋草履バッグ（1,500円）をセットにすると合計1万7,000円ですが、セットのコーディネート価値が加算されて2万円前後になるケースがあります。単品合計よりも2〜3割アップする可能性があります。
-            </p>
-          </div>
         </div>
       </section>
 
@@ -596,7 +591,7 @@ export default function FurisodePage() {
                 コツ1：着物専門の買取業者を選ぶ
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                リサイクルショップや総合買取店では、振袖の価値を正しく評価できない場合があります。着物に精通した専門の査定員がいる業者に依頼することをおすすめします。作家物やブランド品の場合、専門業者と一般業者で数万円の差がつくことも珍しくありません。
+                リサイクルショップや総合買取店では、振袖の価値を正しく評価できない場合があります。着物に精通した専門の査定員がいる業者に依頼することをおすすめします。作家物やブランド品の場合、専門業者と一般業者で査定額に差がつくことがあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">

@@ -6,7 +6,7 @@ import SoubaNote from "../../components/SoubaNote";
 export const metadata: Metadata = {
   title: "【2026年最新】訪問着・留袖の買取相場｜高く売れる条件と相場価格",
   description:
-    "訪問着の買取相場（3,000〜5万円）、色留袖・黒留袖の相場を解説。加賀友禅・京友禅は高額買取。紋の有無の影響や高く売れる条件をまとめました。2026年最新情報。",
+    "訪問着・色留袖・黒留袖の買取相場を、公開オークションの落札データ（件数・平均・最高・取得日）で解説。加賀友禅・京友禅の落札例、紋の有無の影響、高く売れる条件をまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/houmongi-tomesode/",
   },
@@ -35,7 +35,7 @@ const faqs = [
   {
     question: "加賀友禅の訪問着はいくらで売れますか？",
     answer:
-      "加賀友禅の訪問着は、一般的な作品で3万円〜8万円、作家物は作品によって差が大きく、過去約180日の落札例では、初代由水十久の訪問着が660,000円、木村雨山の黒留袖が88,000円でした（Yahoo!オークションの落札相場・2026年12月24日取得）。加賀友禅落款が確認でき、証紙がある場合はさらに高額になります。加賀友禅は色彩の美しさと写実的な花鳥画が特徴で、中古市場でも安定した人気があります。",
+      "公開オークションでの加賀友禅の訪問着の落札は、直近30日で38件、平均落札価格は48,020円でした。作家物は作品によって差が大きく、過去約180日の落札例では、初代由水十久の訪問着が660,000円、木村雨山の黒留袖が88,000円でした（Yahoo!オークションの落札相場・2026年12月24日取得）。加賀友禅落款が確認でき、証紙がある場合は、作品の証明になります。買取業者の査定額は、落札価格より低くなるのが一般的です。加賀友禅は色彩の美しさと写実的な花鳥画が特徴で、中古市場でも安定した人気があります。",
   },
   {
     question: "古い留袖でも買い取ってもらえますか？",
@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "訪問着・色留袖・黒留袖の買取相場と、加賀友禅・京友禅など高く売れる条件を解説。",
   datePublished: "2026-04-15",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -158,7 +158,7 @@ export default function HoumongiTomesodePage() {
               訪問着と留袖はフォーマルな着物として根強い需要があります。加賀友禅・京友禅の高級品は特に高額買取が期待できます。種類別の相場や高く売れる条件を詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月15日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -199,7 +199,7 @@ export default function HoumongiTomesodePage() {
                 </li>
                 <li>
                   <a href="#comparison" className="text-[#6b4c8a] hover:underline">
-                    3. 訪問着と留袖の買取価格比較
+                    3. 訪問着と留袖の落札価格比較
                   </a>
                 </li>
                 <li>
@@ -240,7 +240,7 @@ export default function HoumongiTomesodePage() {
               訪問着は、結婚式のゲスト、入学式・卒業式、お茶会、パーティーなど幅広い場面で着用できるフォーマル着物です。着物の中でも<strong>需要が安定しており、比較的高い買取価格</strong>が期待できます。
             </p>
             <p>
-              一般的な訪問着の買取相場は<strong>3,000円〜5万円</strong>です。ただし、加賀友禅や京友禅の高級品、有名作家物であれば5万円〜30万円以上の買取価格がつくこともあります。
+              訪問着の平均落札価格は<strong>約4,820円</strong>（直近30日2,297件・2026年10月19日取得）です。加賀友禅や京友禅の高級品、有名作家物は、平均を上回る価格で落札される例があります。
             </p>
           </div>
 
@@ -249,39 +249,57 @@ export default function HoumongiTomesodePage() {
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">訪問着の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">備考</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">一般的な正絹訪問着</td>
-                  <td className="px-4 py-3">3,000円〜2万円</td>
                   <td className="px-4 py-3 text-gray-600">量産品や呉服店購入品</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅の訪問着</td>
-                  <td className="px-4 py-3">1万円〜5万円</td>
                   <td className="px-4 py-3 text-gray-600">手描き友禅は高額に</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅の訪問着</td>
-                  <td className="px-4 py-3">3万円〜8万円</td>
                   <td className="px-4 py-3 text-gray-600">加賀五彩の色使いが特徴</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有名作家の訪問着</td>
-                  <td className="px-4 py-3">5万円〜30万円以上</td>
                   <td className="px-4 py-3 text-gray-600">作品ごとの差が大きい</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">総絞り訪問着</td>
-                  <td className="px-4 py-3">2万円〜10万円</td>
                   <td className="px-4 py-3 text-gray-600 rounded-br-lg">手作業の絞り技法が高評価</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">訪問着</td>
+                  <td className="px-4 py-3 text-gray-700">2,297件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,820円</td>
+                  <td className="px-4 py-3 font-medium">363,000円（加賀友禅・初代 由水十久の未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月19日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅の訪問着</td>
+                  <td className="px-4 py-3 text-gray-700">38件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">48,020円</td>
+                  <td className="px-4 py-3 font-medium">660,000円（初代 由水十久の訪問着・2026年12月18日落札）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年12月24日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。加賀友禅は訪問着だけの集計で、オークファンの件数・平均の表示値とYahoo!オークションの単品の最高です。詳しくは<Link href="/articles/kaga-yuzen/" className="text-[#6b4c8a] underline">加賀友禅の落札相場</Link>をご覧ください。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
+          </p>
 
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">訪問着が高く売れる理由</h3>
@@ -316,77 +334,51 @@ export default function HoumongiTomesodePage() {
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              留袖は最もフォーマルな着物のひとつで、主に結婚式で新郎新婦の母親や親族が着用します。色留袖と黒留袖の2種類があり、それぞれ買取相場が異なります。
+              留袖は最もフォーマルな着物のひとつで、主に結婚式で新郎新婦の母親や親族が着用します。色留袖と黒留袖の2種類があり、それぞれ平均落札価格が異なります。
             </p>
             <p>
-              留袖全体の買取相場は<strong>3,000円〜4万円</strong>程度です。色留袖の方が汎用性が高いため、黒留袖よりもやや高い相場になっています。
+              平均落札価格は、色留袖が<strong>約4,169円</strong>（直近30日295件）、黒留袖が<strong>約2,733円</strong>（直近30日1,225件）でした（いずれも2026年10月18日取得）。色留袖は黒留袖より着用できる場面が広く、平均落札価格も黒留袖を上回っています。
             </p>
           </div>
 
           <div className="mt-6 grid md:grid-cols-2 gap-5">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-lg">色留袖の買取相場</h3>
-              <p className="text-2xl font-bold text-[#c9a76c] mb-3">3,000円〜4万円</p>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
+              <p className="text-sm leading-relaxed text-gray-700">
                 色留袖は黒以外の色地に裾模様が入った着物です。一つ紋〜五つ紋まであり、紋の数によって格式が変わります。三つ紋以上であればフォーマルな場面に対応でき、一つ紋であれば準礼装として幅広く着用可能です。
               </p>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b-2 border-[#6b4c8a]">
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">種類</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">相場</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">一般品</td>
-                      <td className="px-2 py-2">3,000円〜1万円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">友禅・高級品</td>
-                      <td className="px-2 py-2">1万円〜4万円</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">作家物</td>
-                      <td className="px-2 py-2">4万円〜15万円以上</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-lg">黒留袖の買取相場</h3>
-              <p className="text-2xl font-bold text-[#c9a76c] mb-3">1,000円〜3万円</p>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                黒留袖は黒地に裾模様が入った最も格式の高い着物です。既婚女性が結婚式で着用する第一礼装として知られています。五つ紋が基本で、使用場面が限定的なため、色留袖や訪問着と比べると需要がやや少なく、買取相場も低めです。
+              <p className="text-sm leading-relaxed text-gray-700">
+                黒留袖は黒地に裾模様が入った最も格式の高い着物です。既婚女性が結婚式で着用する第一礼装として知られています。五つ紋が基本で、使用場面が限定的なため、色留袖や訪問着と比べると需要がやや少なく、平均落札価格も低めです。
               </p>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b-2 border-[#6b4c8a]">
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">種類</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">相場</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">一般品</td>
-                      <td className="px-2 py-2">1,000円〜5,000円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">友禅・高級品</td>
-                      <td className="px-2 py-2">5,000円〜3万円</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">作家物</td>
-                      <td className="px-2 py-2">3万円〜10万円以上</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
             </div>
           </div>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">色留袖</td>
+                  <td className="px-4 py-3 text-gray-700">295件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,169円</td>
+                  <td className="px-4 py-3 font-medium">200,000円（江戸時代のアンティーク）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">黒留袖</td>
+                  <td className="px-4 py-3 text-gray-700">1,225件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約2,733円</td>
+                  <td className="px-4 py-3 font-medium">154,000円（人間国宝・森口華弘の作品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。
+          </p>
         </div>
       </section>
 
@@ -395,10 +387,10 @@ export default function HoumongiTomesodePage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            訪問着と留袖の買取価格比較
+            訪問着と留袖の落札価格比較
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            訪問着と留袖（色留袖・黒留袖）の買取相場を一覧で比較してみてください。
+            訪問着と留袖（色留袖・黒留袖）の平均落札価格・着用場面・需要を一覧で比較しました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -412,22 +404,22 @@ export default function HoumongiTomesodePage() {
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold">一般品の相場</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">3,000円〜2万円</td>
-                  <td className="px-4 py-3">3,000円〜1万円</td>
-                  <td className="px-4 py-3">1,000円〜5,000円</td>
+                  <td className="px-4 py-3 font-semibold">落札件数（直近30日）</td>
+                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">2,297件</td>
+                  <td className="px-4 py-3">295件</td>
+                  <td className="px-4 py-3">1,225件</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold">高級品の相場</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">2万円〜5万円</td>
-                  <td className="px-4 py-3">1万円〜4万円</td>
-                  <td className="px-4 py-3">5,000円〜3万円</td>
+                  <td className="px-4 py-3 font-semibold">平均落札価格</td>
+                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">約4,820円</td>
+                  <td className="px-4 py-3">約4,169円</td>
+                  <td className="px-4 py-3">約2,733円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold">作家物の相場</td>
-                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">5万円〜30万円以上</td>
-                  <td className="px-4 py-3">4万円〜15万円以上</td>
-                  <td className="px-4 py-3">3万円〜10万円以上</td>
+                  <td className="px-4 py-3 font-semibold">取得日</td>
+                  <td className="px-4 py-3 font-medium text-[#6b4c8a]">2026年10月19日</td>
+                  <td className="px-4 py-3">2026年10月18日</td>
+                  <td className="px-4 py-3">2026年10月18日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold">着用場面</td>
@@ -477,25 +469,21 @@ export default function HoumongiTomesodePage() {
                   <thead>
                     <tr className="border-b-2 border-[#c9a76c]">
                       <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">作家</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">買取相場</th>
+                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">落札例</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-[#e8ddd0]">
                       <td className="px-2 py-2">木村雨山（人間国宝）</td>
-                      <td className="px-2 py-2">落札例 88,000円（黒留袖・2026年9月）</td>
+                      <td className="px-2 py-2">88,000円（黒留袖・2026年9月18日落札）</td>
                     </tr>
                     <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">由水十久</td>
-                      <td className="px-2 py-2">10万円〜50万円</td>
+                      <td className="px-2 py-2">初代 由水十久</td>
+                      <td className="px-2 py-2">660,000円（訪問着・2026年12月18日落札）</td>
                     </tr>
                     <tr className="border-b border-[#e8ddd0]">
                       <td className="px-2 py-2">百貫華峰</td>
-                      <td className="px-2 py-2">5万円〜20万円</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">一般作家</td>
-                      <td className="px-2 py-2">3万円〜10万円</td>
+                      <td className="px-2 py-2">9,163円（色留袖・2026年9月12日落札）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -504,32 +492,24 @@ export default function HoumongiTomesodePage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">京友禅</h3>
               <p className="text-sm leading-relaxed text-gray-700 mb-4">
-                京都で生産される友禅染め。華やかで雅な色彩が特徴で、手描き友禅に加えて刺繍・金箔・絞りなど多彩な技法を組み合わせた豪華な作品が多く見られます。千總・龍村美術織物など老舗ブランドの作品は特に高く評価されています。
+                京都で生産される友禅染め。華やかで雅な色彩が特徴で、手描き友禅に加えて刺繍・金箔・絞りなど多彩な技法を組み合わせた豪華な作品が多く見られます。羽田登喜男・森口華弘などの人間国宝の作品や、千總・龍村美術織物など老舗ブランドの作品は特に高く評価されています。
               </p>
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse text-sm">
                   <thead>
                     <tr className="border-b-2 border-[#c9a76c]">
                       <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">ブランド・作家</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">買取相場</th>
+                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">落札データ</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">羽田登喜男（人間国宝）</td>
-                      <td className="px-2 py-2">20万円〜80万円以上</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">千總</td>
-                      <td className="px-2 py-2">5万円〜20万円</td>
+                      <td className="px-2 py-2">京友禅（全体）</td>
+                      <td className="px-2 py-2">平均 約6,916円（直近90日288件・2026年11月27日取得）</td>
                     </tr>
                     <tr className="border-b border-[#e8ddd0]">
                       <td className="px-2 py-2">森口華弘（人間国宝）</td>
-                      <td className="px-2 py-2">15万円〜50万円以上</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">一般品</td>
-                      <td className="px-2 py-2">1万円〜5万円</td>
+                      <td className="px-2 py-2">154,000円（黒留袖・2026年10月18日取得）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -588,7 +568,7 @@ export default function HoumongiTomesodePage() {
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">ポイント：</strong>
-              家紋が入っている着物は、次の購入者が同じ家紋でない限り紋替えが必要になります。紋替えの費用（5,000円〜1万円程度）が査定額から差し引かれることがあります。ただし、「通紋」（桐紋など一般的な家紋）であれば影響は小さくなります。縫い紋（刺繍の紋）は比較的容易に変更できるため、染め紋よりも影響が少ない傾向です。
+              家紋が入っている着物は、次の購入者が同じ家紋でない限り紋替えが必要になります。紋替えの費用が査定額から差し引かれることがあります。ただし、「通紋」（桐紋など一般的な家紋）であれば影響は小さくなります。縫い紋（刺繍の紋）は比較的容易に変更できるため、染め紋よりも影響が少ない傾向です。
             </p>
           </div>
         </div>
@@ -623,7 +603,7 @@ export default function HoumongiTomesodePage() {
                 ポイント3：複数業者で相見積もり
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                業者によって査定基準が異なるため、同じ訪問着でも数万円の差がつくことがあります。3社以上の無料査定を利用して、最も高い金額を提示した業者に売ってください。
+                業者によって査定基準が異なるため、同じ訪問着でも査定額に差がつくことがあります。3社以上の無料査定を利用して、最も高い金額を提示した業者に売ってください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -639,7 +619,7 @@ export default function HoumongiTomesodePage() {
                 ポイント5：帯・小物をセットで出す
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                訪問着・留袖に合わせた袋帯や帯締め・帯揚げ・草履バッグをセットで出すと、トータルの買取額がアップします。特にフォーマル用の袋帯は単体でも数千円〜数万円の価値があります。
+                訪問着・留袖に合わせた袋帯や帯締め・帯揚げ・草履バッグをセットで出すと、トータルの買取額がアップします。特にフォーマル用の袋帯は単体でも買取の対象になります。
               </p>
             </div>
           </div>

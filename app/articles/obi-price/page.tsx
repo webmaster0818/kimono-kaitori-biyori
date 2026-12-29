@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "帯の買取相場｜袋帯・名古屋帯・丸帯の値段と高く売る方法",
   description:
-    "帯の買取相場を種類別に解説。袋帯1,000〜3万円、名古屋帯500〜1万円、丸帯5,000〜5万円の価格目安。西陣織・博多織は高額に。帯単体vs着物セットの比較や保管方法も紹介。",
+    "帯の買取相場を種類別に解説。袋帯・名古屋帯・博多織の落札データ（件数・平均・最高・取得日）と、丸帯・半幅帯の特徴、西陣織・博多織の証紙の見方、帯を高く売る方法と保管方法をまとめました。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/obi-price/",
   },
@@ -26,17 +26,17 @@ const faqs = [
   {
     question: "帯だけでも買い取ってもらえますか？",
     answer:
-      "はい、帯だけでも買取対応している業者がほとんどです。特に袋帯や丸帯は単体でも数千円〜数万円の値がつくことがあります。名古屋帯や半幅帯は比較的低額になりやすいですが、西陣織や博多織のブランド品であれば高額査定が期待できます。ただし、着物とセットで出した方がトータルの買取額が上がるケースが多く見られます。",
+      "はい、帯だけでも買取対応している業者がほとんどです。公開オークションの平均落札価格は、袋帯（正絹）が約5,014円（直近30日6,842件・2026年11月3日取得）、名古屋帯（正絹）が約4,451円（直近30日2,932件・2026年11月1日取得）でした。買取業者の査定額は、落札価格より低くなるのが一般的です。着物とセットで出すと、トータルの買取額が上がるケースもあります。",
   },
   {
     question: "西陣織の帯はいくらで売れますか？",
     answer:
-      "西陣織の袋帯の場合、一般品で3,000円〜1万円、龍村美術織物や川島織物など有名ブランドの作品で1万円〜5万円以上の買取相場です。人間国宝や有名作家の作品はさらに高額になり、10万円以上の買取実績もあります。証紙や落款の有無が査定額に大きく影響しますので、必ずご確認ください。",
+      "ブランド・作家・証紙の有無・状態によって大きく異なります。このページでは西陣織だけの落札データを掲載していませんが、袋帯（正絹）全体では、直近30日の落札6,842件の平均が約5,014円、単品の最高は607,200円（明綴れ・全通柄の袋帯）でした（2026年11月3日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。証紙や落款の有無が査定額に影響しますので、必ずご確認ください。",
   },
   {
     question: "博多織の帯の買取相場はどのくらいですか？",
     answer:
-      "博多織の帯は、名古屋帯で1,000円〜5,000円、袋帯で3,000円〜1万5,000円程度が一般的な相場です。「献上柄」の博多帯は定番人気があり、状態が良ければ相場の上限に近い価格が期待できます。本場筑前博多織の証紙（博多織工業組合の金ラベル）があればさらに高評価です。",
+      "公開オークションでの博多織（帯）の落札は、直近30日で536件、平均落札価格は約5,735円でした（2026年11月26日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。「献上柄」の博多帯は定番の人気があります。本場筑前博多織の証紙（博多織工業組合の金ラベル）があれば、品質の証明になります。",
   },
   {
     question: "帯の状態が悪くても買い取ってもらえますか？",
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "袋帯・名古屋帯・丸帯の買取相場と高く売る方法を解説。西陣織・博多織の高額買取情報も。",
   datePublished: "2026-04-15",
-  dateModified: "2026-04-15",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function ObiPricePage() {
               帯は着物と並んで買取価値の高い和装品です。袋帯・名古屋帯・丸帯の種類別相場から、西陣織・博多織の高額買取情報、帯を高く売るための方法まで詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月15日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -234,15 +234,13 @@ export default function ObiPricePage() {
             【種類別】帯の買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            帯にはさまざまな種類があり、それぞれ買取相場が異なります。以下に2026年時点の主な帯の種類別買取相場をまとめました。
+            帯にはさまざまな種類があり、用途や需要が異なります。主な帯の特徴と、当サイトで集計した公開オークションの落札データをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">帯の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold">高級品の相場</th>
                   <th className="px-4 py-3 text-left font-semibold">用途</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">需要</th>
                 </tr>
@@ -250,36 +248,26 @@ export default function ObiPricePage() {
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">袋帯</td>
-                  <td className="px-4 py-3">1,000円〜1万円</td>
-                  <td className="px-4 py-3">1万円〜3万円以上</td>
                   <td className="px-4 py-3 text-gray-600">フォーマル〜セミフォーマル</td>
                   <td className="px-4 py-3 font-bold text-[#c9a76c]">高い</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">名古屋帯</td>
-                  <td className="px-4 py-3">500円〜5,000円</td>
-                  <td className="px-4 py-3">5,000円〜1万円以上</td>
                   <td className="px-4 py-3 text-gray-600">カジュアル〜セミフォーマル</td>
                   <td className="px-4 py-3 font-bold text-[#6b4c8a]">中程度</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">丸帯</td>
-                  <td className="px-4 py-3">5,000円〜2万円</td>
-                  <td className="px-4 py-3">2万円〜5万円以上</td>
                   <td className="px-4 py-3 text-gray-600">最高格のフォーマル</td>
                   <td className="px-4 py-3 font-bold text-[#c9a76c]">高い</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">半幅帯</td>
-                  <td className="px-4 py-3">100円〜1,000円</td>
-                  <td className="px-4 py-3">1,000円〜3,000円</td>
                   <td className="px-4 py-3 text-gray-600">カジュアル・浴衣用</td>
                   <td className="px-4 py-3 font-bold text-gray-500">低い</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">角帯</td>
-                  <td className="px-4 py-3">100円〜500円</td>
-                  <td className="px-4 py-3">500円〜3,000円</td>
                   <td className="px-4 py-3 text-gray-600">男性用</td>
                   <td className="px-4 py-3 font-bold text-gray-500 rounded-br-lg">低い</td>
                 </tr>
@@ -287,7 +275,38 @@ export default function ObiPricePage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は正絹素材の場合の目安です。化繊素材は大幅に安くなります。
+            ※ 化繊素材の帯は、正絹の帯と比べて査定額が大幅に下がります。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">帯の種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">袋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">6,842件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,014円</td>
+                  <td className="px-4 py-3 font-medium">607,200円（明綴れ・全通柄の袋帯）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月3日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">名古屋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">2,932件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,451円</td>
+                  <td className="px-4 py-3 font-medium">352,000円（伊兵衛織の工芸手織・八寸名古屋帯・中古）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月1日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織（帯）</td>
+                  <td className="px-4 py-3 text-gray-700">536件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,735円</td>
+                  <td className="px-4 py-3 font-medium">128,888円（本場筑前博多織・手織工房 小森久の草木染の袋帯・2026年10月3日落札）。上位は八寸名古屋帯と袋帯で、ストア出品が多くを占めます。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月26日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。丸帯・半幅帯・角帯の落札データは、このページには掲載していません。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
           </p>
         </div>
       </section>
@@ -304,7 +323,7 @@ export default function ObiPricePage() {
               袋帯は、結婚式・入学式・お茶会などフォーマルな場面で使われる帯です。表と裏が別々の生地で仕立てられており、二重太鼓に結ぶのが一般的です。帯の中でも<strong>最も需要が高く、買取価格も高め</strong>です。
             </p>
             <p>
-              一般的な袋帯の買取相場は<strong>1,000円〜3万円</strong>ですが、西陣織の名門ブランドや人間国宝の作品は<strong>3万円〜10万円以上</strong>の値がつくこともあります。
+              袋帯（正絹）の平均落札価格は<strong>約5,014円</strong>（直近30日6,842件・2026年11月3日取得）です。人間国宝の作品や、作家・工房の名前がある帯は、平均を大きく上回る価格で落札されています。
             </p>
           </div>
 
@@ -313,34 +332,28 @@ export default function ObiPricePage() {
               <thead>
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">袋帯の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">特徴</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">一般的な正絹袋帯</td>
-                  <td className="px-4 py-3">1,000円〜5,000円</td>
                   <td className="px-4 py-3 text-gray-700">量産品、呉服店のセット品など</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">西陣織の袋帯</td>
-                  <td className="px-4 py-3">3,000円〜1万円</td>
                   <td className="px-4 py-3 text-gray-700">西陣織証紙付き。品質保証あり</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">龍村美術織物</td>
-                  <td className="px-4 py-3">1万円〜5万円</td>
                   <td className="px-4 py-3 text-gray-700">最高級ブランド。美術品クラス</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">川島織物</td>
-                  <td className="px-4 py-3">5,000円〜3万円</td>
                   <td className="px-4 py-3 text-gray-700">老舗の名門ブランド</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">人間国宝・作家物</td>
-                  <td className="px-4 py-3">3万円〜10万円以上</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">北村武資、喜多川平朗など</td>
                 </tr>
               </tbody>
@@ -358,10 +371,10 @@ export default function ObiPricePage() {
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              名古屋帯は、カジュアルからセミフォーマルまで幅広く使える帯です。袋帯より幅が狭く、一重太鼓に結ぶのが基本です。日常的に着物を着る方に人気があり、<strong>買取相場は500円〜1万円</strong>程度です。
+              名古屋帯は、カジュアルからセミフォーマルまで幅広く使える帯です。袋帯より幅が狭く、一重太鼓に結ぶのが基本です。日常的に着物を着る方に人気があります。名古屋帯（正絹）の平均落札価格は<strong>約4,451円</strong>（直近30日2,932件・2026年11月1日取得）です。
             </p>
             <p>
-              袋帯と比べると相場はやや低めですが、博多織や西陣織のブランド品、作家物の手描き名古屋帯は高額査定が期待できます。
+              袋帯と比べると平均落札価格はやや低めですが、博多織や西陣織のブランド品、作家物の手描き名古屋帯は高額査定が期待できます。
             </p>
           </div>
 
@@ -370,34 +383,28 @@ export default function ObiPricePage() {
               <thead>
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">名古屋帯の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">特徴</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">一般的な正絹名古屋帯</td>
-                  <td className="px-4 py-3">500円〜3,000円</td>
                   <td className="px-4 py-3 text-gray-700">量産品、カジュアル向け</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織名古屋帯</td>
-                  <td className="px-4 py-3">1,000円〜5,000円</td>
                   <td className="px-4 py-3 text-gray-700">献上柄が定番人気</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">西陣織名古屋帯</td>
-                  <td className="px-4 py-3">2,000円〜8,000円</td>
                   <td className="px-4 py-3 text-gray-700">織りの技術が高く評価される</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">手描き友禅名古屋帯</td>
-                  <td className="px-4 py-3">3,000円〜1万円</td>
                   <td className="px-4 py-3 text-gray-700">一点物の手描き作品</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">作家物名古屋帯</td>
-                  <td className="px-4 py-3">5,000円〜3万円以上</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">有名作家の落款付き</td>
                 </tr>
               </tbody>
@@ -418,7 +425,7 @@ export default function ObiPricePage() {
               丸帯は帯の中でも最も格式が高く、かつては花嫁衣装や最高礼装に使われていた帯です。現在は生産量が少なく、アンティーク品として<strong>コレクター需要が高い</strong>のが特徴です。
             </p>
             <p>
-              丸帯の買取相場は<strong>5,000円〜5万円</strong>で、帯の中では最も高額です。特に大正〜昭和初期の状態の良い丸帯は、アンティーク品として高い評価を受けます。
+              大正〜昭和初期の状態の良い丸帯は、アンティーク品として高い評価を受けます。丸帯だけの落札データは、このページには掲載していません。
             </p>
           </div>
 
@@ -449,24 +456,20 @@ export default function ObiPricePage() {
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">丸帯の状態</th>
-                  <th className="px-4 py-3 text-left font-semibold">買取相場</th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">備考</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-green-600">美品・状態良好</td>
-                  <td className="px-4 py-3">2万円〜5万円以上</td>
-                  <td className="px-4 py-3 text-gray-700">シミ・色あせなし。高額期待</td>
+                  <td className="px-4 py-3 text-gray-700">シミ・色あせなし。高い評価が期待できる</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#c9a76c]">並品・多少の経年劣化</td>
-                  <td className="px-4 py-3">5,000円〜2万円</td>
                   <td className="px-4 py-3 text-gray-700">軽いシミ・色あせあり</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-red-500 rounded-bl-lg">状態が悪い</td>
-                  <td className="px-4 py-3">1,000円〜5,000円</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">大きなシミ・虫食いあり</td>
                 </tr>
               </tbody>
@@ -491,71 +494,15 @@ export default function ObiPricePage() {
           <div className="mt-6 grid md:grid-cols-2 gap-5">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-lg">西陣織</h3>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
+              <p className="text-sm leading-relaxed text-gray-700">
                 京都の西陣地区で生産される高級織物。金糸・銀糸を使った豪華な柄が特徴で、フォーマルな袋帯の多くが西陣織です。「西陣織工業組合」発行の証紙が品質保証の証です。
               </p>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b-2 border-[#c9a76c]">
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">ブランド</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">買取相場</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">龍村美術織物</td>
-                      <td className="px-2 py-2">1万円〜5万円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">川島織物</td>
-                      <td className="px-2 py-2">5,000円〜3万円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">となみ織物</td>
-                      <td className="px-2 py-2">3,000円〜1万5,000円</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">一般的な西陣織</td>
-                      <td className="px-2 py-2">1,000円〜8,000円</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-lg">博多織</h3>
-              <p className="text-sm leading-relaxed text-gray-700 mb-4">
+              <p className="text-sm leading-relaxed text-gray-700">
                 福岡県博多で生産される織物。しっかりとした締め心地が特徴で、「献上柄」（独鈷と華皿の柄）が定番です。「本場筑前博多織」の証紙（金・銀・紫ラベル）が品質の証です。
               </p>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b-2 border-[#c9a76c]">
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">種類</th>
-                      <th className="px-2 py-2 text-left font-semibold text-[#6b4c8a]">買取相場</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">金ラベル（最高級）</td>
-                      <td className="px-2 py-2">3,000円〜1万5,000円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">銀ラベル</td>
-                      <td className="px-2 py-2">1,000円〜8,000円</td>
-                    </tr>
-                    <tr className="border-b border-[#e8ddd0]">
-                      <td className="px-2 py-2">紫ラベル</td>
-                      <td className="px-2 py-2">500円〜3,000円</td>
-                    </tr>
-                    <tr>
-                      <td className="px-2 py-2">一般品</td>
-                      <td className="px-2 py-2">300円〜2,000円</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
             </div>
           </div>
         </div>
@@ -569,7 +516,7 @@ export default function ObiPricePage() {
             帯単体 vs 着物セットの買取比較
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            帯は単体でも買取可能ですが、着物とセットで出した方がトータルの買取額が高くなるケースが多く見られます。以下に具体的な比較をまとめました。
+            帯は単体でも買取可能ですが、着物とセットで出した方がトータルの買取額が高くなるケースが多く見られます。以下に売り方ごとの違いをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -586,13 +533,13 @@ export default function ObiPricePage() {
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">帯単体で売る</td>
                   <td className="px-4 py-3 text-gray-700">手軽。不要な帯だけ処分できる</td>
                   <td className="px-4 py-3 text-gray-700">セットより総額が低くなりがち</td>
-                  <td className="px-4 py-3">帯の相場通り</td>
+                  <td className="px-4 py-3">帯のみの査定額</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">着物とセットで売る</td>
                   <td className="px-4 py-3 text-gray-700">コーディネート付加価値で増額</td>
                   <td className="px-4 py-3 text-gray-700">着物も手放す必要がある</td>
-                  <td className="px-4 py-3 font-medium text-[#c9a76c]">単品合計より2〜3割UP</td>
+                  <td className="px-4 py-3 font-medium text-[#c9a76c]">単品合計より高くなる場合がある</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">帯＋小物セット</td>
@@ -604,12 +551,6 @@ export default function ObiPricePage() {
             </table>
           </div>
 
-          <div className="mt-6 bg-[#faf8f5] border border-[#e8ddd0] rounded-xl p-5">
-            <p className="text-sm leading-relaxed">
-              <strong className="text-[#6b4c8a]">具体例：</strong>
-              訪問着（単体査定1万5,000円）＋袋帯（単体査定5,000円）＝単品合計2万円のところ、セットで出すと2万5,000円〜2万8,000円になるケースがあります。コーディネートの統一感があるほどセット価値が高く評価されます。
-            </p>
-          </div>
         </div>
       </section>
 
@@ -692,7 +633,7 @@ export default function ObiPricePage() {
                 コツ1：証紙を必ず添える
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                西陣織の証紙、博多織のラベル（金・銀・紫）、その他産地証紙は帯の価値を証明する重要な書類です。たとう紙の中や購入時の箱を確認し、必ず帯と一緒に査定に出してください。証紙があるだけで買取価格が2倍以上になることもあります。
+                西陣織の証紙、博多織のラベル（金・銀・紫）、その他産地証紙は帯の価値を証明する重要な書類です。たとう紙の中や購入時の箱を確認し、必ず帯と一緒に査定に出してください。証紙の有無で査定額が変わることがあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -700,7 +641,7 @@ export default function ObiPricePage() {
                 コツ2：着物専門の買取業者に依頼
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                帯の価値を正しく評価するには、西陣織や博多織のブランドを見分ける知識が必要です。リサイクルショップでは一律数百円の査定になることもありますが、着物専門の業者であれば数千円〜数万円の適正価格で評価してもらえます。
+                帯の価値を正しく評価するには、西陣織や博多織のブランドを見分ける知識が必要です。リサイクルショップでは一律の価格で査定されることもありますが、着物専門の業者であれば、産地やブランドを踏まえた評価が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -708,7 +649,7 @@ export default function ObiPricePage() {
                 コツ3：着物とセットで出す
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                着物と帯をコーディネートで揃えてセットで出すと、単品合計よりも2〜3割高い買取額が期待できます。特にフォーマルな着物（訪問着・留袖・振袖）と合わせた袋帯はセット価値が高い傾向があります。
+                着物と帯をコーディネートで揃えてセットで出すと、単品合計よりも高い買取額が期待できます。特にフォーマルな着物（訪問着・留袖・振袖）と合わせた袋帯はセット価値が高い傾向があります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -716,7 +657,7 @@ export default function ObiPricePage() {
                 コツ4：複数業者で相見積もり
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                帯の査定基準は業者によって異なります。特に高級ブランドの帯は、業者間で数千円〜数万円の差がつくことがあります。3社以上の無料査定を利用して、最も高い金額を提示した業者に売ってください。
+                帯の査定基準は業者によって異なります。特に高級ブランドの帯は、業者間で査定額に差がつくことがあります。3社以上の無料査定を利用して、最も高い金額を提示した業者に売ってください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -724,7 +665,7 @@ export default function ObiPricePage() {
                 コツ5：早めに売る
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                帯は時間が経つほどシミ・カビ・色あせのリスクが高まります。特に正絹の帯は湿気に弱いため、使わないと決めたら早めに査定に出すことが高額買取のポイントです。保管状態が悪化してからでは、数千円〜数万円の損失になることもあります。
+                帯は時間が経つほどシミ・カビ・色あせのリスクが高まります。特に正絹の帯は湿気に弱いため、使わないと決めたら早めに査定に出すことが高額買取のポイントです。保管状態が悪化すると、査定額が下がる原因になります。
               </p>
             </div>
           </div>
@@ -747,7 +688,7 @@ export default function ObiPricePage() {
                 西陣織の袋帯（特に人間国宝・北村武資作品）
               </h4>
               <p className="text-sm leading-relaxed text-gray-700">
-                人間国宝・北村武資氏の作品は「経錦（たてにしき）」や「羅（ら）」の技法で知られ、袋帯1本で数十万円の買取価格がつくことがあります。西陣織の中でも最高峰に位置づけられ、コレクター需要も高いため、着物本体を大きく上回る価格になるケースがあります。
+                人間国宝・北村武資氏の作品は「経錦（たてにしき）」や「羅（ら）」の技法で知られ、袋帯のなかでも高い評価を受けます。西陣織の中でも最高峰に位置づけられ、コレクター需要も高いため、着物本体を大きく上回る価格になるケースがあります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -755,7 +696,7 @@ export default function ObiPricePage() {
                 龍村美術織物の帯
               </h4>
               <p className="text-sm leading-relaxed text-gray-700">
-                「龍村」ブランドの帯は美術品としての価値も高く、正倉院文様や名物裂の復元織物などは特に高額です。状態の良い龍村の袋帯は10万円以上の買取価格がつくことも珍しくありません。
+                「龍村」ブランドの帯は美術品としての価値も高く、正倉院文様や名物裂の復元織物などは特に高く評価されます。状態の良い袋帯は高額査定が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -857,7 +798,7 @@ export default function ObiPricePage() {
                 大島紬の買取相場
               </h3>
               <p className="text-xs text-gray-600">
-                泥染め・藍大島・白大島など種類別の買取価格と高く売るコツを解説。
+                泥染め・藍大島・白大島など種類別の特徴と、落札データ・高く売るコツを解説。
               </p>
             </Link>
           </div>

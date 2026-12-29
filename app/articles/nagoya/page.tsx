@@ -32,12 +32,12 @@ const faqs = [
   {
     question: "有松絞りの着物は名古屋で高く売れますか？",
     answer:
-      "有松絞り（有松鳴海絞り）は名古屋の伝統工芸品であり、地元の買取業者は価値をよく理解しています。本藍染めの有松絞りであれば3万円〜15万円程度の買取相場が見込めます。証紙（伝統工芸品証紙）があればさらに高額査定が期待できます。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。",
+      "有松絞り（有松鳴海絞り）は名古屋の伝統工芸品であり、地元の買取業者は価値をよく理解しています。当サイトが集計した有松絞りのオークション落札データでは、直近90日の落札113件で平均落札価格は約7,201円でした（2026年11月24日集計。浴衣のほか、洋服や小物も含みます）。買取業者の査定額は、落札価格より低くなるのが普通です。証紙（伝統工芸品証紙）がある場合は、査定の際に一緒に提示してください。着物に詳しい人が査定するかを、申し込む前に確認することをおすすめします。",
   },
   {
     question: "名古屋帯の買取相場はどのくらいですか？",
     answer:
-      "名古屋帯の買取相場は、一般品で500円〜3,000円、ブランド品（西陣織など）で3,000円〜2万円、作家物で2万円〜10万円程度です。名古屋帯はカジュアルからセミフォーマルまで幅広く使われるため、需要が安定しています。単体では低額でも、着物とセットで出すとプラス評価されます。",
+      "当サイトが集計した名古屋帯（正絹）のオークション落札データでは、直近30日の落札2,932件で平均落札価格は約4,451円でした（2026年11月1日集計）。買取業者の査定額は、落札価格より低くなるのが普通です。名古屋帯はカジュアルからセミフォーマルまで幅広く使われるため、需要が安定しています。単体では低額でも、着物とセットで出すとプラス評価されます。",
   },
   {
     question: "愛知県の郊外でも出張買取に来てもらえますか？",
@@ -56,9 +56,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 名古屋のおすすめ業者5選｜愛知県の持ち込み・出張対応",
   description:
-    "名古屋・愛知県で着物を高く売るためのおすすめ買取業者5選。有松絞り・名古屋帯の買取相場も。",
+    "名古屋・愛知県で着物を高く売るためのおすすめ買取業者5選。有松絞り・名古屋帯の落札相場も掲載。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -157,10 +157,10 @@ export default function NagoyaPage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              名古屋・愛知県で着物を売りたい方に向けて、持ち込み買取・出張買取に対応したおすすめ業者5選を比較。有松絞りや名古屋帯など、地元ゆかりの着物の買取相場もまとめました。
+              名古屋・愛知県で着物を売りたい方に向けて、持ち込み買取・出張買取に対応したおすすめ業者5選を比較。有松絞りや名古屋帯など、地元ゆかりの着物の落札相場もまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -179,7 +179,7 @@ export default function NagoyaPage() {
                 <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 名古屋の着物買取事情</a></li>
                 <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 名古屋のおすすめ着物買取業者5選</a></li>
                 <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 5社の買取方法・対応エリア比較</a></li>
-                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 名古屋・愛知ゆかりの着物と買取相場</a></li>
+                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 名古屋・愛知ゆかりの着物と落札相場</a></li>
                 <li><a href="#area" className="text-[#6b4c8a] hover:underline">5. 愛知県の出張買取対応エリア</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">6. 名古屋で着物を高く売るコツ</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">7. よくある質問</a></li>
@@ -442,46 +442,40 @@ export default function NagoyaPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            名古屋・愛知ゆかりの着物と買取相場
+            名古屋・愛知ゆかりの着物と落札相場
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯</th>
-                  <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                <tr className="bg-[#6b4c8a] text-white">
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有松絞り（浴衣）</td>
-                  <td className="px-4 py-3 text-gray-700">伝統的な絞り染め浴衣</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜3万円</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有松絞（有松・鳴海絞）</td>
+                  <td className="px-4 py-3 text-gray-700">113件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約7,201円</td>
+                  <td className="px-4 py-3 text-gray-700">92,510円（有松絞りの綿紅梅浴衣・2026年7月29日落札・ストア出品）。浴衣の出品が中心で、件数・平均には有松絞りの洋服や小物も含まれます。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月24日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有松絞り（着物）</td>
-                  <td className="px-4 py-3 text-gray-700">本藍染めの正絹着物</td>
-                  <td className="px-4 py-3 font-medium">3万円〜15万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">名古屋帯（一般品）</td>
-                  <td className="px-4 py-3 text-gray-700">カジュアル〜セミフォーマル用</td>
-                  <td className="px-4 py-3 font-medium">500円〜3,000円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">名古屋帯（作家物）</td>
-                  <td className="px-4 py-3 text-gray-700">西陣織・手織りの逸品</td>
-                  <td className="px-4 py-3 font-medium">2万円〜10万円</td>
-                </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">嫁入り道具の一式</td>
-                  <td className="px-4 py-3 text-gray-700">振袖・留袖・訪問着のセット</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">5万円〜30万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">名古屋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">2,932件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,451円</td>
+                  <td className="px-4 py-3 text-gray-700">352,000円（伊兵衛織の工芸手織・八寸名古屋帯・中古）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月1日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
+          </p>
         </div>
       </section>
 

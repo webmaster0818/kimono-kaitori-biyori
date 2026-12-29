@@ -6,7 +6,7 @@ import SoubaNote from "../../components/SoubaNote";
 export const metadata: Metadata = {
   title: "反物の買取相場｜着物より高く売れるケースも？種類別に解説",
   description:
-    "反物の買取相場を種類別に解説。正絹反物は〜4万円、有名産地の大島紬・結城紬・西陣織の反物は数十万円も。着物より反物が高く売れるケースや保管方法、高く売るポイントをまとめました。",
+    "反物の買取相場を種類別に解説。大島紬・結城紬・博多織など産地別の落札データ（件数・平均・最高・取得日）と、着物より反物が高く売れるケース、保管方法、高く売るポイントをまとめました。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/tanmono/",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-default.png"],
     title: "反物の買取相場｜着物より高く売れるケースも？種類別に解説",
     description:
-      "反物の種類別買取相場と、着物より反物が高く売れるケースを解説。",
+      "反物の産地別の落札データと、着物より反物が高く売れるケースを解説。",
     url: "https://kimonokaitori-biyori.com/articles/tanmono/",
     siteName: "着物の買取びより",
     type: "article",
@@ -26,12 +26,12 @@ const faqs = [
   {
     question: "反物はどのくらいの価格で買い取ってもらえますか？",
     answer:
-      "反物の買取相場は素材や産地によって大きく異なります。一般的な反物で数千円〜3万円、正絹の反物で1万円〜4万円、有名産地（大島紬・結城紬・西陣織など）の反物は数万円〜数十万円になることもあります。未使用品で証紙付きの場合は高額査定が期待できます。",
+      "素材・産地・証紙の有無・状態によって大きく異なります。このページでは反物だけの落札データを掲載していませんが、着物を含む産地別の平均落札価格は、大島紬が約2,684円（直近90日300件・2026年11月4日取得）、結城紬が約8,997円（直近90日300件・2026年11月5日取得）でした。買取業者の査定額は、落札価格より低くなるのが一般的です。未使用品で証紙付きの反物は、高い評価が期待できます。",
   },
   {
     question: "反物と着物ではどちらが高く売れますか？",
     answer:
-      "一般的には反物のほうが着物より高く売れる傾向があります。反物はまだ仕立てていないため、購入者が自分のサイズに仕立てることができ、需要が高いからです。特に有名産地の反物や正絹の反物は、同じ品質の仕立て済み着物と比較して1.5倍〜2倍の買取価格がつくこともあります。",
+      "一般的には反物のほうが着物より高く売れる傾向があります。反物はまだ仕立てていないため、購入者が自分のサイズに仕立てることができ、需要が高いからです。特に有名産地の反物や正絹の反物は、同じ品質の仕立て済み着物より高い買取価格がつくことがあります。",
   },
   {
     question: "古い反物でも買い取ってもらえますか？",
@@ -56,9 +56,9 @@ const articleStructuredData = {
   headline:
     "反物の買取相場｜着物より高く売れるケースも？種類別に解説",
   description:
-    "反物の種類別買取相場と、着物より反物が高く売れるケースを解説。",
+    "反物の産地別の落札データと、着物より反物が高く売れるケースを解説。",
   datePublished: "2026-04-16",
-  dateModified: "2026-04-16",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -158,10 +158,10 @@ export default function TanmonoPage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              反物（たんもの）は仕立て前の生地のため、購入者が自由にサイズを決められるメリットがあり、着物よりも高い買取価格がつくケースがあります。大島紬・結城紬・西陣織・博多織など種類別の相場と、高く売るためのポイントを詳しく解説します。
+              反物（たんもの）は仕立て前の生地のため、購入者が自由にサイズを決められるメリットがあり、着物よりも高い買取価格がつくケースがあります。大島紬・結城紬・西陣織・博多織など産地別の特徴と落札データ、高く売るためのポイントを詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月16日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -293,7 +293,7 @@ export default function TanmonoPage() {
             【種類別】反物の買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            反物の買取相場は素材・産地・状態によって大きく異なります。以下に2026年時点の反物の買取相場をまとめました。
+            反物の買取相場は素材・産地・状態によって大きく異なります。以下に反物の種類ごとの特徴をまとめました。産地別の落札データは<a href="#famous-tanmono" className="text-[#6b4c8a] underline">有名産地の反物</a>の節に掲載しています。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -304,9 +304,6 @@ export default function TanmonoPage() {
                   </th>
                   <th className="px-4 py-3 text-left font-semibold">
                     素材
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場
                   </th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
                     備考
@@ -319,9 +316,6 @@ export default function TanmonoPage() {
                     一般的な反物
                   </td>
                   <td className="px-4 py-3 text-gray-700">正絹・木綿</td>
-                  <td className="px-4 py-3 font-medium">
-                    1,000円〜3万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     素材と状態による
                   </td>
@@ -331,9 +325,6 @@ export default function TanmonoPage() {
                     正絹反物
                   </td>
                   <td className="px-4 py-3 text-gray-700">正絹</td>
-                  <td className="px-4 py-3 font-medium">
-                    5,000円〜4万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     産地・ブランドで変動
                   </td>
@@ -343,9 +334,6 @@ export default function TanmonoPage() {
                     有名産地の反物
                   </td>
                   <td className="px-4 py-3 text-gray-700">正絹</td>
-                  <td className="px-4 py-3 font-medium">
-                    数万円〜数十万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     証紙必須
                   </td>
@@ -355,9 +343,6 @@ export default function TanmonoPage() {
                     作家物の反物
                   </td>
                   <td className="px-4 py-3 text-gray-700">正絹</td>
-                  <td className="px-4 py-3 font-medium">
-                    5万円〜50万円超
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     落款・証紙ありが前提
                   </td>
@@ -367,9 +352,6 @@ export default function TanmonoPage() {
                     木綿・麻の反物
                   </td>
                   <td className="px-4 py-3 text-gray-700">木綿・麻</td>
-                  <td className="px-4 py-3 font-medium">
-                    500円〜1万円
-                  </td>
                   <td className="px-4 py-3 text-gray-700">
                     有名産地は高め
                   </td>
@@ -381,9 +363,6 @@ export default function TanmonoPage() {
                   <td className="px-4 py-3 text-gray-700">
                     ポリエステル等
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    〜500円
-                  </td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
                     買取不可の場合もあり
                   </td>
@@ -392,7 +371,7 @@ export default function TanmonoPage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は未使用品・証紙ありの場合の目安です。使用歴があるものや証紙なしの場合は下がります。
+            ※ 使用歴があるものや証紙なしの場合は、査定額が下がります。
           </p>
         </div>
       </section>
@@ -531,7 +510,7 @@ export default function TanmonoPage() {
             有名産地の反物の買取相場
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            有名産地の反物は、一般的な反物とは別格の買取価格がつきます。以下に主要な産地の反物の買取相場をまとめました。
+            有名産地の反物は、一般的な反物より高く評価されます。以下に主要な産地の特徴と、公開オークションの落札データをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -543,12 +522,6 @@ export default function TanmonoPage() {
                   <th className="px-4 py-3 text-left font-semibold">
                     特徴
                   </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    反物の買取相場
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
-                    着物の買取相場（参考）
-                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -559,12 +532,6 @@ export default function TanmonoPage() {
                   <td className="px-4 py-3 text-gray-700">
                     鹿児島県。泥染め・絣模様
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    3万円〜20万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    1万円〜15万円
-                  </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
@@ -572,12 +539,6 @@ export default function TanmonoPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     茨城県。手紡ぎ・地機織り
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    5万円〜30万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    3万円〜20万円
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
@@ -587,12 +548,6 @@ export default function TanmonoPage() {
                   <td className="px-4 py-3 text-gray-700">
                     京都府。金糸銀糸の高級織物
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    2万円〜15万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    1万円〜10万円
-                  </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">
@@ -600,12 +555,6 @@ export default function TanmonoPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">
                     福岡県。献上柄が代表的
-                  </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜8万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    5,000円〜5万円
                   </td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
@@ -615,12 +564,6 @@ export default function TanmonoPage() {
                   <td className="px-4 py-3 text-gray-700">
                     石川県。二頭の蚕の繭を使用
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    1万円〜10万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700">
-                    5,000円〜7万円
-                  </td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">
@@ -629,51 +572,90 @@ export default function TanmonoPage() {
                   <td className="px-4 py-3 text-gray-700">
                     新潟県。さらりとした風合い
                   </td>
-                  <td className="px-4 py-3 font-medium">
-                    5,000円〜5万円
-                  </td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">
-                    3,000円〜3万円
-                  </td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は未使用品・証紙ありの場合の目安です。作家物はさらに高額になります。
+            ※ 作家物の反物は、一般的な反物より高い評価を受けます。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">産地・種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約2,684円</td>
+                  <td className="px-4 py-3 font-medium">88,000円（本場大島紬の訪問着・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月4日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">結城紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約8,997円</td>
+                  <td className="px-4 py-3 font-medium">79,750円（本場結城紬の袷の着物・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月5日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">牛首紬</td>
+                  <td className="px-4 py-3 text-gray-700">16件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約20,725円</td>
+                  <td className="px-4 py-3 font-medium">155,000円（栗山吉三郎の紅型染めの夏牛首紬・新品の着物）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月6日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">塩沢紬</td>
+                  <td className="px-4 py-3 text-gray-700">14件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約3,570円</td>
+                  <td className="px-4 py-3 font-medium">75,000円（初代 林宗平作の本場塩沢紬・出品名に「新品」）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月29日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">博多織（帯）</td>
+                  <td className="px-4 py-3 text-gray-700">536件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,735円</td>
+                  <td className="px-4 py-3 font-medium">128,888円（本場筑前博多織・手織工房 小森久の草木染の袋帯・2026年10月3日落札）。上位は八寸名古屋帯と袋帯で、ストア出品が多くを占めます。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月26日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。反物だけの集計ではなく、着物や帯を含む産地別の集計です。牛首紬・塩沢紬は落札件数が少なく、平均は参考値です。西陣織の反物の落札データは、このページには掲載していません。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
           </p>
 
           <div className="mt-8 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                大島紬の反物（3万円〜20万円）
+                大島紬の反物
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                大島紬の反物は、仕立て済みの大島紬と比較して1.5倍〜2倍の買取価格がつくことがあります。特に泥染めの手織り大島紬の反物は、証紙が端に付いた状態で保管されていることが多く、産地・品質の証明が容易なため高額査定が期待できます。12マルキ以上の精緻な絣模様のものは特に高い評価を受けます。
+                大島紬の反物は、仕立て済みの大島紬より高い買取価格がつくことがあります。特に泥染めの手織り大島紬の反物は、証紙が端に付いた状態で保管されていることが多く、産地・品質の証明が容易なため高額査定が期待できます。12マルキ以上の精緻な絣模様のものは特に高い評価を受けます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                結城紬の反物（5万円〜30万円）
+                結城紬の反物
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                本場結城紬の反物は、着物の中でも最高峰の買取価格が期待できるアイテムです。反物の状態であれば証紙が完全な形で残っているため、亀甲数や地機・高機の違いが正確に証明されます。80亀甲で5万円〜、160亀甲以上で15万円〜30万円の相場です。
+                本場結城紬の反物は、着物の中でも最高峰の買取価格が期待できるアイテムです。反物の状態であれば証紙が完全な形で残っているため、亀甲数や地機・高機の違いが正確に証明されます。亀甲が細かいものほど、高い評価を受けます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                西陣織の反物（2万円〜15万円）
+                西陣織の反物
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                西陣織は京都の高級織物で、帯地として有名ですが着尺（着物用）の反物もあります。金糸・銀糸を使った豪華な織りが特徴で、有名織元（龍村美術織物・川島織物など）の反物は特に高額です。帯用の反物も需要が高く、袋帯用の反物は2万円〜15万円の買取相場です。
+                西陣織は京都の高級織物で、帯地として有名ですが着尺（着物用）の反物もあります。金糸・銀糸を使った豪華な織りが特徴で、有名織元（龍村美術織物・川島織物など）の反物は特に高く評価されます。帯用の反物にも需要があります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                博多織の反物（1万円〜8万円）
+                博多織の反物
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                博多織は福岡県の伝統的な織物で、特に帯地として人気があります。「献上柄」と呼ばれる独鈷と華皿の連続模様が代表的で、正絹の博多織帯は帯の中でも高い需要があります。反物の状態であれば、証紙付きで1万円〜8万円の買取相場です。
+                博多織は福岡県の伝統的な織物で、特に帯地として人気があります。「献上柄」と呼ばれる独鈷と華皿の連続模様が代表的で、正絹の博多織帯は帯の中でも高い需要があります。反物の状態で証紙が付いていれば、産地と品質を確認できます。
               </p>
             </div>
           </div>
@@ -743,7 +725,7 @@ export default function TanmonoPage() {
                 ポイント1：証紙は付いたまま査定に出す
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                反物の端に付いている証紙は、産地・品質・製法を証明する最重要アイテムです。証紙の有無で買取価格が2倍以上変わることもあります。証紙が外れている場合は、たとう紙の中や箱の中に保管されていないかご確認ください。
+                反物の端に付いている証紙は、産地・品質・製法を証明する最重要アイテムです。証紙の有無で買取価格が大きく変わることがあります。証紙が外れている場合は、たとう紙の中や箱の中に保管されていないかご確認ください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -751,7 +733,7 @@ export default function TanmonoPage() {
                 ポイント2：着物専門の買取業者に依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                反物は素材・産地・技法の専門知識がないと正当な評価ができません。リサイクルショップでは反物の価値がわからず、一律数百円で買い叩かれてしまうケースがあります。着物専門の買取業者であれば、証紙の読み方や産地の特定ができ、適正価格を提示してくれます。
+                反物は素材・産地・技法の専門知識がないと正当な評価ができません。リサイクルショップでは反物の価値がわからず、一律の価格で査定されるケースがあります。着物専門の買取業者であれば、証紙の読み方や産地の特定ができ、適正価格を提示してくれます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -759,7 +741,7 @@ export default function TanmonoPage() {
                 ポイント3：複数業者で相見積もりを取る
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                反物の買取は業者によって数万円の差が出ることがあります。特に有名産地の反物は、業者の販路や在庫状況によって査定額が大きく変動します。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。
+                反物の査定額は業者によって差が出ることがあります。特に有名産地の反物は、業者の販路や在庫状況によって査定額が大きく変動します。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -863,7 +845,7 @@ export default function TanmonoPage() {
                 大島紬の買取相場
               </h3>
               <p className="text-xs text-gray-600">
-                大島紬の種類別買取相場と高く売るコツ。泥染め・藍大島・白大島の価格比較も。
+                大島紬の落札データと高く売るコツ。泥染め・藍大島・白大島の特徴も解説。
               </p>
             </Link>
             <Link
@@ -874,7 +856,7 @@ export default function TanmonoPage() {
                 結城紬の買取相場
               </h3>
               <p className="text-xs text-gray-600">
-                重要無形文化財・結城紬の亀甲別買取相場。200亀甲以上は超高額査定。
+                重要無形文化財・結城紬の落札データと、亀甲の細かさ・証紙の見方を解説。
               </p>
             </Link>
           </div>

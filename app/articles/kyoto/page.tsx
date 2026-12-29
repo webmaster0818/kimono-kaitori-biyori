@@ -30,12 +30,12 @@ const faqs = [
   {
     question: "西陣織の帯はどのくらいで売れますか？",
     answer:
-      "西陣織の帯の買取相場は、一般品で3,000円〜2万円、老舗織元（川島織物・龍村美術織物など）の作品で2万円〜15万円、人間国宝の作品で10万円〜50万円以上です。証紙（西陣織工業組合の証紙番号入り）があると高額査定が期待できます。",
+      "当サイトが調査した公開オークションの落札実績では、西陣織の帯全般は平均 約11,094円・最高 130,000円でした（取得日と出典は当サイトの西陣織のページに記載しています）。買取業者の査定額は、落札価格より低くなるのが普通です。証紙（西陣織工業組合の証紙番号入り）があると高額査定が期待できます。",
   },
   {
     question: "京友禅の着物は京都で売ると高く売れますか？",
     answer:
-      "京友禅は京都の伝統工芸品であり、地元の買取業者は価値をよく理解しています。手描き京友禅であれば5万円〜30万円以上の買取も期待できます。型友禅でも美品であれば数千円〜数万円の値がつきます。",
+      "京友禅は京都の伝統工芸品であり、地元の買取業者は価値をよく理解しています。当サイトが集計した京友禅のオークション落札データでは、直近90日の落札288件で平均落札価格は約6,916円、最高落札価格は60,000円でした（2026年11月27日集計。地域別の集計ではありません）。買取業者の査定額は、落札価格より低くなるのが普通です。",
   },
   {
     question: "京都府の郊外でも出張買取に来てもらえますか？",
@@ -54,9 +54,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物買取 京都のおすすめ業者5選｜西陣織・京友禅の本場",
   description:
-    "京都で着物を高く売るためのおすすめ買取業者5選。西陣織・京友禅の買取相場も解説。",
+    "京都で着物を高く売るためのおすすめ買取業者5選。西陣織・京友禅の落札相場も解説。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -155,10 +155,10 @@ export default function KyotoPage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              着物文化の本場・京都で着物を売りたい方に向けて、西陣織・京友禅など高級着物も適正価格で買い取ってくれるおすすめ業者5選を比較。京都ゆかりの着物の買取相場も詳しく解説します。
+              着物文化の本場・京都で着物を売りたい方に向けて、西陣織・京友禅など高級着物も適正価格で買い取ってくれるおすすめ業者5選を比較。京都ゆかりの着物の落札相場も解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年12月9日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -177,7 +177,7 @@ export default function KyotoPage() {
                 <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 京都の着物買取事情</a></li>
                 <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">2. 京都のおすすめ着物買取業者5選</a></li>
                 <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 5社の買取方法・対応エリア比較</a></li>
-                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 京都ゆかりの着物と買取相場</a></li>
+                <li><a href="#local-kimono" className="text-[#6b4c8a] hover:underline">4. 京都ゆかりの着物と落札相場</a></li>
                 <li><a href="#area" className="text-[#6b4c8a] hover:underline">5. 京都府の出張買取対応エリア</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">6. 京都で着物を高く売るコツ</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">7. よくある質問</a></li>
@@ -440,51 +440,37 @@ export default function KyotoPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            京都ゆかりの着物と買取相場
+            京都ゆかりの着物と落札相場
           </h2>
+          <p className="text-sm md:text-base mb-6 leading-relaxed">
+            京都ゆかりの着物のうち、当サイトの種類別の集計がある京友禅の落札データを掲載します。西陣織の帯・京友禅の反物・丹後ちりめんの落札実績は、この記事の後半に掲載しています。
+          </p>
+
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯</th>
-                  <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                <tr className="bg-[#6b4c8a] text-white">
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">西陣織（一般品）</td>
-                  <td className="px-4 py-3 text-gray-700">量産型の西陣織帯</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜2万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">西陣織（老舗織元）</td>
-                  <td className="px-4 py-3 text-gray-700">川島織物・龍村美術織物など</td>
-                  <td className="px-4 py-3 font-medium">2万円〜15万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅（手描き）</td>
-                  <td className="px-4 py-3 text-gray-700">手描きの本格友禅染め</td>
-                  <td className="px-4 py-3 font-medium">5万円〜30万円以上</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅（型友禅）</td>
-                  <td className="px-4 py-3 text-gray-700">型紙を使った量産品</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜3万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京鹿の子絞り</td>
-                  <td className="px-4 py-3 text-gray-700">精緻な絞り染め技法</td>
-                  <td className="px-4 py-3 font-medium">3万円〜20万円</td>
-                </tr>
-                <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">京繍（きょうぬい）</td>
-                  <td className="px-4 py-3 text-gray-700">京都伝統の刺繍技法</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">5万円〜30万円</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅</td>
+                  <td className="px-4 py-3 text-gray-700">288件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約6,916円</td>
+                  <td className="px-4 py-3 text-gray-700">60,000円（じゅらくの刺繍入り京友禅の訪問着・未使用品・2026年10月20日落札）。上位は訪問着で、ストア出品が多くを占めます。まとめ売りは除外しています。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月27日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
+          </p>
         </div>
       </section>
 

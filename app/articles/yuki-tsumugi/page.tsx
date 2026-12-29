@@ -7,7 +7,7 @@ import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
   title: "結城紬の買取相場と高く売るコツ【重要無形文化財の価値】",
   description:
-    "結城紬の買取相場を亀甲の細かさ（80・100・160・200亀甲）別に解説。本場結城紬は5万〜10万円、作家物は10万円超も。証紙の「結」マークの見方や高く売るための5つのポイントをまとめました。",
+    "結城紬の買取相場を、公開オークションの落札データ（件数・平均・最高・取得日）で解説。本場結城紬と石下結城紬の違い、亀甲の細かさと希少性、証紙の「結」マークの見方、高く売るための5つのポイントをまとめました。",
   alternates: {
     canonical:
       "https://kimonokaitori-biyori.com/articles/yuki-tsumugi/",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-default.png"],
     title: "結城紬の買取相場と高く売るコツ【重要無形文化財の価値】",
     description:
-      "結城紬の亀甲別買取相場と高く売るコツを解説。200亀甲以上の希少品は超高額査定も。",
+      "結城紬の買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
     url: "https://kimonokaitori-biyori.com/articles/yuki-tsumugi/",
     siteName: "着物の買取びより",
     type: "article",
@@ -27,7 +27,7 @@ const faqs = [
   {
     question: "結城紬はどのくらいの価格で買い取ってもらえますか？",
     answer:
-      "結城紬の買取相場は種類や亀甲の細かさによって大きく異なります。一般的な結城紬で3,000円〜3万円、本場結城紬で5万円〜10万円、有名作家物や200亀甲以上の希少品は10万円〜50万円以上になることもあります。証紙の有無や状態によっても大きく変動します。",
+      "本場結城紬か一般の結城紬か、亀甲の細かさ、証紙の有無、状態によって大きく異なります。公開オークションの結城紬の落札は、直近90日で300件、平均落札価格は約8,997円、単品の最高は79,750円（本場結城紬の袷の着物・未使用品）でした（2026年11月5日取得）。買取業者の査定額は、落札価格より低くなるのが一般的です。",
   },
   {
     question: "結城紬の証紙「結」マークとは何ですか？",
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: "亀甲の数が多いほど高く売れるのですか？",
     answer:
-      "はい、亀甲の数が多いほど高額査定になる傾向があります。亀甲とは結城紬の絣模様の単位で、反物の幅に入る亀甲模様の数を表します。80亀甲が一般的ですが、100亀甲、160亀甲と細かくなるほど制作に高度な技術と時間が必要になり、希少価値が上がります。200亀甲以上は最高級品として数十万円の買取価格がつくこともあります。",
+      "はい、亀甲の数が多いほど高額査定になる傾向があります。亀甲とは結城紬の絣模様の単位で、反物の幅に入る亀甲模様の数を表します。80亀甲が一般的ですが、100亀甲、160亀甲と細かくなるほど制作に高度な技術と時間が必要になり、希少価値が上がります。200亀甲以上は最高級品とされています。",
   },
   {
     question: "古い結城紬でも買い取ってもらえますか？",
@@ -48,7 +48,7 @@ const faqs = [
     question:
       "結城紬を高く売るためにクリーニングに出すべきですか？",
     answer:
-      "基本的には、買取前に自費でクリーニングに出す必要はありません。着物専門のクリーニングは数千円〜1万円以上かかりますが、クリーニング代に見合うほど査定額が上がるとは限りません。軽く風通しをして、たとう紙に包んだ状態で査定に出せば十分です。ただし、目立つ汚れがある場合は事前に業者に相談するのがおすすめです。",
+      "基本的には、買取前に自費でクリーニングに出す必要はありません。着物専門のクリーニングには費用がかかりますが、クリーニング代に見合うほど査定額が上がるとは限りません。軽く風通しをして、たとう紙に包んだ状態で査定に出せば十分です。ただし、目立つ汚れがある場合は事前に業者に相談するのがおすすめです。",
   },
 ];
 
@@ -57,9 +57,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "結城紬の買取相場と高く売るコツ【重要無形文化財の価値】",
   description:
-    "結城紬の亀甲別買取相場と高く売るコツを解説。200亀甲以上の希少品は超高額査定も。",
+    "結城紬の買取相場と高く売るコツを、公開オークションの落札データとあわせて解説。",
   datePublished: "2026-04-16",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -165,10 +165,10 @@ export default function YukiTsumugiPage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              結城紬は重要無形文化財に指定された日本最高峰の紬織物です。亀甲の細かさ（80・100・160・200亀甲）による価格差や、証紙の「結」マークの見方、本場結城紬を高く売るためのポイントを詳しく解説します。
+              結城紬は重要無形文化財に指定された日本最高峰の紬織物です。亀甲の細かさ（80・100・160・200亀甲）と希少性の関係や、証紙の「結」マークの見方、本場結城紬を高く売るためのポイントを詳しく解説します。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月16日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -383,7 +383,7 @@ export default function YukiTsumugiPage() {
             【種類別】結城紬の買取相場一覧
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            結城紬は種類によって買取相場が大きく異なります。本場結城紬と一般結城紬では数倍〜10倍以上の価格差がつくことも珍しくありません。以下に2026年時点の買取相場をまとめました。
+            結城紬は種類によって評価が大きく異なります。以下に種類ごとの特徴と、公開オークションの落札データをまとめました。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -393,9 +393,6 @@ export default function YukiTsumugiPage() {
                     種類
                   </th>
                   <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場
-                  </th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
                     備考
                   </th>
@@ -409,7 +406,6 @@ export default function YukiTsumugiPage() {
                   <td className="px-4 py-3 text-gray-700">
                     手紡ぎ・地機織り。無地や縞柄
                   </td>
-                  <td className="px-4 py-3 font-medium">5万円〜10万円</td>
                   <td className="px-4 py-3 text-gray-700">
                     証紙ありが前提
                   </td>
@@ -421,7 +417,6 @@ export default function YukiTsumugiPage() {
                   <td className="px-4 py-3 text-gray-700">
                     手紡ぎ・手くくり・地機織り
                   </td>
-                  <td className="px-4 py-3 font-medium">8万円〜30万円</td>
                   <td className="px-4 py-3 text-gray-700">
                     亀甲数で大きく変動
                   </td>
@@ -433,7 +428,6 @@ export default function YukiTsumugiPage() {
                   <td className="px-4 py-3 text-gray-700">
                     有名作家や伝統工芸士の作品
                   </td>
-                  <td className="px-4 py-3 font-medium">10万円〜50万円超</td>
                   <td className="px-4 py-3 text-gray-700">
                     落款・証紙必須
                   </td>
@@ -445,7 +439,6 @@ export default function YukiTsumugiPage() {
                   <td className="px-4 py-3 text-gray-700">
                     高機織り・一部機械製法
                   </td>
-                  <td className="px-4 py-3 font-medium">3,000円〜3万円</td>
                   <td className="px-4 py-3 text-gray-700">
                     状態や柄による
                   </td>
@@ -457,7 +450,6 @@ export default function YukiTsumugiPage() {
                   <td className="px-4 py-3 text-gray-700">
                     証紙がない結城紬
                   </td>
-                  <td className="px-4 py-3 font-medium">1,000円〜2万円</td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
                     本場でも大幅減額
                   </td>
@@ -466,32 +458,49 @@ export default function YukiTsumugiPage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は美品・証紙ありの場合の目安です。状態やサイズによっても変動します。
+            ※ 評価は、状態やサイズによっても変動します。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead><tr className="bg-[#6b4c8a] text-white"><th className="px-4 py-3 text-left font-semibold">種類</th><th className="px-4 py-3 text-left font-semibold">落札件数</th><th className="px-4 py-3 text-left font-semibold">平均落札価格</th><th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th><th className="px-4 py-3 text-left font-semibold">取得日</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-[#e8ddd0] bg-white">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">結城紬</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約8,997円</td>
+                  <td className="px-4 py-3 font-medium">79,750円（本場結城紬の袷の着物・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月5日</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 mt-3">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場。「結城紬 着物」での集計です。本場結城紬に絞った集計は、次の実売データの節に掲載しています。落札価格は公開オークションで売買が成立した価格で、買取業者の査定額とは異なります。業者の手数料や利益が差し引かれるため、査定額は落札価格より低くなるのが一般的です。集計の条件と他の種類の落札価格は<Link href="/articles/kimono-market-price/#furisode-tomesode" className="text-[#6b4c8a] underline">種類別の実売データ一覧</Link>に掲載しています。
           </p>
 
           <div className="mt-8 space-y-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                本場結城紬（5万円〜30万円以上）
+                本場結城紬
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                本場結城紬は、真綿手紡ぎ糸を使い、地機（じばた）で織り上げた最高級品です。1反を織り上げるのに半年から1年以上かかることもあり、新品の販売価格は50万円〜100万円以上にもなります。買取相場は種類や状態によりますが、絣物の本場結城紬は特に高額で、80亀甲で8万円前後、160亀甲以上で15万円〜30万円の値がつくことも珍しくありません。無地や縞でも地機織りの本場結城紬は5万円以上の査定が期待できます。
+                本場結城紬は、真綿手紡ぎ糸を使い、地機（じばた）で織り上げた最高級品です。1反を織り上げるのに半年から1年以上かかることもあります。査定額は種類や状態によって異なり、絣物では亀甲が細かいものほど高い評価を受けます。無地や縞でも、地機織りの本場結城紬は一般の結城紬より高い評価が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                作家物・人間国宝の結城紬（10万円〜50万円超）
+                作家物・人間国宝の結城紬
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                有名な伝統工芸士や人間国宝が手がけた結城紬は、通常の本場結城紬を大きく上回る買取価格がつきます。特に200亀甲以上の超精緻な絣模様を持つ作家物は、数十万円の高額査定になることもあります。落款（作家の署名・印）の有無が重要な判断基準となります。
+                有名な伝統工芸士や人間国宝が手がけた結城紬は、通常の本場結城紬を上回る評価を受けます。特に200亀甲以上の精緻な絣模様を持つ作家物は、高額査定が期待できます。落款（作家の署名・印）の有無が重要な判断基準となります。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-3 text-base">
-                一般結城紬・石下結城紬（3,000円〜3万円）
+                一般結城紬・石下結城紬
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                石下結城紬をはじめとする一般的な結城紬は、高機（たかばた）で織られており、本場結城紬ほどの買取価格にはなりません。ただし、正絹素材であること、産地の技法が活かされていることから、一般的な着物と比較すると十分に高い買取価格が期待できます。柄の人気度や状態の良さによっては3万円以上の査定がつくケースもあります。
+                石下結城紬をはじめとする一般的な結城紬は、高機（たかばた）で織られており、本場結城紬ほどの買取価格にはなりません。ただし、正絹素材で産地の技法が活かされているため、柄の人気度や状態によっては評価されることがあります。
               </p>
             </div>
           </div>
@@ -507,7 +516,7 @@ export default function YukiTsumugiPage() {
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              ここで紹介するのは<strong>買取相場ではなく、公開オークションで実際に売買された&ldquo;実売価格&rdquo;の集計</strong>です。前章までの「買取相場」が業者による査定額の目安であるのに対し、こちらは現実の市場でいくらで取引が成立したかを示すデータになります。買取価格と実売価格は別物であることを踏まえたうえで、価格帯の&ldquo;幅&rdquo;を知る参考としてご覧ください。
+              ここで紹介するのは<strong>買取相場ではなく、公開オークションで実際に売買された&ldquo;実売価格&rdquo;の集計</strong>です。業者の査定額ではなく、市場でいくらで取引が成立したかを示すデータです。買取価格と実売価格は別物であることを踏まえたうえで、価格帯の&ldquo;幅&rdquo;を知る参考としてご覧ください。
             </p>
           </div>
 
@@ -684,9 +693,6 @@ export default function YukiTsumugiPage() {
                   <th className="px-4 py-3 text-left font-semibold">
                     制作期間の目安
                   </th>
-                  <th className="px-4 py-3 text-left font-semibold">
-                    買取相場の目安
-                  </th>
                   <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">
                     希少性
                   </th>
@@ -699,7 +705,6 @@ export default function YukiTsumugiPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">標準</td>
                   <td className="px-4 py-3 text-gray-700">6ヶ月〜</td>
-                  <td className="px-4 py-3 font-medium">5万円〜10万円</td>
                   <td className="px-4 py-3 text-gray-700">比較的多い</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
@@ -708,7 +713,6 @@ export default function YukiTsumugiPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">高い</td>
                   <td className="px-4 py-3 text-gray-700">8ヶ月〜1年</td>
-                  <td className="px-4 py-3 font-medium">10万円〜20万円</td>
                   <td className="px-4 py-3 text-gray-700">やや少ない</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
@@ -717,7 +721,6 @@ export default function YukiTsumugiPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">非常に高い</td>
                   <td className="px-4 py-3 text-gray-700">1年〜1年半</td>
-                  <td className="px-4 py-3 font-medium">15万円〜30万円</td>
                   <td className="px-4 py-3 text-gray-700">希少</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
@@ -726,9 +729,6 @@ export default function YukiTsumugiPage() {
                   </td>
                   <td className="px-4 py-3 text-gray-700">最高峰</td>
                   <td className="px-4 py-3 text-gray-700">1年半〜2年以上</td>
-                  <td className="px-4 py-3 font-medium">
-                    30万円〜50万円超
-                  </td>
                   <td className="px-4 py-3 text-gray-700 rounded-br-lg">
                     極めて希少
                   </td>
@@ -737,7 +737,7 @@ export default function YukiTsumugiPage() {
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-3">
-            ※ 上記は本場結城紬（地機織り・証紙あり）の場合の目安です。
+            ※ 上記は本場結城紬（地機織り・証紙あり）の場合の目安です。亀甲数別の落札価格は、100亀甲のみ<a href="#auction-data" className="text-[#6b4c8a] underline">実売データ</a>の表に掲載しています。
           </p>
 
           <div className="mt-6 space-y-4">
@@ -746,7 +746,7 @@ export default function YukiTsumugiPage() {
                 80亀甲 ― 本場結城紬の基本
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                80亀甲は本場結城紬の中で最も一般的な亀甲数です。反物の幅に80個の亀甲模様が入る細かさで、肉眼でも絣模様の美しさをはっきりと楽しめます。新品で50万円前後、買取では5万円〜10万円程度の相場です。本場結城紬としての品格は十分にあり、証紙がしっかり揃っていれば安定した買取価格が期待できます。
+                80亀甲は本場結城紬の中で最も一般的な亀甲数です。反物の幅に80個の亀甲模様が入る細かさで、肉眼でも絣模様の美しさをはっきりと楽しめます。本場結城紬としての品格は十分にあり、証紙がしっかり揃っていれば安定した買取価格が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -754,7 +754,7 @@ export default function YukiTsumugiPage() {
                 100亀甲 ― ワンランク上の逸品
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                100亀甲は80亀甲よりも一段細かい絣模様で、制作にはさらに高度な技術が求められます。糸をより細く紡ぎ、絣のくくりも精密にする必要があるため、制作期間は80亀甲の1.5倍ほどかかります。買取相場は10万円〜20万円で、80亀甲と比較して明確な価格差があります。
+                100亀甲は80亀甲よりも一段細かい絣模様で、制作にはさらに高度な技術が求められます。糸をより細く紡ぎ、絣のくくりも精密にする必要があるため、制作期間は80亀甲の1.5倍ほどかかります。そのぶん、80亀甲より高い評価を受けます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -762,7 +762,7 @@ export default function YukiTsumugiPage() {
                 160亀甲 ― 熟練職人だけが織れる逸品
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                160亀甲になると、糸の細さは極限に近く、くくりの精密さも最高レベルが求められます。織り上がった反物は、まるで精緻なレースのような美しさで、手触りもさらに柔らかくなります。制作できる職人は限られており、生産量も非常に少ないため、15万円〜30万円の高額査定が期待できます。
+                160亀甲になると、糸の細さは極限に近く、くくりの精密さも最高レベルが求められます。織り上がった反物は、まるで精緻なレースのような美しさで、手触りもさらに柔らかくなります。制作できる職人は限られており、生産量も非常に少ないため、高額査定が期待できます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -770,7 +770,7 @@ export default function YukiTsumugiPage() {
                 200亀甲以上 ― 最高峰の芸術品
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                200亀甲以上は結城紬の最高峰で、制作できる職人はごくわずかです。糸の太さは髪の毛ほどの細さになり、1反を織り上げるのに2年以上かかることもあります。新品の販売価格は200万円を超えることもあり、買取でも30万円〜50万円以上の超高額査定になります。現在ではほとんど生産されておらず、市場に出回ること自体が極めて稀です。
+                200亀甲以上は結城紬の最高峰で、制作できる職人はごくわずかです。糸の太さは髪の毛ほどの細さになり、1反を織り上げるのに2年以上かかることもあります。現在ではほとんど生産されておらず、市場に出回ること自体が極めて稀です。
               </p>
             </div>
           </div>
@@ -795,7 +795,7 @@ export default function YukiTsumugiPage() {
           </h2>
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>
-              結城紬の買取において、<strong>証紙の有無は査定額を大きく左右する最重要ポイント</strong>です。証紙がある場合とない場合では、買取価格が3倍〜5倍以上の差がつくこともあります。
+              結城紬の買取において、<strong>証紙の有無は査定額を大きく左右する最重要ポイント</strong>です。証紙がない場合は、本場結城紬であることを確認しにくく、査定が慎重になりがちです。
             </p>
             <p>
               本場結城紬の証紙は複数の団体から発行されており、それぞれに異なるマークが使用されています。最も重要なのが<strong>本場結城紬卸商協同組合の「結」マーク</strong>です。
@@ -908,7 +908,7 @@ export default function YukiTsumugiPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-green-600 mt-0.5">&#10003;</span>
                   <span>
-                    買取相場の上限に近い査定が期待できる
+                    安定した査定が期待できる
                   </span>
                 </li>
               </ul>
@@ -933,7 +933,7 @@ export default function YukiTsumugiPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-red-500 mt-0.5">&#10007;</span>
                   <span>
-                    査定額が30〜70%ほど下がる可能性
+                    査定額が下がる可能性
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -974,7 +974,7 @@ export default function YukiTsumugiPage() {
                 <span className="text-[#c9a76c] mt-0.5">&#9670;</span>
                 <span>
                   <strong>「高機（たかばた）」</strong>
-                  ：一般的な手織り機。地機より生産効率が高いが、風合いがやや異なる。買取価格は地機の半分程度
+                  ：一般的な手織り機。地機より生産効率が高いが、風合いがやや異なる。買取価格は地機より低くなる傾向がある
                 </span>
               </li>
             </ul>
@@ -995,7 +995,7 @@ export default function YukiTsumugiPage() {
                 ポイント1：証紙・落款は必ずセットで出す
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                結城紬は証紙の有無で査定額が3倍以上変わることがあります。「結」マークの証紙、重要無形文化財の証票、伝統的工芸品の証紙など、すべての証紙を揃えて査定に出してください。また、作家物の場合は落款（作家のサイン・印）が入った反物の端も切り取らないよう注意が必要です。たとう紙の中、購入時の箱、着物と一緒に保管している袋の中を探してみてください。
+                結城紬は証紙の有無で査定額が大きく変わることがあります。「結」マークの証紙、重要無形文化財の証票、伝統的工芸品の証紙など、すべての証紙を揃えて査定に出してください。また、作家物の場合は落款（作家のサイン・印）が入った反物の端も切り取らないよう注意が必要です。たとう紙の中、購入時の箱、着物と一緒に保管している袋の中を探してみてください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -1011,7 +1011,7 @@ export default function YukiTsumugiPage() {
                 ポイント3：複数業者で相見積もりを取る
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                結城紬の買取は業者によって10万円以上の差が出ることがあります。特に100亀甲以上の高額品は、業者の在庫状況や販売ルートによって査定額が大きく変わります。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。出張買取を利用すれば、自宅にいながら複数社の査定を受けることができます。
+                結城紬の査定額は業者によって差が出ることがあります。特に100亀甲以上の高額品は、業者の在庫状況や販売ルートによって査定額が大きく変わります。最低でも3社に無料査定を依頼し、最も高い価格を提示した業者を選ぶことをおすすめします。出張買取を利用すれば、自宅にいながら複数社の査定を受けることができます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
@@ -1143,7 +1143,7 @@ export default function YukiTsumugiPage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#6b4c8a] font-bold mt-0.5">●</span>
-                <span><strong>石下結城紬</strong>: 機械紡績・機械織りで制作 → 本場の1/5〜1/10程度の買取額</span>
+                <span><strong>石下結城紬</strong>: 機械紡績・機械織りで制作 → 本場結城紬より買取額が低くなる傾向</span>
               </li>
             </ul>
             <p className="text-gray-700 leading-relaxed">
@@ -1244,7 +1244,7 @@ export default function YukiTsumugiPage() {
                 大島紬の買取相場
               </h3>
               <p className="text-xs text-gray-600">
-                大島紬の種類別買取相場と高く売るコツ。泥染め・藍大島・白大島の価格比較も。
+                大島紬の落札データと高く売るコツ。泥染め・藍大島・白大島の特徴も解説。
               </p>
             </Link>
             <Link

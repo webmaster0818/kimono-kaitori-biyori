@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "大阪府内で着物を高く売るためのおすすめ買取業者5選。関西エリアの出張買取対応状況を比較。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-25",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -156,10 +156,10 @@ export default function OsakaPage() {
               </span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              大阪府内で着物を売りたい方に向けて、関西エリアの出張買取・持ち込み買取に対応したおすすめ業者5選を比較。各社の特徴、対応エリア、買取相場をまとめました。
+              大阪府内で着物を売りたい方に向けて、関西エリアの出張買取・持ち込み買取に対応したおすすめ業者5選を比較。各社の特徴、対応エリア、着物の落札相場をまとめました。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -192,7 +192,7 @@ export default function OsakaPage() {
                 </li>
                 <li>
                   <a href="#kansai-kimono" className="text-[#6b4c8a] hover:underline">
-                    4. 関西ゆかりの着物と買取相場
+                    4. 関西ゆかりの着物と落札相場
                   </a>
                 </li>
                 <li>
@@ -472,56 +472,37 @@ export default function OsakaPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            関西ゆかりの着物と買取相場
+            関西ゆかりの着物と落札相場
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            大阪・京都・奈良を中心とする関西地域は、日本の着物文化の中心地です。関西ゆかりの着物は全国的に人気が高く、特に京友禅や西陣織は高額買取が期待できます。
+            大阪・京都・奈良を中心とする関西地域は、日本の着物文化の中心地です。関西ゆかりの着物のうち、当サイトの種類別の集計がある京友禅の落札データを掲載します。西陣織の落札データは<Link href="/articles/nishijin-ori/" className="text-[#6b4c8a] underline">西陣織の買取相場と実売データ</Link>をご覧ください。
           </p>
 
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="bg-[#c9a76c] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">産地</th>
-                  <th className="px-4 py-3 text-left font-semibold">特徴</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                <tr className="bg-[#6b4c8a] text-white">
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅</td>
-                  <td className="px-4 py-3 text-gray-700">京都</td>
-                  <td className="px-4 py-3 text-gray-700">華やかな手描き染め。格調高い</td>
-                  <td className="px-4 py-3 font-medium">3万円〜50万円以上</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">西陣織</td>
-                  <td className="px-4 py-3 text-gray-700">京都・西陣</td>
-                  <td className="px-4 py-3 text-gray-700">豪華な織り帯。格の高い帯</td>
-                  <td className="px-4 py-3 font-medium">5,000円〜30万円以上</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京小紋</td>
-                  <td className="px-4 py-3 text-gray-700">京都</td>
-                  <td className="px-4 py-3 text-gray-700">型染めによる繊細な文様</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜5万円</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大阪泉州の帯</td>
-                  <td className="px-4 py-3 text-gray-700">大阪・泉州</td>
-                  <td className="px-4 py-3 text-gray-700">カジュアルな半幅帯が中心</td>
-                  <td className="px-4 py-3 font-medium">1,000円〜1万円</td>
-                </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">近江上布</td>
-                  <td className="px-4 py-3 text-gray-700">滋賀</td>
-                  <td className="px-4 py-3 text-gray-700">麻の夏着物。涼やかな風合い</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">5,000円〜10万円</td>
+                  <td className="px-4 py-3 text-gray-700">288件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約6,916円</td>
+                  <td className="px-4 py-3 text-gray-700">60,000円（じゅらくの刺繍入り京友禅の訪問着・未使用品・2026年10月20日落札）。上位は訪問着で、ストア出品が多くを占めます。まとめ売りは除外しています。</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月27日</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
+          </p>
 
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
   title: "【2026年最新】東京の着物買取おすすめ5選｜無料出張・持込・宅配対応",
   description:
-    "東京で着物買取を依頼するならどこがおすすめ？持ち込み買取・出張買取に対応した東京都内のおすすめ業者5選を比較。買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの特徴や口コミ、東京エリアの買取相場を解説します。",
+    "東京で着物買取を依頼するならどこがおすすめ？持ち込み買取・出張買取に対応した東京都内のおすすめ業者5選を比較。買取大吉・ウリエル・RECLO・ティファナ・ヒカカクの特徴や口コミ、着物の種類別の落札相場を解説します。",
   alternates: {
     canonical: "https://kimonokaitori-biyori.com/articles/tokyo/",
   },
@@ -57,7 +57,7 @@ const articleStructuredData = {
   description:
     "東京都内で着物を高く売るためのおすすめ買取業者5選。持ち込み・出張・宅配の対応状況を比較。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -159,7 +159,7 @@ export default function TokyoPage() {
               東京都内で着物を売りたい方に向けて、持ち込み買取・出張買取に対応したおすすめ業者5選を比較。各社の特徴、対応エリア、買取実績をまとめました。複数業者を比較して最高額での売却を目指してください。
             </p>
             <p className="mt-3 text-xs text-gray-400">
-              最終更新：2026年4月26日
+              最終更新：2026年12月29日
             </p>
           </div>
         </div>
@@ -202,7 +202,7 @@ export default function TokyoPage() {
                 </li>
                 <li>
                   <a href="#market" className="text-[#6b4c8a] hover:underline">
-                    6. 東京の着物買取相場
+                    6. 着物の種類別の落札相場
                   </a>
                 </li>
                 <li>
@@ -240,14 +240,10 @@ export default function TokyoPage() {
             </p>
           </div>
 
-          <div className="mt-6 grid md:grid-cols-3 gap-4">
+          <div className="mt-6 grid md:grid-cols-2 gap-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
               <p className="text-2xl font-bold text-[#6b4c8a] mb-1">500店+</p>
               <p className="text-xs text-gray-600">都内の着物関連店舗数</p>
-            </div>
-            <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
-              <p className="text-2xl font-bold text-[#c9a76c] mb-1">10〜30%</p>
-              <p className="text-xs text-gray-600">地方比で高い買取相場</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
               <p className="text-2xl font-bold text-[#e8a0b6] mb-1">即日対応</p>
@@ -576,58 +572,71 @@ export default function TokyoPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            東京の着物買取相場
+            着物の種類別の落札相場
           </h2>
           <p className="text-sm md:text-base mb-6 leading-relaxed">
-            東京都内での着物買取相場を種類別にまとめました。東京は全国的に見ても買取相場が高い地域です。ただし、業者によって査定額には差があるため、複数社で比較することが重要です。
+            着物を売る前の目安として、当サイトが集計した公開オークションの落札データを種類別にまとめました。業者によって査定額には差があるため、複数社で比較することが重要です。
           </p>
 
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold">ブランド品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">作家物の相場</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">着物・帯の種類</th>
+                  <th className="px-4 py-3 text-left font-semibold">落札件数</th>
+                  <th className="px-4 py-3 text-left font-semibold">平均落札価格</th>
+                  <th className="px-4 py-3 text-left font-semibold">最高落札価格（単品）</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">集計日</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">振袖</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700">3万円〜10万円</td>
-                  <td className="px-4 py-3 text-gray-700">10万円〜50万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">2,666件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約6,269円</td>
+                  <td className="px-4 py-3 text-gray-700">275,000円（藤娘きぬたやの総絞り振袖）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月20日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">訪問着</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">2万円〜8万円</td>
-                  <td className="px-4 py-3 text-gray-700">8万円〜30万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">2,297件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,820円</td>
+                  <td className="px-4 py-3 text-gray-700">363,000円（加賀友禅・初代 由水十久の未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月19日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700">3万円〜15万円</td>
-                  <td className="px-4 py-3 text-gray-700">15万円〜50万円以上</td>
+                  <td className="px-4 py-3 text-gray-700">300件（直近90日）</td>
+                  <td className="px-4 py-3 font-medium">約2,684円</td>
+                  <td className="px-4 py-3 text-gray-700">88,000円（本場大島紬の訪問着・未使用品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月4日</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">留袖</td>
-                  <td className="px-4 py-3 text-gray-700">1,000円〜1万円</td>
-                  <td className="px-4 py-3 text-gray-700">1万円〜5万円</td>
-                  <td className="px-4 py-3 text-gray-700">5万円〜20万円以上</td>
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">黒留袖</td>
+                  <td className="px-4 py-3 text-gray-700">1,225件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約2,733円</td>
+                  <td className="px-4 py-3 text-gray-700">154,000円（人間国宝・森口華弘の作品）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
                 </tr>
-                <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
-                  <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">帯（袋帯）</td>
-                  <td className="px-4 py-3 text-gray-700">1,000円〜5,000円</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">3万円〜20万円以上</td>
+                <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">色留袖</td>
+                  <td className="px-4 py-3 text-gray-700">295件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約4,169円</td>
+                  <td className="px-4 py-3 text-gray-700">200,000円（江戸時代のアンティーク）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年10月18日</td>
+                </tr>
+                <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
+                  <td className="px-4 py-3 font-semibold text-[#6b4c8a]">袋帯（正絹）</td>
+                  <td className="px-4 py-3 text-gray-700">6,842件（直近30日）</td>
+                  <td className="px-4 py-3 font-medium">約5,014円</td>
+                  <td className="px-4 py-3 text-gray-700">607,200円（明綴れ・全通柄の袋帯）</td>
+                  <td className="px-4 py-3 text-gray-700">2026年11月3日</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">
-            ※ 相場は状態・サイズ・市場動向により変動します。最新の正確な査定額は各業者への無料査定でご確認ください。
+          <p className="text-xs text-gray-500 mt-3 leading-relaxed">
+            出典：オークファン（aucfan.com）・Yahoo!オークション落札相場を当サイトが集計。地域別の集計ではありません。最高落札価格には、件数・平均の集計期間より前の落札が含まれる場合があります。落札価格は業者の買取査定額とは違います。売買の手数料や業者の利益が入るため、査定額はこれより低くなるのが普通です。集計の条件とほかの種類の数値は<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の種類別の買取相場と実売データ</Link>をご覧ください。
           </p>
         </div>
       </section>
@@ -646,7 +655,7 @@ export default function TokyoPage() {
                 コツ1：複数の業者に無料査定を依頼する
               </h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                東京は買取業者の選択肢が多いため、最低でも3社以上に査定を依頼することをおすすめします。同じ着物でも業者によって数万円の差がつくことがあります。ヒカカクのような一括査定サービスを使えば、手間をかけずに複数社の見積もりが取れます。
+                東京は買取業者の選択肢が多いため、最低でも3社以上に査定を依頼することをおすすめします。同じ着物でも業者によって査定額に差がつくことがあります。ヒカカクのような一括査定サービスを使えば、手間をかけずに複数社の見積もりが取れます。
               </p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
