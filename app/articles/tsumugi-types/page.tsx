@@ -18,18 +18,18 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "紬の着物は高く売れますか？", answer: "はい、紬は着物の中でも特に人気が高く、高額買取が期待できるジャンルです。特に大島紬・結城紬は需要が安定しており、証紙付きであれば数万円〜数十万円の買取が可能です。着物に詳しい人が査定するかを、申し込む前に業者へ確認してください。" },
+  { question: "紬の着物は高く売れますか？", answer: "はい、紬は着物の中でも特に人気が高く、高額買取が期待できるジャンルです。特に大島紬・結城紬は需要が安定しており、証紙が付いていると、査定で産地や製法を確かめやすくなります。着物に詳しい人が査定するかを、申し込む前に業者へ確認してください。" },
   { question: "大島紬と結城紬、どちらが高く売れますか？", answer: "一般的に、重要無形文化財に指定されている本場結城紬の方が希少性が高く、買取相場も高めです。ただし大島紬でも12マルキ以上の細かい絣模様のものは非常に高額になります。いずれも証紙の有無が査定額を大きく左右します。" },
-  { question: "紬の証紙がない場合、査定額は下がりますか？", answer: "はい、証紙がないと産地や製法の証明が難しくなるため、査定額は2〜5割程度下がる傾向があります。ただし、経験豊富な査定員なら生地の質感や織り方から産地を判断できる場合もあります。買取大吉やウリエルなど専門業者に査定を依頼することをおすすめします。" },
-  { question: "機械織りの紬でも売れますか？", answer: "はい、機械織りでも売れます。ただし手織りに比べると買取額は低くなります。大島紬の場合、手織りは「手織り」の証紙、機械織りは「織機」の証紙で区別されます。機械織りでも正絹で状態が良ければ数千円〜数万円の値がつきます。" },
-  { question: "紬の着物を高く売るコツは？", answer: "証紙を一緒に出す、複数社で査定を比較する、帯とセットで出す、状態が良いうちに売る、の4つが重要です。特に証紙は買取額に数万円の差が出ることがあるため、必ず探して一緒に査定に出してください。" },
+  { question: "紬の証紙がない場合、査定額は下がりますか？", answer: "はい、証紙がないと産地や製法の証明が難しくなるため、査定額が下がることがあります。証紙がない場合は、複数の業者に査定を依頼して比べてください。" },
+  { question: "機械織りの紬でも売れますか？", answer: "はい、機械織りでも売れます。ただし手織りに比べると買取額は低くなります。大島紬の場合、手織りは「手織り」の証紙、機械織りは「織機」の証紙で区別されます。機械織りでも正絹で状態が良ければ値がつくことがあります。" },
+  { question: "紬の着物を高く売るコツは？", answer: "証紙を一緒に出す、複数社で査定を比較する、帯とセットで出す、状態が良いうちに売る、の4つが重要です。特に証紙は査定に影響するため、必ず探して一緒に査定に出してください。" },
 ];
 
 const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "紬の種類と買取相場まとめ｜大島紬・結城紬・塩沢紬・牛首紬",
   description: "紬の種類と買取相場を解説。大島紬・結城紬・塩沢紬・牛首紬の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-12-27",
+  datePublished: "2026-04-26", dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/tsumugi-types/" },
@@ -77,7 +77,7 @@ export default function TsumugiTypesPage() {
             <nav><ol className="space-y-2 text-sm">
               <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 紬とは？</a></li>
               <li><a href="#types" className="text-[#6b4c8a] hover:underline">2. 紬の主要な種類と特徴</a></li>
-              <li><a href="#market" className="text-[#6b4c8a] hover:underline">3. 紬の種類別買取相場一覧</a></li>
+              <li><a href="#market" className="text-[#6b4c8a] hover:underline">3. 紬の種類と産地・指定の一覧</a></li>
               <li><a href="#certificate" className="text-[#6b4c8a] hover:underline">4. 紬の証紙の見分け方</a></li>
               <li><a href="#tips" className="text-[#6b4c8a] hover:underline">5. 紬を高く売るコツ</a></li>
               <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">6. 紬の買取におすすめの業者</a></li>
@@ -96,7 +96,7 @@ export default function TsumugiTypesPage() {
           <div className="space-y-4 text-sm md:text-base leading-relaxed">
             <p>紬（つむぎ）とは、紬糸（つむぎいと）を使って織られた絹織物のことです。真綿や屑繭から手で紡いだ糸を使うため、独特の節（ふし）のある風合いが特徴。<strong>カジュアルな着物の最高峰</strong>として着物愛好家から高い支持を得ています。</p>
             <p>紬は全国各地に産地があり、それぞれの地域の気候・風土・伝統技法によって個性豊かな織物が生まれています。大島紬・結城紬・塩沢紬・牛首紬・久米島紬・黄八丈・十日町紬など、日本の着物文化を代表する銘柄が揃っています。</p>
-            <p>着物の格としてはカジュアル（普段着〜おしゃれ着）に分類されますが、生産工程の複雑さや希少性から、<strong>価格は数十万円〜数百万円に達するものも</strong>あり、買取市場でも高値で取引されています。</p>
+            <p>着物の格としてはカジュアル（普段着〜おしゃれ着）に分類されますが、生産工程の複雑さや希少性から、手間のかかる織物です。</p>
           </div>
           <div className="mt-6 grid md:grid-cols-3 gap-4">
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5 text-center">
@@ -154,7 +154,7 @@ export default function TsumugiTypesPage() {
       <section id="market" className="py-10 section-light">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
-            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />紬の種類別買取相場一覧
+            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />紬の種類と産地・指定の一覧
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -163,7 +163,6 @@ export default function TsumugiTypesPage() {
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">紬の種類</th>
                   <th className="px-4 py-3 text-left font-semibold">産地</th>
                   <th className="px-4 py-3 text-left font-semibold">指定</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
                 </tr>
               </thead>
               <tbody>
@@ -171,47 +170,41 @@ export default function TsumugiTypesPage() {
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬（手織り）</td>
                   <td className="px-4 py-3 text-gray-700">鹿児島・奄美</td>
                   <td className="px-4 py-3 text-gray-700">伝統的工芸品</td>
-                  <td className="px-4 py-3 font-medium">1万円〜15万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">大島紬（12マルキ以上）</td>
                   <td className="px-4 py-3 text-gray-700">鹿児島・奄美</td>
                   <td className="px-4 py-3 text-gray-700">伝統的工芸品</td>
-                  <td className="px-4 py-3 font-medium">10万円〜30万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">結城紬（本場）</td>
                   <td className="px-4 py-3 text-gray-700">茨城・栃木</td>
                   <td className="px-4 py-3 text-gray-700">重要無形文化財</td>
-                  <td className="px-4 py-3 font-medium">3万円〜20万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">塩沢紬</td>
                   <td className="px-4 py-3 text-gray-700">新潟県</td>
                   <td className="px-4 py-3 text-gray-700">伝統的工芸品</td>
-                  <td className="px-4 py-3 font-medium">5,000円〜5万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">牛首紬</td>
                   <td className="px-4 py-3 text-gray-700">石川県</td>
                   <td className="px-4 py-3 text-gray-700">伝統的工芸品</td>
-                  <td className="px-4 py-3 font-medium">1万円〜10万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">久米島紬</td>
                   <td className="px-4 py-3 text-gray-700">沖縄県</td>
                   <td className="px-4 py-3 text-gray-700">重要無形文化財</td>
-                  <td className="px-4 py-3 font-medium">1万円〜10万円</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">黄八丈</td>
                   <td className="px-4 py-3 text-gray-700">東京都</td>
                   <td className="px-4 py-3 text-gray-700">伝統的工芸品</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">5,000円〜8万円</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3">※ 金額の目安は、出典を確認できないため掲載していません。当サイトが集計した落札データは「<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の落札相場</Link>」をご覧ください。</p>
           <p className="mt-4 text-xs text-gray-500">※証紙付き・美品の場合の目安です。状態や市場動向により変動します。</p>
         </div>
       </section>

@@ -27,7 +27,7 @@ const articleStructuredData = {
   description:
     "着物の証紙とは何か、証紙の種類、見方・読み方、主な産地別証紙一覧、証紙が査定額に与える影響を解説します。",
   datePublished: "2026-04-15",
-  dateModified: "2026-04-15",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -58,7 +58,7 @@ const faqStructuredData = {
       name: "証紙がない場合でも着物は売れますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、証紙がなくても着物は売れます。ただし、証紙ありと比べて査定額が30〜50%程度下がる傾向にあります。着物専門の査定員であれば、生地の質感や織りの特徴から産地を推定できるため、証紙なしでも適正な評価を受けられる可能性があります。",
+        text: "はい、証紙がなくても着物は売れます。ただし、産地や製法を確かめにくくなるため、査定額が下がることがあります。",
       },
     },
     {
@@ -161,7 +161,7 @@ export default function CertificateGuidePage() {
           </h1>
           <p className="text-gray-600 leading-relaxed">
             着物の「証紙（しょうし）」は、着物の品質を証明する重要な書類です。
-            証紙の有無で買取価格が2倍以上変わることもあるため、
+            産地や製法を確かめる手がかりになるため、
             着物を売る際には非常に重要な存在です。
             本記事では、証紙の種類、見方・読み方、主な産地別の証紙一覧、
             そして証紙が査定額に与える影響まで解説します。
@@ -532,53 +532,14 @@ export default function CertificateGuidePage() {
           </h2>
           <p className="text-gray-700 text-sm leading-relaxed mb-6">
             証紙の有無は、着物の買取価格に大きな影響を与えます。
-            具体的にどの程度の差が出るのか、データをもとに解説します。
+            ただし、どの程度の差が出るかを示す公表データは確認できていないため、当サイトでは金額や倍率の目安を載せていません。
           </p>
 
-          <div className="overflow-x-auto mb-6">
-            <table className="w-full border-collapse text-sm">
-              <thead>
-                <tr className="bg-[#6b4c8a] text-white">
-                  <th className="px-4 py-3 text-left font-medium">着物</th>
-                  <th className="px-4 py-3 text-left font-medium">証紙あり</th>
-                  <th className="px-4 py-3 text-left font-medium">証紙なし</th>
-                  <th className="px-4 py-3 text-left font-medium">差の倍率</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">大島紬（泥染め）</td>
-                  <td className="px-4 py-3 text-gray-600">50,000〜150,000円</td>
-                  <td className="px-4 py-3 text-gray-600">15,000〜80,000円</td>
-                  <td className="px-4 py-3 text-[#c9a76c] font-bold">約2倍</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">結城紬（地機）</td>
-                  <td className="px-4 py-3 text-gray-600">100,000〜300,000円</td>
-                  <td className="px-4 py-3 text-gray-600">30,000〜100,000円</td>
-                  <td className="px-4 py-3 text-[#c9a76c] font-bold">約2〜3倍</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">加賀友禅</td>
-                  <td className="px-4 py-3 text-gray-600">30,000〜200,000円</td>
-                  <td className="px-4 py-3 text-gray-600">15,000〜80,000円</td>
-                  <td className="px-4 py-3 text-[#c9a76c] font-bold">約2倍</td>
-                </tr>
-                <tr className="border-b border-[#e8ddd0]">
-                  <td className="px-4 py-3 font-medium text-gray-900 bg-[#faf8f5]">西陣織（帯）</td>
-                  <td className="px-4 py-3 text-gray-600">10,000〜80,000円</td>
-                  <td className="px-4 py-3 text-gray-600">5,000〜30,000円</td>
-                  <td className="px-4 py-3 text-[#c9a76c] font-bold">約1.5〜2倍</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div className="bg-[#faf8f5] border-l-4 border-[#6b4c8a] p-4 mb-6">
+                    <div className="bg-[#faf8f5] border-l-4 border-[#6b4c8a] p-4 mb-6">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold">重要：</span>
-              上記の金額はあくまで目安であり、着物の状態、サイズ、
-              市場の需給状況によって変動します。
+              査定額は着物の状態、サイズ、
+              市場の需給状況によって変わります。
               証紙があっても状態が悪ければ査定額は下がりますし、
               証紙がなくても状態が非常に良ければ高値がつくこともあります。
             </p>
@@ -786,10 +747,8 @@ export default function CertificateGuidePage() {
               </summary>
               <div className="px-5 py-4 text-sm text-gray-600 leading-relaxed">
                 A.
-                はい、証紙がなくても着物は売れます。ただし、証紙ありと比べて
-                査定額が30〜50%程度下がる傾向にあります。
-                着物専門の査定員であれば、生地の質感や織りの特徴から産地を推定できるため、
-                証紙なしでも適正な評価を受けられる可能性があります。
+                はい、証紙がなくても着物は売れます。ただし、産地や製法を確かめにくくなるため、
+                査定額が下がることがあります。
                 複数業者に査定を依頼して比較するのがおすすめです。
               </div>
             </details>
@@ -861,7 +820,7 @@ export default function CertificateGuidePage() {
           <div className="bg-[#faf8f5] border border-[#e8ddd0] rounded-lg p-6">
             <p className="text-gray-700 text-sm leading-relaxed mb-4">
               証紙は着物の産地・素材・製法を公的に証明する重要な書類です。
-              証紙の有無で買取価格が2倍以上変わることもあるため、
+              産地や製法を確かめる手がかりになるため、
               着物を売る際には必ず証紙を探して一緒に査定に出してください。
             </p>
             <p className="text-gray-700 text-sm leading-relaxed mb-4">

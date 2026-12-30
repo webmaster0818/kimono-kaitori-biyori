@@ -56,7 +56,7 @@ const articleStructuredData = {
   description:
     "着物を大量にまとめて売りたい方向けガイド。高額査定のポイントとおすすめ業者を紹介。",
   datePublished: "2026-04-26",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/bulk-selling/" },
@@ -119,7 +119,7 @@ export default function BulkSellingPage() {
                 <li><a href="#methods" className="text-[#6b4c8a] hover:underline">2. まとめ売りの3つの方法</a></li>
                 <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">3. 大量買取対応のおすすめ業者</a></li>
                 <li><a href="#tips" className="text-[#6b4c8a] hover:underline">4. まとめ売りで高額査定を引き出すコツ</a></li>
-                <li><a href="#market" className="text-[#6b4c8a] hover:underline">5. まとめ売りの買取相場目安</a></li>
+                <li><a href="#market" className="text-[#6b4c8a] hover:underline">5. まとめ売りの内容と枚数の目安</a></li>
                 <li><a href="#caution" className="text-[#6b4c8a] hover:underline">6. まとめ売りの注意点</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">7. よくある質問</a></li>
               </ol>
@@ -297,7 +297,7 @@ export default function BulkSellingPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            まとめ売りの買取相場目安
+            まとめ売りの内容と枚数の目安
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
@@ -305,33 +305,29 @@ export default function BulkSellingPage() {
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">まとめ売りの内容</th>
                   <th className="px-4 py-3 text-left font-semibold">枚数の目安</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">一般的な着物のまとめ売り</td>
                   <td className="px-4 py-3 text-gray-700">10〜20枚</td>
-                  <td className="px-4 py-3 font-medium">5,000円〜5万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">高級着物含むまとめ売り</td>
                   <td className="px-4 py-3 text-gray-700">10〜30枚</td>
-                  <td className="px-4 py-3 font-medium">5万円〜30万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">遺品整理の着物一式</td>
                   <td className="px-4 py-3 text-gray-700">30〜100枚以上</td>
-                  <td className="px-4 py-3 font-medium">3万円〜50万円以上</td>
                 </tr>
                 <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">作家物・伝統工芸品のまとめ売り</td>
                   <td className="px-4 py-3 text-gray-700">5〜20枚</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">10万円〜100万円以上</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-xs text-gray-500 mt-3">※ 金額の目安は、出典を確認できないため掲載していません。当サイトが集計した落札データは「<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の落札相場</Link>」をご覧ください。</p>
         </div>
       </section>
 

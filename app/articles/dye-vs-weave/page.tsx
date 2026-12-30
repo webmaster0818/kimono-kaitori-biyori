@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: { images: ["/og-default.png"],
     title: "着物の染めと織りの違い｜価値が高いのはどっち？",
     description:
-      "染めの着物と織りの着物の違いを解説。格式・買取相場の比較も。",
+      "染めの着物と織りの着物の違いを解説。格式と代表的な着物の比較も。",
     url: "https://kimonokaitori-biyori.com/articles/dye-vs-weave/",
     siteName: "着物の買取びより",
     type: "article",
@@ -30,7 +30,7 @@ const faqs = [
   {
     question: "染めと織りでは買取価格にどのくらい差がありますか？",
     answer:
-      "格式の高さと買取価格は必ずしも一致しません。例えば、染めの着物である一般的な訪問着の買取相場は2,000円〜6万円程度ですが、織りの着物である結城紬（本場結城紬）は10万〜40万円以上の買取価格がつくこともあります。加賀友禅や京友禅の手描き作品も高額です。結局、買取価格を決めるのは格式よりも産地・作家・状態・希少性です。",
+      "格式の高さと買取価格は必ずしも一致しません。織りの着物でも、本場結城紬のように希少なものは高く評価されることがあります。結局、買取価格を決めるのは格式よりも産地・作家・状態・希少性です。",
   },
   {
     question: "染めの着物にはどんな種類がありますか？",
@@ -54,9 +54,9 @@ const articleStructuredData = {
   "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "着物の染めと織りの違い｜価値が高いのはどっち？",
   description:
-    "染めの着物と織りの着物の違いを解説。格式・買取相場の比較も。",
+    "染めの着物と織りの着物の違いを解説。格式と代表的な着物の比較も。",
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: {
     "@type": "Organization",
@@ -152,7 +152,7 @@ export default function DyeVsWeavePage() {
                 <li><a href="#dye-types" className="text-[#6b4c8a] hover:underline">2. 染めの着物の種類と技法</a></li>
                 <li><a href="#weave-types" className="text-[#6b4c8a] hover:underline">3. 織りの着物の種類と技法</a></li>
                 <li><a href="#rank" className="text-[#6b4c8a] hover:underline">4. 格式の比較</a></li>
-                <li><a href="#price" className="text-[#6b4c8a] hover:underline">5. 買取相場の比較</a></li>
+                <li><a href="#price" className="text-[#6b4c8a] hover:underline">5. 染めと織りの代表例</a></li>
                 <li><a href="#identify" className="text-[#6b4c8a] hover:underline">6. 染めか織りかの見分け方</a></li>
                 <li><a href="#sell-point" className="text-[#6b4c8a] hover:underline">7. 売却時のポイント</a></li>
                 <li><a href="#faq" className="text-[#6b4c8a] hover:underline">8. よくある質問</a></li>
@@ -257,7 +257,7 @@ export default function DyeVsWeavePage() {
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">上布（じょうふ）</h3>
               <p className="text-sm leading-relaxed text-gray-700">
-                麻の最高級織物です。宮古上布（沖縄県）や越後上布（新潟県）は国の重要無形文化財に指定されており、人間国宝の作品もあります。夏の着物として着用され、独特のシャリ感と涼しさが特徴。希少性が極めて高く、状態の良いものは数十万円〜百万円以上の買取価格がつくこともあります。
+                麻の最高級織物です。宮古上布（沖縄県）や越後上布（新潟県）は国の重要無形文化財に指定されており、人間国宝の作品もあります。夏の着物として着用され、独特のシャリ感と涼しさが特徴。希少性の高い織物です。
               </p>
             </div>
           </div>
@@ -332,7 +332,7 @@ export default function DyeVsWeavePage() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
             <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />
-            買取相場の比較
+            染めと織りの代表例
           </h2>
 
           <div className="overflow-x-auto">
@@ -341,50 +341,38 @@ export default function DyeVsWeavePage() {
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">分類</th>
                   <th className="px-4 py-3 text-left font-semibold">代表的な着物</th>
-                  <th className="px-4 py-3 text-left font-semibold">一般品の相場</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">高級品の相場</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">染め</td>
                   <td className="px-4 py-3 text-gray-700">友禅訪問着</td>
-                  <td className="px-4 py-3 text-gray-700">2,000円〜1.5万円</td>
-                  <td className="px-4 py-3 text-gray-700">10万〜50万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">染め</td>
                   <td className="px-4 py-3 text-gray-700">総絞り振袖</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700">10万〜40万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">織り</td>
                   <td className="px-4 py-3 text-gray-700">大島紬</td>
-                  <td className="px-4 py-3 text-gray-700">3,000円〜2万円</td>
-                  <td className="px-4 py-3 text-gray-700">10万〜40万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">織り</td>
                   <td className="px-4 py-3 text-gray-700">結城紬（本場）</td>
-                  <td className="px-4 py-3 text-gray-700">5,000円〜3万円</td>
-                  <td className="px-4 py-3 text-gray-700">15万〜60万円以上</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">織り</td>
                   <td className="px-4 py-3 text-gray-700">越後上布</td>
-                  <td className="px-4 py-3 text-gray-700">5万〜15万円</td>
-                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">30万〜100万円以上</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 mt-3">※ 相場は状態・サイズ・市場動向により変動します。</p>
+          <p className="text-xs text-gray-500 mt-3">※ 金額の目安は、出典を確認できないため掲載していません。当サイトが集計した落札データは「<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の落札相場</Link>」をご覧ください。</p>
 
           <div className="mt-6 bg-white border border-[#e8ddd0] rounded-xl p-5">
             <p className="text-sm leading-relaxed">
               <strong className="text-[#6b4c8a]">結論：</strong>
-              格式は染めが上ですが、買取価格は一概にどちらが高いとは言えません。結城紬や越後上布のような最高級の織り着物は、染めの着物の多くを上回る買取価格がつきます。一方、一般品同士を比較すると、需要の安定している訪問着や振袖（染め）の方が高いケースが多く見られます。<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の買取相場</Link>も参考にしてください。
+              格式は染めが上ですが、買取価格は格式だけでは決まりません。産地・作家・状態・証紙の有無で変わります。<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の落札相場</Link>も参考にしてください。
             </p>
           </div>
         </div>
