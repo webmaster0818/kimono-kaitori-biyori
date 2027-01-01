@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "友禅の着物はどのくらいで売れますか？", answer: "友禅の買取相場は種類と品質で大きく異なります。手描き友禅で3万円〜50万円以上、型友禅で3,000円〜3万円が一般的です。人間国宝や著名作家の作品はさらに高額になります。証紙や落款の有無が査定額に大きく影響します。" },
+  { question: "友禅の着物はどのくらいで売れますか？", answer: "種類（手描きか型友禅か）・作家・状態で査定は変わります。証紙や落款があると、産地や作家を確かめやすくなります。金額の目安は、当サイトの落札データ（着物の買取相場の記事）で確かめてください。" },
   { question: "加賀友禅と京友禅の違いは何ですか？", answer: "加賀友禅は「加賀五彩」と呼ばれる藍・臙脂・草・黄土・古代紫の5色を基調とし、写実的な草花模様と「虫食い」表現が特徴です。京友禅は華やかで多彩な色使いと金銀箔・刺繍を組み合わせた豪華な仕上がりが特徴。加賀友禅は「ぼかし」、京友禅は「はんなり」と表現されます。" },
   { question: "手描き友禅と型友禅はどう見分けますか？", answer: "手描き友禅は裏面にも色が染みており、線が微妙に不均一で温かみがあります。型友禅は裏面の色が薄く、柄のリピート（繰り返し）が見られます。また、手描きには作家の落款（サイン）が入っていることが多く見られます。" },
   { question: "友禅の落款はどこにありますか？", answer: "友禅の落款（作家のサイン）は一般的に着物の裾裏（おくみ下部）や衿裏に入っています。小さな朱印のような形状が多く見られます。落款があると作家が特定でき、高額査定につながります。" },
@@ -28,7 +28,7 @@ const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "友禅の種類と買取相場｜加賀友禅・京友禅・東京友禅の違い",
   description: "友禅染めの種類と買取相場を解説。加賀友禅・京友禅・東京友禅の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-12-27",
+  datePublished: "2026-04-26", dateModified: "2027-01-01",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/yuzen-types/" },
@@ -61,7 +61,7 @@ export default function YuzenTypesPage() {
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               日本を代表する染色技法「友禅」の種類・産地・特徴を解説。加賀友禅・京友禅・東京友禅の違いや買取相場、手描きと型友禅の見分け方、高く売るコツをまとめました。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2027年1月1日</p>
           </div>
         </div>
       </section>
@@ -78,7 +78,7 @@ export default function YuzenTypesPage() {
               <li><a href="#types" className="text-[#6b4c8a] hover:underline">2. 友禅の3大産地と特徴</a></li>
               <li><a href="#comparison" className="text-[#6b4c8a] hover:underline">3. 加賀友禅・京友禅・東京友禅の比較</a></li>
               <li><a href="#hand-vs-stencil" className="text-[#6b4c8a] hover:underline">4. 手描き友禅と型友禅の違い</a></li>
-              <li><a href="#market" className="text-[#6b4c8a] hover:underline">5. 友禅の種類別買取相場</a></li>
+              <li><a href="#market" className="text-[#6b4c8a] hover:underline">5. 友禅の種類と技法の一覧</a></li>
               <li><a href="#tips" className="text-[#6b4c8a] hover:underline">6. 友禅を高く売るコツ</a></li>
               <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">7. おすすめの買取業者</a></li>
               <li><a href="#faq" className="text-[#6b4c8a] hover:underline">8. よくある質問</a></li>
@@ -230,7 +230,6 @@ export default function YuzenTypesPage() {
                 <li>裏面にも色が染みている</li>
                 <li>線が微妙に不均一で温かみがある</li>
                 <li>作家の落款（サイン）が入っている</li>
-                <li>買取相場：3万円〜50万円以上</li>
               </ul>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-6">
@@ -241,7 +240,6 @@ export default function YuzenTypesPage() {
                 <li>裏面の色が薄い</li>
                 <li>柄のリピート（繰り返し）が見られる</li>
                 <li>落款が入っていないことが多い</li>
-                <li>買取相場：3,000円〜3万円</li>
               </ul>
             </div>
           </div>
@@ -252,52 +250,45 @@ export default function YuzenTypesPage() {
       <section id="market" className="py-10 section-light">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
-            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />友禅の種類別買取相場
+            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />友禅の種類と技法の一覧
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">友禅の種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">技法</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">技法</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅（手描き）</td>
                   <td className="px-4 py-3 text-gray-700">手描き・落款付き</td>
-                  <td className="px-4 py-3 font-medium">5万円〜50万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">加賀友禅（人間国宝）</td>
                   <td className="px-4 py-3 text-gray-700">木村雨山など</td>
-                  <td className="px-4 py-3 font-medium">落札例 88,000円（木村雨山の黒留袖・2026年9月）</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅（手描き）</td>
                   <td className="px-4 py-3 text-gray-700">手描き・落款付き</td>
-                  <td className="px-4 py-3 font-medium">5万円〜30万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京友禅（型友禅）</td>
                   <td className="px-4 py-3 text-gray-700">型紙使用</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜3万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">東京友禅（手描き）</td>
                   <td className="px-4 py-3 text-gray-700">手描き・落款付き</td>
-                  <td className="px-4 py-3 font-medium">3万円〜20万円</td>
                 </tr>
                 <tr className="bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">友禅（量産品）</td>
-                  <td className="px-4 py-3 text-gray-700">インクジェット印刷</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">500円〜3,000円</td>
+                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">インクジェット印刷</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-xs text-gray-500">※証紙・落款付き・美品の場合の目安です。状態や市場動向により変動します。</p>
+          <p className="mt-4 text-xs text-gray-500">※この表には金額を載せていません。出典を示せる金額が無いためです。落札の件数・平均は<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の買取相場（落札データ）</a>、加賀友禅の落札例は<a href="/articles/kaga-yuzen/" className="text-[#6b4c8a] hover:underline">加賀友禅の記事</a>で確かめてください。</p>
         </div>
       </section>
 

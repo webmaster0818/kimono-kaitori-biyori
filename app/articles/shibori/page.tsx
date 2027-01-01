@@ -17,18 +17,18 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { question: "総絞りの振袖はどのくらいで売れますか？", answer: "総絞りの振袖は制作に年単位の時間がかかる非常に高価な着物です。証紙付きの本絞り（京鹿の子絞り）であれば10万円〜50万円以上の買取が期待できます。ただし、プリント絞り風のものは数千円程度になります。買取大吉やウリエルなど専門業者に査定を依頼することをおすすめします。" },
-  { question: "有松絞りの浴衣は買取してもらえますか？", answer: "はい、有松絞りの浴衣は伝統的工芸品として需要があり、証紙付きであれば3,000円〜3万円程度の買取が期待できます。本藍染めの有松絞りは特に高く評価されます。" },
+  { question: "総絞りの振袖はどのくらいで売れますか？", answer: "総絞りの振袖は制作に年単位の時間がかかる非常に高価な着物です。証紙付きの本絞り（京鹿の子絞り）かどうかが査定で確かめられます。プリント絞り風のものは本絞りとは別の扱いになります。買取大吉やウリエルなど専門業者に査定を依頼することをおすすめします。" },
+  { question: "有松絞りの浴衣は買取してもらえますか？", answer: "はい、有松絞りの浴衣は伝統的工芸品として需要があり、証紙があると産地を確かめやすくなります。金額の目安は、当サイトの落札データ（着物の買取相場の記事）で確かめてください。" },
   { question: "絞り染めとプリント絞り風はどう見分けますか？", answer: "本物の絞り染めは生地に凹凸（しぼ）があり、裏面にも柄が出ています。プリント絞り風は生地が平らで裏面は白いままです。また、本絞りは1粒1粒手で括っているため微妙な個体差があります。" },
-  { question: "辻が花の着物は高く売れますか？", answer: "辻が花は室町〜桃山時代に流行した幻の染色技法で、現代作家による辻が花の作品は非常に高額です。久保田一竹の辻が花は10万円〜100万円以上の買取実績があります。" },
-  { question: "絞り染めの着物を高く売るコツは？", answer: "証紙を一緒に出す、本絞りかプリント風かを確認する、総絞りは特に複数社で比較する、着物専門の業者に依頼する、の4つが重要です。特に総絞りは業者間で査定額の差が大きいため、ヒカカクの一括比較を活用してください。" },
+  { question: "辻が花の着物は高く売れますか？", answer: "辻が花は室町〜桃山時代に流行した幻の染色技法で、現代作家による作品もあります。作家物は落款（作家の印）と証紙を一緒に出すと、査定で作家を確かめやすくなります。" },
+  { question: "絞り染めの着物を高く売るコツは？", answer: "証紙を一緒に出す、本絞りかプリント風かを確認する、総絞りは特に複数社で比較する、着物専門の業者に依頼する、の4つが重要です。特に総絞りは、複数の業者の査定を比べてから決めてください。" },
 ];
 
 const articleStructuredData = {
   "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png",
   headline: "絞り染め着物の買取相場｜有松絞り・京鹿の子絞りの価値",
   description: "絞り染め着物の種類と買取相場を解説。有松絞り・京鹿の子絞り・辻が花の特徴と買取価格。",
-  datePublished: "2026-04-26", dateModified: "2026-12-27",
+  datePublished: "2026-04-26", dateModified: "2027-01-01",
   author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" },
   publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } },
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/shibori/" },
@@ -58,9 +58,9 @@ export default function ShiboriPage() {
               <span className="block mt-2 text-lg md:text-2xl text-gray-700">有松絞り・京鹿の子絞りの価値</span>
             </h1>
             <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
-              日本の伝統的な染色技法「絞り染め」の種類・産地・特徴と買取相場を解説。有松絞り・京鹿の子絞り・辻が花の価値や、総絞りの振袖の買取価格もまとめました。
+              日本の伝統的な染色技法「絞り染め」の種類・産地・特徴と買取相場を解説。有松絞り・京鹿の子絞り・辻が花の特徴や、査定で見られる点をまとめました。
             </p>
-            <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+            <p className="mt-3 text-xs text-gray-400">最終更新：2027年1月1日</p>
           </div>
         </div>
       </section>
@@ -74,7 +74,7 @@ export default function ShiboriPage() {
             <nav><ol className="space-y-2 text-sm">
               <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 絞り染めとは？</a></li>
               <li><a href="#types" className="text-[#6b4c8a] hover:underline">2. 絞り染めの主要な種類</a></li>
-              <li><a href="#market" className="text-[#6b4c8a] hover:underline">3. 絞り染めの種類別買取相場</a></li>
+              <li><a href="#market" className="text-[#6b4c8a] hover:underline">3. 絞り染めの種類と主なアイテム</a></li>
               <li><a href="#real-vs-fake" className="text-[#6b4c8a] hover:underline">4. 本絞りとプリント絞り風の見分け方</a></li>
               <li><a href="#tips" className="text-[#6b4c8a] hover:underline">5. 絞り染めを高く売るコツ</a></li>
               <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">6. おすすめの買取業者</a></li>
@@ -123,7 +123,7 @@ export default function ShiboriPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">京鹿の子絞り - 京都府</h3>
-              <p className="text-sm leading-relaxed text-gray-700">京都で発展した精緻な絞り染め。鹿の子の斑点のような小さな粒を一つ一つ手で括って染める「疋田絞り」が代表的。総絞りの着物は非常に高額で、新品価格は100万円以上になることも。</p>
+              <p className="text-sm leading-relaxed text-gray-700">京都で発展した精緻な絞り染め。鹿の子の斑点のような小さな粒を一つ一つ手で括って染める「疋田絞り」が代表的。総絞りは一反を括るのに長い時間がかかる、手間のかかる着物です。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">辻が花 - 各地</h3>
@@ -144,57 +144,49 @@ export default function ShiboriPage() {
       <section id="market" className="py-10 section-light">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2">
-            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />絞り染めの種類別買取相場
+            <span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />絞り染めの種類と主なアイテム
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-[#c9a76c] text-white">
                   <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">絞り染めの種類</th>
-                  <th className="px-4 py-3 text-left font-semibold">アイテム</th>
-                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">買取相場</th>
+                  <th className="px-4 py-3 text-left font-semibold rounded-tr-lg">アイテム</th>
                 </tr>
               </thead>
               <tbody>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京鹿の子（総絞り振袖）</td>
                   <td className="px-4 py-3 text-gray-700">振袖</td>
-                  <td className="px-4 py-3 font-medium">10万円〜50万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">京鹿の子（部分絞り）</td>
                   <td className="px-4 py-3 text-gray-700">訪問着・付け下げ</td>
-                  <td className="px-4 py-3 font-medium">3万円〜15万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">辻が花（久保田一竹）</td>
                   <td className="px-4 py-3 text-gray-700">着物</td>
-                  <td className="px-4 py-3 font-medium">10万円〜100万円以上</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">辻が花（現代作家）</td>
                   <td className="px-4 py-3 text-gray-700">着物</td>
-                  <td className="px-4 py-3 font-medium">3万円〜20万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有松絞り（着物）</td>
                   <td className="px-4 py-3 text-gray-700">着物</td>
-                  <td className="px-4 py-3 font-medium">3万円〜15万円</td>
                 </tr>
                 <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a]">有松絞り（浴衣）</td>
                   <td className="px-4 py-3 text-gray-700">浴衣</td>
-                  <td className="px-4 py-3 font-medium">3,000円〜3万円</td>
                 </tr>
                 <tr className="bg-white hover:bg-[#faf8f5] transition-colors">
                   <td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">プリント絞り風</td>
-                  <td className="px-4 py-3 text-gray-700">着物・浴衣</td>
-                  <td className="px-4 py-3 font-medium rounded-br-lg">500円〜3,000円</td>
+                  <td className="px-4 py-3 text-gray-700 rounded-br-lg">着物・浴衣</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="mt-4 text-xs text-gray-500">※証紙付き・美品の場合の目安です。状態や市場動向により変動します。</p>
+          <p className="mt-4 text-xs text-gray-500">※この表には金額を載せていません。出典を示せる金額が無いためです。落札の件数・平均は<a href="/articles/kimono-market-price/" className="text-[#6b4c8a] hover:underline">着物の買取相場（落札データ）</a>で確かめてください。</p>
         </div>
       </section>
 
@@ -250,7 +242,7 @@ export default function ShiboriPage() {
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ4：複数社で比較する</h3>
-              <p className="text-sm leading-relaxed text-gray-700">絞り染めは業者によって査定額の差が特に大きいジャンルです。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。</p>
+              <p className="text-sm leading-relaxed text-gray-700">絞り染めは業者によって査定額が変わることがあります。ヒカカクの一括比較を活用して3社以上の見積もりを取ってください。</p>
             </div>
             <div className="bg-white border border-[#e8ddd0] rounded-xl p-5">
               <h3 className="font-bold text-[#6b4c8a] mb-2 text-base">コツ5：アイロンをかけない</h3>
