@@ -13,12 +13,12 @@ export const metadata: Metadata = {
 const faqs = [
   { question: "男性着物は女性着物より買取価格が安いですか？", answer: "一般的に男性着物は女性着物に比べて中古市場の需要が少ないため、買取価格は低めの傾向があります。ただし、良質な紬（大島紬・結城紬など）やブランド品の紋付袴は、女性着物と同等以上の高額査定がつくこともあります。特に正絹で状態が良いものは十分に買取価値があります。" },
   { question: "父や祖父の着物を売ることはできますか？", answer: "はい、お父様やお祖父様の着物でも買取対象になります。遺品整理で出てきた男性着物をまとめて売りたい場合は、買取大吉やウリエルの出張買取が便利です。紋付袴、羽織、角帯、袴などをまとめて査定してもらえます。" },
-  { question: "男性着物の袴だけでも売れますか？", answer: "袴だけでも買取対象になりますが、単品では1,000円〜5,000円程度の査定額が一般的です。紋付き羽織とセットで出すとプラス評価される傾向があります。仙台平（せんだいひら）の袴は高級品として高額査定が期待できます。" },
+  { question: "男性着物の袴だけでも売れますか？", answer: "袴だけでも買取対象になります。紋付き羽織とセットで出すとプラス評価される傾向があります。仙台平（せんだいひら）の袴は高級品として高額査定が期待できます。" },
   { question: "男性着物のサイズは買取に影響しますか？", answer: "はい、サイズは買取価格に影響します。男性着物も大きめのサイズ（身丈145cm以上、裄丈72cm以上）の方が需要が高く、高い査定額がつきます。小さいサイズは需要が限られるため、やや減額される傾向があります。" },
-  { question: "ウールやポリエステルの男性着物は買い取ってもらえますか？", answer: "ウールの男性着物は数百円〜2,000円程度で買取可能な業者もありますが、ポリエステルの場合は値段がつかないことが多く見られます。正絹の着物が最も高い買取価格がつきます。素材がわからない場合は、そのまま査定に出してプロに判断してもらってください。" },
+  { question: "ウールやポリエステルの男性着物は買い取ってもらえますか？", answer: "ウールやポリエステルの扱いは業者ごとに異なるため、申し込む前に各社の買取対象を確かめてください。正絹の着物が最も高い買取価格がつきます。素材がわからない場合は、そのまま査定に出してプロに判断してもらってください。" },
 ];
 
-const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "男性着物の買取相場｜紋付袴・着流し・羽織は売れる？", description: "男性着物の買取相場を種類別に解説。", datePublished: "2026-04-26", dateModified: "2026-04-26", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/mens-kimono/" } };
+const articleStructuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://kimonokaitori-biyori.com/og-image.png", headline: "男性着物の買取相場｜紋付袴・着流し・羽織は売れる？", description: "男性着物の買取相場を種類別に解説。", datePublished: "2026-04-26", dateModified: "2027-01-02", author: { "@type": "Organization", name: "着物の買取びより 編集部", url: "https://kimonokaitori-biyori.com/author/" }, publisher: { "@type": "Organization", name: "着物の買取びより", url: "https://kimonokaitori-biyori.com", logo: { "@type": "ImageObject", url: "https://kimonokaitori-biyori.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": "https://kimonokaitori-biyori.com/articles/mens-kimono/" } };
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((faq) => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) };
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "ホーム", item: "https://kimonokaitori-biyori.com/" }, { "@type": "ListItem", position: 2, name: "コラム", item: "https://kimonokaitori-biyori.com/articles/" }, { "@type": "ListItem", position: 3, name: "男性着物の買取", item: "https://kimonokaitori-biyori.com/articles/mens-kimono/" } ] };
 
@@ -33,8 +33,8 @@ export default function MensKimonoPage() {
       <section className="py-12 md:py-16 section-primary-light" style={{ backgroundImage: "linear-gradient(135deg, rgba(248,243,250,0.45), rgba(252,248,242,0.40)), url('/images/heroes/mens-kimono.jpg')", backgroundSize: "cover", backgroundPosition: "center", backgroundRepeat: "no-repeat" }}><div className="max-w-4xl mx-auto px-4"><div className="text-center">
         <span className="inline-block px-4 py-1.5 text-xs font-semibold rounded-full bg-[#6b4c8a] text-white mb-4 tracking-wide">2026年最新版</span>
         <h1 className="text-2xl md:text-4xl font-bold leading-tight mb-4"><span className="text-gradient">男性着物の買取相場</span><br className="md:hidden" /><span className="block mt-2 text-lg md:text-2xl text-gray-700">紋付袴・着流し・羽織は売れる？</span></h1>
-        <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">タンスに眠っている父や祖父の着物、自分で購入したけれど着なくなった紋付袴や羽織。男性着物は女性着物に比べて需要が少ないものの、良質な品であれば十分に買取価値があります。種類別の相場を詳しく解説します。</p>
-        <p className="mt-3 text-xs text-gray-400">最終更新：2026年4月26日</p>
+        <p className="text-gray-600 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">タンスに眠っている父や祖父の着物、自分で購入したけれど着なくなった紋付袴や羽織。男性着物は女性着物に比べて需要が少ないものの、良質な品であれば十分に買取価値があります。種類ごとに査定で見られる点を解説します。</p>
+        <p className="mt-3 text-xs text-gray-400">最終更新：2027年1月2日</p>
       </div></div></section>
 
       <section className="py-10"><div className="max-w-4xl mx-auto px-4"><div className="card">
@@ -42,7 +42,7 @@ export default function MensKimonoPage() {
         <nav><ol className="space-y-2 text-sm">
           <li><a href="#overview" className="text-[#6b4c8a] hover:underline">1. 男性着物の買取事情</a></li>
           <li><a href="#types" className="text-[#6b4c8a] hover:underline">2. 男性着物の種類と特徴</a></li>
-          <li><a href="#price" className="text-[#6b4c8a] hover:underline">3. 種類別の買取相場</a></li>
+          <li><a href="#price" className="text-[#6b4c8a] hover:underline">3. 種類別に査定で見られる点</a></li>
           <li><a href="#high-value" className="text-[#6b4c8a] hover:underline">4. 高く売れる男性着物の条件</a></li>
           <li><a href="#tips" className="text-[#6b4c8a] hover:underline">5. 男性着物を高く売る5つのコツ</a></li>
           <li><a href="#recommended" className="text-[#6b4c8a] hover:underline">6. おすすめ買取業者</a></li>
@@ -66,25 +66,26 @@ export default function MensKimonoPage() {
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">羽織（はおり）</h3><p className="text-sm text-gray-700">着物の上に着る上着。紋付きの羽織はフォーマルに、紬の羽織はカジュアルに使われます。着物とセットで出すと評価がアップします。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">着流し（きながし）</h3><p className="text-sm text-gray-700">袴を着けず着物だけで着る普段着スタイル。紬や御召で仕立てられたものが多く、近年カジュアル和装として人気が高まっています。</p></div>
           <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">袴（はかま）</h3><p className="text-sm text-gray-700">腰から下に着ける和装。仙台平（せんだいひら）の袴は最高級品として高い価値を持ちます。紋付きとセットで出すのがおすすめ。</p></div>
-          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">角帯（かくおび）</h3><p className="text-sm text-gray-700">男性着物用の帯。博多織の角帯は人気が高く、単品でも1,000円〜5,000円程度の買取価格がつくことがあります。</p></div>
+          <div className="bg-white border border-[#e8ddd0] rounded-xl p-5"><h3 className="font-bold text-[#6b4c8a] mb-2 text-base">角帯（かくおび）</h3><p className="text-sm text-gray-700">男性着物用の帯。博多織の角帯は単品でも買取の対象になります。</p></div>
         </div>
       </div></section>
 
       <section id="price" className="py-10 section-light"><div className="max-w-4xl mx-auto px-4">
-        <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2"><span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />種類別の買取相場</h2>
+        <h2 className="text-xl md:text-2xl font-bold mb-6 flex items-center gap-2"><span className="w-1.5 h-8 bg-[#6b4c8a] rounded-full inline-block" />種類別に査定で見られる点</h2>
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-sm"><thead><tr className="bg-[#6b4c8a] text-white">
-            <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">種類</th><th className="px-4 py-3 text-left font-semibold">一般品</th><th className="px-4 py-3 text-left font-semibold">ブランド品</th><th className="px-4 py-3 text-left font-semibold rounded-tr-lg">作家物</th>
+            <th className="px-4 py-3 text-left font-semibold rounded-tl-lg">種類</th><th className="px-4 py-3 text-left font-semibold rounded-tr-lg">査定で見られる点</th>
           </tr></thead><tbody>
-            <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">紋付袴セット</td><td className="px-4 py-3">3,000円〜2万円</td><td className="px-4 py-3">2万円〜5万円</td><td className="px-4 py-3">5万円〜15万円以上</td></tr>
-            <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">紬（大島紬・結城紬）</td><td className="px-4 py-3">5,000円〜3万円</td><td className="px-4 py-3">3万円〜10万円</td><td className="px-4 py-3">10万円〜30万円以上</td></tr>
-            <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">御召（おめし）</td><td className="px-4 py-3">2,000円〜1万円</td><td className="px-4 py-3">1万円〜5万円</td><td className="px-4 py-3">5万円〜15万円</td></tr>
-            <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">羽織</td><td className="px-4 py-3">500円〜5,000円</td><td className="px-4 py-3">5,000円〜2万円</td><td className="px-4 py-3">2万円〜8万円</td></tr>
-            <tr className="border-b border-[#e8ddd0] bg-white hover:bg-[#faf8f5] transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">袴（仙台平）</td><td className="px-4 py-3">1,000円〜5,000円</td><td className="px-4 py-3">5,000円〜3万円</td><td className="px-4 py-3">3万円〜10万円以上</td></tr>
-            <tr className="border-b border-[#e8ddd0] bg-[#faf8f5] hover:bg-white transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">角帯（博多織）</td><td className="px-4 py-3">500円〜2,000円</td><td className="px-4 py-3">2,000円〜1万円</td><td className="px-4 py-3">1万円〜5万円</td></tr>
-            <tr className="bg-white hover:bg-[#faf8f5] transition-colors"><td className="px-4 py-3 font-semibold text-[#6b4c8a] rounded-bl-lg">一般的な正絹着物</td><td className="px-4 py-3">1,000円〜5,000円</td><td className="px-4 py-3">5,000円〜2万円</td><td className="px-4 py-3 rounded-br-lg">2万円〜10万円</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">紋付袴セット</td><td className="px-4 py-3">黒紋付の羽織・長着と袴がそろっているか、家紋の入り方</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">紬（大島紬・結城紬）</td><td className="px-4 py-3">証紙があるか（産地・織元を確かめられる）</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">御召（おめし）</td><td className="px-4 py-3">正絹か、シミ・ヤケの有無</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">羽織</td><td className="px-4 py-3">正絹か、サイズ（裄丈）</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">袴（仙台平）</td><td className="px-4 py-3">仙台平など産地物か、ほつれ・折れじわ</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">角帯（博多織）</td><td className="px-4 py-3">博多織の証紙・表示があるか</td></tr>
+            <tr className="border-b border-[#e8ddd0] bg-white"><td className="px-4 py-3 font-semibold text-[#6b4c8a]">一般的な正絹着物</td><td className="px-4 py-3">素材（正絹かウール・ポリエステルか）とサイズ</td></tr>
           </tbody></table>
         </div>
+        <p className="text-sm text-gray-700 mt-4">当サイトでは、出典を示せない種類別の買取金額は載せていません。金額の目安は、公開オークションの落札データをまとめた<Link href="/articles/kimono-market-price/" className="text-[#6b4c8a] underline">着物の買取相場の記事</Link>で確かめてください。実際の買取額は業者の査定で決まります。</p>
       </div></section>
 
       <section id="high-value" className="py-10"><div className="max-w-4xl mx-auto px-4">
